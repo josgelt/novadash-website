@@ -372,3 +372,72 @@
 /* Design B: no editorial italics on the token-themed subpages (Contact, Early Access, legal) */
 :root:not([data-design="classic"]) .nd-botanical .italic { font-style: normal; }
 :root:not([data-design="classic"]) .nd-botanical h1.font-serif { font-weight: 700; letter-spacing: -0.03em; }
+
+/* ── Signal design (third, selectable): warm black, off-white, one yellow ── */
+:root {
+  --sig-black: #17150F;
+  --sig-ink: #18160F;
+  --sig-yellow: #F7D84A;
+}
+:root[data-design="signal"] {
+  --background: 45 27% 95%;
+  --foreground: 48 23% 8%;
+  --card: 0 0% 100%;
+  --card-foreground: 48 23% 8%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 48 23% 8%;
+  --primary: 50 92% 63%;
+  --primary-foreground: 48 23% 8%;
+  --secondary: 45 20% 92%;
+  --secondary-foreground: 48 23% 8%;
+  --muted: 45 20% 92%;
+  --muted-foreground: 47 8% 39%;
+  --accent: 45 20% 90%;
+  --accent-foreground: 48 23% 8%;
+  --border: 44 20% 85%;
+  --input: 44 20% 82%;
+  --ring: 48 23% 8%;
+  --app-font-sans: 'Inter', system-ui, sans-serif;
+  --app-font-serif: 'Manrope', 'Inter', sans-serif;
+  color-scheme: light;
+}
+:root[data-design="signal"] .nd-botanical {
+  --nd-emerald-700: #18160F;
+  --color-bg: #F6F4EF;
+  --color-bg-alt: #EFECE4;
+  --color-text: #18160F;
+  --color-text-muted: #6B675C;
+  --color-faint: #6B675C;
+  --color-primary: #18160F;
+  --color-primary-hover: #000000;
+  --color-btn: #F7D84A;
+  --color-btn-hover: #F2CE2A;
+  --color-on-btn: #18160F;
+  --color-accent: #18160F;
+  --color-accent-hover: #000000;
+  --color-secondary: #17150F;
+  --color-border: #E0DCD1;
+  --color-surface: #FFFFFF;
+  --st-open: #B54708;
+  --st-label: #175CD3;
+  --st-print: #6941C6;
+  --st-sent: #8A6D00;
+  --font-serif: 'Manrope', 'Inter', sans-serif;
+  --font-display: 'Manrope', 'Inter', sans-serif;
+}
+:root[data-design="signal"] .nd-botanical h1,
+:root[data-design="signal"] .nd-botanical h2,
+:root[data-design="signal"] .nd-botanical h3 { font-family: 'Manrope', 'Inter', sans-serif; letter-spacing: -0.03em; }
+:root[data-design="signal"] .nd-botanical-btn-accent { color: #FFFFFF; }
+.nd-signal-display { font-family: 'Manrope', 'Inter', sans-serif; }
+.nd-signal-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--sig-yellow);
+  color: var(--sig-ink);
+  border-radius: 10px;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+.nd-signal-btn:hover { background-color: #F2CE2A; }

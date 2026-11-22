@@ -1,10 +1,11 @@
 // Design B: dark by default; a remembered choice wins. The previous ("classic")
 // design stays selectable — html[data-design="classic"] switches tokens, and
-// Layout/Home render the classic components.
+// Layout/Home render the classic components. "signal" is the third design
+// (warm black, off-white, one yellow).
 import { useEffect, useState } from "react";
 
 export type Theme = "dark" | "light";
-export type Design = "b" | "classic";
+export type Design = "b" | "classic" | "signal";
 
 const EVENT = "nd-design-change";
 
@@ -18,7 +19,10 @@ export function setTheme(theme: Theme) {
 }
 
 export function getDesign(): Design {
-  try { return localStorage.getItem("nd-design") === "classic" ? "classic" : "b"; } catch { return "b"; }
+  try {
+    const v = localStorage.getItem("nd-design");
+    return v === "classic" || v === "signal" ? v : "b";
+  } catch { return "b"; }
 }
 
 export function setDesign(design: Design) {

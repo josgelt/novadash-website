@@ -4,6 +4,7 @@ import { useSEO } from "@/hooks/use-seo";
 import { homeB } from "@/i18n/home-b";
 import { useDesign } from "@/theme";
 import HomeClassic from "./HomeClassic";
+import HomeSignal from "./HomeSignal";
 
 // Sample rows for the control-room preview (illustrative, not real orders).
 const SAMPLE_ROWS = [
@@ -23,7 +24,7 @@ const TONE_VAR: Record<string, string> = {
 
 export default function Home() {
   const design = useDesign();
-  return design === "classic" ? <HomeClassic /> : <HomeB />;
+  return design === "classic" ? <HomeClassic /> : design === "signal" ? <HomeSignal /> : <HomeB />;
 }
 
 function HomeB() {
