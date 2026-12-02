@@ -8,7 +8,7 @@ import HomeSignal from "./HomeSignal";
 
 // Sample rows for the control-room preview (illustrative, not real orders).
 const SAMPLE_ROWS = [
-  { id: "302-4417", item: "Kaffeemühle Edelstahl", channel: "Amazon", carrier: "DHL", state: "open" },
+  { id: "12-4417", item: "Kaffeemühle Edelstahl", channel: "eBay", carrier: "DHL", state: "open" },
   { id: "11-0293", item: "Thermobecher 2er Set", channel: "eBay", carrier: "GLS", state: "label" },
   { id: "WC-1084", item: "Filterhalter Keramik", channel: "WooCommerce", carrier: "SENDCLOUD", state: "print" },
   { id: "EC-552", item: "Wasserkessel 1,7 l", channel: "Ecwid", carrier: "SENDDROP", state: "sent" },

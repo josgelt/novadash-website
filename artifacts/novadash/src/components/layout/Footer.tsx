@@ -12,6 +12,7 @@ export function Footer() {
     { href: "/impressum", label: t('footer.imprint') },
     { href: "/datenschutz", label: t('footer.privacy') },
     { href: "/agb", label: t('footer.terms') },
+    { href: "/avv", label: t('footer.avv') },
   ];
 
   return (

@@ -11,6 +11,7 @@ import Contact from "./pages/Contact";
 import EarlyAccess from "./pages/EarlyAccess";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
+import Avv from "./pages/Avv";
 import Imprint from "./pages/Imprint";
 import Uptime from "./pages/Uptime";
 import NotFound from "./pages/not-found";
@@ -31,6 +32,7 @@ function App() {
           <Route path="/early-access" component={EarlyAccess} />
           <Route path="/datenschutz" component={Privacy} />
           <Route path="/agb" component={Terms} />
+          <Route path="/avv" component={Avv} />
           <Route path="/impressum" component={Imprint} />
           <Route path="/status" component={Uptime} />
           <Route component={NotFound} />

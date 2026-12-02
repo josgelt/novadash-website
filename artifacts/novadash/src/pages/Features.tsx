@@ -1,3 +1,4 @@
+import { Link } from "wouter";
 import { useI18n } from "@/i18n";
 import { useSEO } from "@/hooks/use-seo";
 import { useDesign } from "@/theme";
@@ -15,6 +16,7 @@ function FeaturesB() {
   const { lang } = useI18n();
   useSEO("seo.features.title", "seo.features.description");
   const c = pagesB[lang].features;
+  const a = c.amazon;
   const cta = homeB[lang];
 
   return (
@@ -37,6 +39,28 @@ function FeaturesB() {
               </ul>
             </article>
           ))}
+        </div>
+      </section>
+
+      {/* Seller-account functions; Amazon named only in running text */}
+      <section id="verkaeuferkonto" className="border-t border-[var(--color-border)]">
+        <div className="mx-auto max-w-[1200px] px-6 py-20">
+          <p className="nd-mono mb-4 text-[13px] tracking-[0.04em] text-[var(--color-primary)]">{a.eyebrow}</p>
+          <h2 className="mb-4 max-w-[860px] text-[28px] md:text-[34px] leading-tight tracking-[-0.025em] font-bold">{a.title}</h2>
+          <p className="mb-10 max-w-[760px] text-[17px] leading-relaxed text-[var(--color-text-muted)]">{a.intro}</p>
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-px bg-[var(--color-border)] border border-[var(--color-border)] rounded-xl overflow-hidden">
+            {a.items.map((item) => (
+              <article key={item.t} className="bg-[var(--color-surface)] px-6 pt-7 pb-8">
+                <h3 className="mb-2 text-[18px] tracking-[-0.01em] font-semibold">{item.t}</h3>
+                <p className="text-[15px] leading-relaxed text-[var(--color-text-muted)]">{item.d}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-8 max-w-[760px] text-[15px] leading-relaxed text-[var(--color-text-muted)]">
+            {a.data}{" "}
+            <Link href="/datenschutz" className="text-[var(--color-primary)] underline underline-offset-2">{a.dataLink}</Link>
+          </p>
+          <p className="mt-4 max-w-[760px] text-[13px] leading-relaxed text-[var(--color-faint)]">{a.trademark}</p>
         </div>
       </section>
 

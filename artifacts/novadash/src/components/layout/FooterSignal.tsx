@@ -14,6 +14,7 @@ export function FooterSignal() {
     { href: "/impressum", label: t('footer.imprint') },
     { href: "/datenschutz", label: t('footer.privacy') },
     { href: "/agb", label: t('footer.terms') },
+    { href: "/avv", label: t('footer.avv') },
   ];
   return (
     <footer className="bg-[var(--sig-black)] text-[#BDB8AC]">

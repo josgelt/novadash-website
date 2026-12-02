@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import {
-  Package,
   ShieldCheck,
   Activity,
   ArrowRight,
@@ -12,13 +11,25 @@ import {
 } from "lucide-react";
 import { useI18n } from "@/i18n";
 import { useSEO } from "@/hooks/use-seo";
+import { translations } from "@/i18n/translations";
+import { homeB } from "@/i18n/home-b";
+
+// Sample rows for the hero preview (illustrative, not real orders).
+const SAMPLE_ROWS = [
+  { id: "12-4417", item: "Kaffeemühle Edelstahl", channel: "eBay", state: "open" },
+  { id: "11-0293", item: "Thermobecher 2er Set", channel: "eBay", state: "label" },
+  { id: "WC-1084", item: "Filterhalter Keramik", channel: "WooCommerce", state: "print" },
+  { id: "EC-552", item: "Wasserkessel 1,7 l", channel: "Ecwid", state: "sent" },
+] as const;
 
 export default function HomeClassic() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   useSEO('seo.home.title', 'seo.home.description');
 
   const heroTitle2 = t('home.hero.title2');
   const [heroAccent, ...heroRest] = heroTitle2.split(' ');
+  const sample = homeB[lang];
+  const problems = translations[lang].home.problems.items;
 
   const bullets = [
     t('home.problems.bullet1'),
@@ -73,55 +84,46 @@ export default function HomeClassic() {
               </div>
             </div>
 
+            {/* Sample order list (illustrative) */}
             <div className="lg:col-span-6 relative nd-botanical-fade-up nd-delay-200">
-              <div className="aspect-[4/3] md:aspect-[16/10] relative rounded-xl overflow-hidden border border-[var(--color-border)] bg-white shadow-2xl shadow-[var(--color-primary)]/10 ring-1 ring-black/5">
-                <div className="absolute top-0 left-0 w-full h-8 bg-gray-50 border-b border-[var(--color-border)] flex items-center px-4 gap-2 z-10">
+              <figure className="relative rounded-xl overflow-hidden border border-[var(--color-border)] bg-white shadow-2xl shadow-[var(--color-primary)]/10 ring-1 ring-black/5">
+                <div className="h-8 bg-gray-50 border-b border-[var(--color-border)] flex items-center px-4 gap-2" aria-hidden="true">
                   <div className="w-2.5 h-2.5 rounded-full bg-red-400"></div>
                   <div className="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
                   <div className="w-2.5 h-2.5 rounded-full bg-green-400"></div>
                 </div>
-                <img
-                  src={`${import.meta.env.BASE_URL}images/nd-editorial-fresh-hero.png`}
-                  alt={t('home.hero.imageAlt')}
-                  className="object-cover w-full h-full pt-8"
-                />
-              </div>
-              {/* Decorative floating element */}
-              <div className="absolute -bottom-6 -left-8 bg-white p-4 border border-[var(--color-border)] rounded-lg shadow-xl max-w-xs hidden md:block z-20">
-                <div className="flex items-center gap-4 mb-3">
-                  <div className="w-10 h-10 rounded bg-[var(--color-bg)] flex items-center justify-center text-[var(--color-primary)]">
-                    <Package size={18} strokeWidth={2} />
-                  </div>
-                  <div>
-                    <div className="text-xs font-mono uppercase tracking-wider text-[var(--color-text-muted)] mb-0.5">{t('home.hero.orderId')}</div>
-                    <div className="text-sm font-mono font-bold text-[var(--color-text)]">#10492-DE</div>
-                  </div>
-                </div>
-                <div className="flex items-center justify-between text-xs font-mono text-[var(--color-text-muted)]">
-                  <span>{t('home.hero.statusLabel')}</span>
-                  <span className="text-[var(--color-primary)] font-semibold">{t('home.hero.statusValue')}</span>
-                </div>
-              </div>
+                <ul className="divide-y divide-[var(--color-border)]">
+                  {SAMPLE_ROWS.map((r) => (
+                    <li key={r.id} className="flex items-center justify-between gap-4 px-5 py-4 text-sm">
+                      <div className="min-w-0">
+                        <div className="font-mono font-semibold text-[var(--color-text)]">{r.id}</div>
+                        <div className="text-[var(--color-text-muted)] truncate">{r.item} · {r.channel}</div>
+                      </div>
+                      <span className="shrink-0 font-mono text-xs font-semibold px-2 py-1 rounded border border-[var(--color-primary)]/40 text-[var(--color-primary)]">
+                        {sample.status[r.state]}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <figcaption className="px-5 py-3 text-xs font-mono text-[var(--color-text-muted)] border-t border-[var(--color-border)] bg-gray-50">
+                  {sample.sampleNote}
+                </figcaption>
+              </figure>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Integration Logos */}
+      {/* Connections */}
       <section className="py-12 bg-white border-y border-[var(--color-border)] relative z-10">
         <div className="container mx-auto max-w-7xl px-6 md:px-12">
           <p className="text-center text-xs font-mono tracking-[0.2em] text-[var(--color-text-muted)] uppercase mb-8">
             {t('home.integration')}
           </p>
-          <div className="flex flex-wrap justify-center gap-10 md:gap-20 items-center text-[var(--color-text-muted)]/60 hover:text-[var(--color-primary)] transition-colors duration-500">
-            <span className="text-xl md:text-2xl font-serif">Amazon</span>
-            <span className="text-xl md:text-2xl font-serif italic">eBay</span>
-            <span className="text-xl md:text-2xl font-sans tracking-tight font-semibold">Shopify</span>
-            <span className="text-xl md:text-2xl font-serif font-bold tracking-widest">DHL</span>
-            <span className="text-xl md:text-2xl font-sans font-bold">GLS</span>
-            <span className="text-xl md:text-2xl font-serif">Sendcloud</span>
-            <span className="text-xl md:text-2xl font-mono font-semibold tracking-wider">REST_API</span>
-          </div>
+          {/* Plain running text: marketplace names only descriptively, no logo wall. */}
+          <p className="text-center text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto leading-relaxed">
+            {t('home.integrationText')}
+          </p>
         </div>
       </section>
 
@@ -131,14 +133,13 @@ export default function HomeClassic() {
         <div className="container mx-auto max-w-7xl relative z-10">
           <div className="grid lg:grid-cols-12 gap-16 lg:gap-24 items-center">
             <div className="lg:col-span-5 order-2 lg:order-1 nd-botanical-fade-up">
-              <div className="aspect-[4/5] relative rounded-xl overflow-hidden border border-[var(--color-border)] shadow-xl bg-white p-2">
-                <div className="w-full h-full rounded-lg overflow-hidden border border-[var(--color-border)]/50">
-                  <img
-                    src={`${import.meta.env.BASE_URL}images/nd-editorial-fresh-process.png`}
-                    alt={t('home.problems.title')}
-                    className="object-cover w-full h-full"
-                  />
-                </div>
+              <div className="grid sm:grid-cols-2 gap-4">
+                {problems.map((p) => (
+                  <div key={p.title} className="p-6 rounded-xl bg-white border border-[var(--color-border)] shadow-sm">
+                    <h3 className="text-lg font-serif font-semibold text-[var(--color-text)] mb-2">{p.title}</h3>
+                    <p className="text-sm text-[var(--color-text-muted)] leading-relaxed">{p.desc}</p>
+                  </div>
+                ))}
               </div>
             </div>
 
