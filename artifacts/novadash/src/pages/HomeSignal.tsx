@@ -5,7 +5,7 @@ import { homeSignal } from "@/i18n/home-signal";
 
 // Sample rows for the hero card (illustrative, not real orders).
 const SAMPLE = [
-  { id: "#302-4417", item: "Kaffeemühle Edelstahl", channel: "Amazon" },
+  { id: "#12-4417", item: "Kaffeemühle Edelstahl", channel: "eBay" },
   { id: "#11-0293", item: "Thermobecher 2er Set", channel: "eBay" },
   { id: "#WC-1084", item: "Filterhalter Keramik", channel: "WooCommerce" },
 ];
@@ -58,7 +58,7 @@ export default function HomeSignal() {
                   <p className="mt-3 text-xs text-[#6B675C]">{c.cardNote}</p>
                 </div>
               </div>
-              <ol className="mt-5 flex items-center gap-2 text-[13px] text-[#CFCABE]" aria-label="Ablauf">
+              <ol className="mt-5 flex items-center gap-2 text-[13px] text-[#CFCABE]" aria-label={lang === "de" ? "Ablauf" : "Process"}>
                 {c.steps.map((s, i) => (
                   <li key={s} className={`flex items-center gap-2 ${i < c.steps.length - 1 ? "flex-1" : ""}`}>
                     <span

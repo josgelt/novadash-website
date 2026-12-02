@@ -11,6 +11,7 @@ export default function PricingClassic() {
   useSEO('seo.pricing.title', 'seo.pricing.description');
 
   const tiers = translations[lang].pricing.tiers;
+  // The base plan is highlighted; the returns portal is its add-on.
   const popularIndex = 0;
 
   return (
@@ -46,11 +47,6 @@ export default function PricingClassic() {
                   key={tier.name}
                   className={`nd-botanical-card p-8 flex flex-col relative ${popular ? 'border-[var(--color-primary)] ring-1 ring-[var(--color-primary)] shadow-xl shadow-[var(--color-primary)]/10 md:-mt-4' : ''}`}
                 >
-                  {popular && (
-                    <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[var(--color-primary)] text-white px-4 py-1 rounded text-xs font-mono font-semibold uppercase tracking-widest">
-                      {t('pricing.popular')}
-                    </div>
-                  )}
                   <h3 className="text-2xl font-serif font-semibold text-[var(--color-text)] mb-2">{tier.name}</h3>
                   <div className="text-lg font-mono text-[var(--color-text-muted)] mb-6">{tier.price}</div>
                   <div className="w-12 h-1 rounded bg-[var(--color-text)] mb-8"></div>
@@ -78,6 +74,9 @@ export default function PricingClassic() {
               );
             })}
           </div>
+          <p className="mt-10 text-center text-sm font-mono text-[var(--color-text-muted)]">
+            {t('pricing.shippingNote')}
+          </p>
         </div>
       </section>
 

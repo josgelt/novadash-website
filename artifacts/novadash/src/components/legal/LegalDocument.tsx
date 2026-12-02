@@ -3,21 +3,31 @@ import { useI18n } from "@/i18n";
 import type { LegalDoc } from "@/i18n/legal-content";
 import { legalContent } from "@/i18n/legal-content";
 
+const TOKEN_HREF = {
+  imprint: "/impressum",
+  privacy: "/datenschutz",
+  terms: "/agb",
+  avv: "/avv",
+} as const;
+type Token = keyof typeof TOKEN_HREF;
+
+// Renders "{imprint}", "{privacy}", "{terms}" and "{avv}" as links to the
+// matching legal page; everything else stays plain text.
 function RichText({ text }: { text: string }) {
   const { lang } = useI18n();
-  const parts = text.split("{imprint}");
+  const labels = legalContent[lang].labels;
+  const parts = text.split(/\{(imprint|privacy|terms|avv)\}/);
   return (
     <>
-      {parts.map((part, i) => (
-        <span key={i}>
-          {part}
-          {i < parts.length - 1 && (
-            <Link href="/impressum" className="text-[var(--color-primary)] underline underline-offset-2">
-              {legalContent[lang].imprintLabel}
-            </Link>
-          )}
-        </span>
-      ))}
+      {parts.map((part, i) =>
+        i % 2 === 1 ? (
+          <Link key={i} href={TOKEN_HREF[part as Token]} className="text-[var(--color-primary)] underline underline-offset-2">
+            {labels[part as Token]}
+          </Link>
+        ) : (
+          <span key={i}>{part}</span>
+        ),
+      )}
     </>
   );
 }
@@ -50,7 +60,7 @@ export function LegalDocument({ title, doc }: { title: string; doc: LegalDoc }) 
         <div className="container mx-auto max-w-4xl">
           {doc.intro && (
             <p className="text-lg text-[var(--color-text-muted)] italic leading-relaxed border-l-2 border-[var(--color-primary)] pl-6 mb-16">
-              {doc.intro}
+              <RichText text={doc.intro} />
             </p>
           )}
 

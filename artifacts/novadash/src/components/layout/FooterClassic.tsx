@@ -58,6 +58,7 @@ export function FooterClassic() {
               <li><Link href="/impressum" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.imprint')}</Link></li>
               <li><Link href="/datenschutz" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.privacy')}</Link></li>
               <li><Link href="/agb" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.terms')}</Link></li>
+              <li><Link href="/avv" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.avv')}</Link></li>
             </ul>
           </div>
         </div>

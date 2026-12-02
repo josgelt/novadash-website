@@ -2,7 +2,7 @@
 
 export const homeB = {
   de: {
-    eyebrow: "// AMAZON · EBAY · WOOCOMMERCE · ECWID",
+    eyebrow: "// FÜR HÄNDLER AUF MEHREREN MARKTPLÄTZEN",
     title1: "Ihr Versand.",
     title2: "Auf einen Blick.",
     subtitle: "Alle Marktplatz-Aufträge in einer Steuerzentrale: Labels in Serie, Druck direkt am Etikettendrucker, Tracking und Retouren laufen automatisch zurück.",
@@ -25,7 +25,7 @@ export const homeB = {
     ctaText: "Pilotbetrieb – wir nehmen neue Händler einzeln auf.",
   },
   en: {
-    eyebrow: "// AMAZON · EBAY · WOOCOMMERCE · ECWID",
+    eyebrow: "// FOR MERCHANTS ON SEVERAL MARKETPLACES",
     title1: "Your shipping.",
     title2: "At a glance.",
     subtitle: "All marketplace orders in one control centre: labels in batches, printing straight to the label printer, tracking and returns flow back automatically.",
