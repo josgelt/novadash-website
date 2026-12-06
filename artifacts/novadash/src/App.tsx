@@ -18,11 +18,13 @@ import NotFound from "./pages/not-found";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
-function App() {
+// ssrPath: set only by src/entry-server.tsx when pre-rendering at build time.
+// The Router wraps the Layout so header and footer links know the location too.
+function App({ ssrPath }: { ssrPath?: string }) {
   return (
     <I18nProvider>
+      <Router base={base} ssrPath={ssrPath}>
       <Layout>
-        <Router base={base}>
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/funktionen" component={Features} />
@@ -37,8 +39,8 @@ function App() {
           <Route path="/status" component={Uptime} />
           <Route component={NotFound} />
         </Switch>
-        </Router>
       </Layout>
+      </Router>
     </I18nProvider>
   );
 }

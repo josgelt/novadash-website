@@ -44,6 +44,8 @@ export function useDesign(): Design {
 // The design menu is no longer shown to visitors (2026-12-06, paid ads): every
 // new visitor sees the default design. ?design=signal|classic|b still switches
 // for internal previews and is remembered like the old menu choice.
+// Skipped during build-time pre-rendering (no window there).
+if (typeof window !== "undefined") {
 try {
   const fromUrl = new URLSearchParams(window.location.search).get("design");
   if (fromUrl === "b" || fromUrl === "classic" || fromUrl === "signal") localStorage.setItem("nd-design", fromUrl);
@@ -51,3 +53,4 @@ try {
 
 document.documentElement.dataset.theme = getTheme();
 document.documentElement.dataset.design = getDesign();
+}

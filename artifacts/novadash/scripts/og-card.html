@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!--
+  Source of public/og-novadash.png, the preview image shown when a page of
+  www.novadash.eu is shared or linked (Open Graph / social cards).
+  Regenerate after a design or price change (1200 x 630):
+    msedge --headless=new --disable-gpu --hide-scrollbars --window-size=1200,630
+           --screenshot=public/og-novadash.png file:///<path>/scripts/og-card.html
+  Facts only, as on the website: eBay-first, 14 days free, 39 EUR incl. VAT.
+-->
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @font-face { font-family: Inter; font-weight: 400; src: url(../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(../node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2); }
+  @font-face { font-family: Mono; font-weight: 500; src: url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2); }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: hsl(220 27% 6%);
+    color: hsl(216 12% 92%);
+    font-family: Inter, sans-serif;
+    box-sizing: border-box;
+    padding: 72px 80px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
+  .eyebrow { font-family: Mono, monospace; font-size: 22px; letter-spacing: 0.04em; color: hsl(82 85% 69%); margin: 0 0 22px; }
+  h1 { margin: 0; font-size: 76px; line-height: 1.02; letter-spacing: -0.035em; font-weight: 700; max-width: 1000px; }
+  h1 span { color: hsl(214 12% 52%); }
+  .foot { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid hsl(215 21% 16%); padding-top: 28px; }
+  .facts { font-size: 26px; color: hsl(214 12% 70%); }
+  .cta { background: hsl(82 85% 69%); color: hsl(220 27% 6%); font-weight: 700; font-size: 26px; padding: 16px 26px; border-radius: 8px; white-space: nowrap; }
+</style>
+</head>
+<body>
+  <div class="brand">
+    <svg width="48" height="48" viewBox="0 0 56 56" fill="none" aria-hidden="true"><rect width="56" height="56" rx="12" fill="#0F766E"/><g fill="#fff"><rect x="11" y="16" width="3" height="24"/><rect x="17" y="16" width="1.5" height="24"/><rect x="21.5" y="16" width="4" height="24"/><rect x="28.5" y="16" width="1.5" height="24"/><rect x="33" y="16" width="2.5" height="24"/><rect x="38.5" y="16" width="4.5" height="24"/><rect x="45.5" y="16" width="1.5" height="24"/></g></svg>
+    NovaDash
+  </div>
+  <div>
+    <p class="eyebrow">// FÜR EBAY-HÄNDLER UND ONLINE-SHOPS</p>
+    <h1>Versandlabels für eBay und Ihren Shop. <span>In einem Rutsch.</span></h1>
+  </div>
+  <div class="foot">
+    <div class="facts">39 € im Monat inkl. USt. · monatlich kündbar</div>
+    <div class="cta">14 Tage kostenlos testen</div>
+  </div>
+</body>
+</html>
