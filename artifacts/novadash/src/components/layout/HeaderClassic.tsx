@@ -1,11 +1,11 @@
 import React from 'react';
+import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from '@/i18n';
 import { Link, useLocation } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu } from 'lucide-react';
 import { Logo } from '@/components/brand/LogoClassic';
-import { DesignSwitch } from '@/components/DesignSwitch';
 
 export function HeaderClassic() {
   const { lang, setLang, t } = useI18n();
@@ -60,7 +60,6 @@ export function HeaderClassic() {
         </nav>
 
         <div className="flex items-center gap-6">
-          <DesignSwitch className="hidden md:inline text-[var(--color-text-muted)] hover:text-[var(--color-text)]" />
           <div className="hidden md:flex items-center gap-3 text-xs font-mono uppercase tracking-widest text-[var(--color-text-muted)] mr-2">
             <button
               onClick={() => setLang('de')}
@@ -79,7 +78,7 @@ export function HeaderClassic() {
             </button>
           </div>
           <Button asChild className="hidden md:inline-flex nd-botanical-btn-primary px-6 py-5 text-sm uppercase tracking-wide font-mono">
-            <Link href="/early-access">{t('nav.earlyAccess')}</Link>
+            <a href={SIGNUP_URL}>{t('nav.signup')}</a>
           </Button>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
@@ -126,7 +125,7 @@ export function HeaderClassic() {
               </div>
 
               <Button asChild className="nd-botanical-btn-primary px-6 py-5 text-sm uppercase tracking-wide font-mono">
-                <Link href="/early-access" onClick={() => setMobileOpen(false)}>{t('nav.earlyAccess')}</Link>
+                <a href={SIGNUP_URL} onClick={() => setMobileOpen(false)}>{t('nav.signup')}</a>
               </Button>
             </SheetContent>
           </Sheet>

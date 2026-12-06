@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { SIGNUP_URL } from "@/lib/signup";
 import { Link } from "wouter";
 import {
   ShieldCheck,
@@ -73,10 +74,10 @@ export default function HomeClassic() {
               </p>
               <div className="flex flex-col sm:flex-row items-center gap-4">
                 <Button asChild className="w-full sm:w-auto nd-botanical-btn-primary px-8 py-6 text-sm font-mono uppercase tracking-wide flex items-center gap-3">
-                  <Link href="/early-access">
+                  <a href={SIGNUP_URL}>
                     {t('home.hero.cta1')}
                     <ArrowRight size={16} />
-                  </Link>
+                  </a>
                 </Button>
                 <Button asChild className="w-full sm:w-auto nd-botanical-btn-secondary px-8 py-6 text-sm font-mono uppercase tracking-wide">
                   <Link href="/funktionen">{t('home.hero.cta2')}</Link>
@@ -270,10 +271,10 @@ export default function HomeClassic() {
             {t('home.cta.subtitle')}
           </p>
           <Button asChild className="nd-botanical-btn-primary px-8 py-6 text-sm font-mono uppercase tracking-wide flex items-center gap-3 mx-auto shadow-lg shadow-[var(--color-primary)]/20">
-            <Link href="/early-access">
+            <a href={SIGNUP_URL}>
               {t('home.cta.button')}
               <ArrowRight size={16} />
-            </Link>
+            </a>
           </Button>
         </div>
       </section>

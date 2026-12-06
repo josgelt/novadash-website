@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from "@/i18n";
 import { useSEO } from "@/hooks/use-seo";
 import { homeSignal } from "@/i18n/home-signal";
@@ -52,9 +53,9 @@ export default function HomeSignal() {
                       <span className="text-[#6B675C]">{o.channel}</span>
                     </div>
                   ))}
-                  <Link href="/early-access" className="mt-1.5 flex h-[50px] w-full items-center justify-center rounded-[10px] bg-[#3B382F] font-bold text-[15px] text-[#FBFAF6]">
+                  <a href={SIGNUP_URL} className="mt-1.5 flex h-[50px] w-full items-center justify-center rounded-[10px] bg-[#3B382F] font-bold text-[15px] text-[#FBFAF6]">
                     {c.cardButton} ↗
-                  </Link>
+                  </a>
                   <p className="mt-3 text-xs text-[#6B675C]">{c.cardNote}</p>
                 </div>
               </div>
@@ -146,7 +147,7 @@ export default function HomeSignal() {
         </div>
         <div className="flex flex-wrap items-center justify-between gap-4 rounded-[14px] border border-[#E0DCD1] bg-[#FBFAF6] px-[22px] py-[18px] shadow-[0_10px_30px_-18px_rgba(24,22,15,0.35)]">
           <div><strong className="text-[15px]">{c.barTitle}</strong><div className="text-[13px] text-[#6B675C]">{c.barText}</div></div>
-          <Link href="/early-access" className="rounded-[10px] bg-[var(--sig-black)] px-5 py-[13px] font-bold text-sm text-[#FBFAF6]">{c.barCta} →</Link>
+          <a href={SIGNUP_URL} className="rounded-[10px] bg-[var(--sig-black)] px-5 py-[13px] font-bold text-sm text-[#FBFAF6]">{c.barCta} →</a>
         </div>
       </section>
     </>

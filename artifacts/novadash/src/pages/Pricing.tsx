@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from "@/i18n";
 import { useSEO } from "@/hooks/use-seo";
 import { useDesign } from "@/theme";
@@ -36,7 +37,7 @@ function PricingB() {
               </li>
             ))}
           </ul>
-          <Link href="/early-access" className="nd-btn-lime mt-8 px-6 py-4 text-base">{c.plan.cta}</Link>
+          <a href={SIGNUP_URL} className="nd-btn-lime mt-8 px-6 py-4 text-base">{c.plan.cta}</a>
         </div>
 
         <div className="flex-[1_1_300px] rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-8">

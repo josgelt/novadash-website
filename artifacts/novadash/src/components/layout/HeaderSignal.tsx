@@ -1,9 +1,9 @@
 import React from 'react';
+import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from '@/i18n';
 import { Link, useLocation } from 'wouter';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu } from 'lucide-react';
-import { DesignSwitch } from '@/components/DesignSwitch';
 
 // "Signal" design: warm-black bar, yellow underline on the active link, yellow CTA.
 export function SignalWordmark({ size = 24 }: { size?: number }) {
@@ -66,10 +66,11 @@ export function HeaderSignal() {
             <span className="text-white/20" aria-hidden="true">|</span>
             {langButton('en', t('nav.languageEn'))}
           </div>
-          <DesignSwitch className="hidden lg:inline-flex text-[#BDB8AC]" />
-          <Link href="/early-access" className="hidden lg:inline-flex nd-signal-btn px-5 py-3 text-[15px]">
-            {t('nav.earlyAccess')}
-          </Link>
+          {/* Always visible: on phones with the short label. Wrapped spans switch the label, because the button class sets display itself and would beat Tailwind hidden/lg: classes. */}
+          <a href={SIGNUP_URL} className="nd-signal-btn px-3.5 py-2.5 text-[14px] lg:px-5 lg:py-3 lg:text-[15px] whitespace-nowrap">
+            <span className="lg:hidden">{t('nav.signupShort')}</span>
+            <span className="hidden lg:inline">{t('nav.signup')}</span>
+          </a>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
@@ -97,10 +98,9 @@ export function HeaderSignal() {
                 {langButton('de', t('nav.languageDe'))}
                 {langButton('en', t('nav.languageEn'))}
               </div>
-              <DesignSwitch className="text-[#BDB8AC]" />
-              <Link href="/early-access" onClick={() => setMobileOpen(false)} className="nd-signal-btn px-6 py-3">
-                {t('nav.earlyAccess')}
-              </Link>
+              <a href={SIGNUP_URL} onClick={() => setMobileOpen(false)} className="nd-signal-btn px-6 py-3">
+                {t('nav.signup')}
+              </a>
             </SheetContent>
           </Sheet>
         </div>

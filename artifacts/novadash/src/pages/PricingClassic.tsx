@@ -1,4 +1,5 @@
 import React from "react";
+import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from "@/i18n";
 import { translations } from "@/i18n/translations";
 import { useSEO } from "@/hooks/use-seo";
@@ -68,7 +69,7 @@ export default function PricingClassic() {
                     asChild
                     className={`w-full px-8 py-6 text-sm font-mono uppercase tracking-wide ${popular ? 'nd-botanical-btn-primary' : 'nd-botanical-btn-secondary'}`}
                   >
-                    <Link href="/early-access">{t('nav.earlyAccess')}</Link>
+                    <a href={SIGNUP_URL}>{t('nav.signup')}</a>
                   </Button>
                 </div>
               );
@@ -92,10 +93,10 @@ export default function PricingClassic() {
             {t('home.cta.subtitle')}
           </p>
           <Button asChild className="nd-botanical-btn-primary px-8 py-6 text-sm font-mono uppercase tracking-wide flex items-center gap-3 mx-auto">
-            <Link href="/early-access">
+            <a href={SIGNUP_URL}>
               {t('home.cta.button')}
               <ArrowRight size={16} />
-            </Link>
+            </a>
           </Button>
         </div>
       </section>

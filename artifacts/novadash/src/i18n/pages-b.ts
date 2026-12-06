@@ -13,20 +13,20 @@ export const pagesB = {
       title: "Alles, was zwischen Bestellung und Paket passiert.",
       subtitle: "Ein Arbeitsplatz für Aufträge, Labels, Druck, Tracking und Retouren – für Händler, die auf mehreren Marktplätzen verkaufen.",
       sections: [
-        { n: "[01]", t: "Aufträge aus allen Kanälen", d: "Neue Bestellungen von Amazon, eBay, WooCommerce und Ecwid laufen automatisch ein – sortiert, durchsuchbar, ohne Doppelte. Stornierungswünsche von Käufern sind direkt am Auftrag sichtbar.", tags: ["Marktplätze", "Online-Shops"] },
+        { n: "[01]", t: "Aufträge aus allen Kanälen", d: "Neue Bestellungen von eBay, WooCommerce und Ecwid laufen automatisch ein – sortiert, durchsuchbar, ohne Doppelte. Stornierungswünsche von Käufern sind direkt am Auftrag sichtbar. Die Anbindung an Amazon folgt, sobald Amazon sie freigegeben hat.", tags: ["Marktplätze", "Online-Shops"] },
         { n: "[02]", t: "Versandlabels in Serie", d: "Aufträge markieren, Versanddienst wählen, alle Labels auf einmal erzeugen – auch Retourenlabels.", tags: ["DHL", "GLS", "Sendcloud", "SendDrop"] },
         { n: "[03]", t: "Drucken ohne Umweg", d: "Der NovaDash Print Client schickt Labels direkt an Ihren Etikettendrucker. Kein Herunterladen, kein Öffnen, kein Druckdialog.", tags: ["Windows", "macOS"] },
         { n: "[04]", t: "Tracking und Rückmeldung", d: "Sendungsnummern gehen automatisch an den Marktplatz zurück. Hängende Sendungen ohne neuen Status fallen auf, bevor der Kunde fragt.", tags: ["Automatische Rückmeldung", "Sendungsverfolgung"] },
         { n: "[05]", t: "Retouren im Griff", d: "Rücksendungen und Erstattungen aus allen Kanälen an einem Ort. Auf Wunsch mit eigenem Retourenportal für Ihre Käufer.", tags: ["Erstattungen", "Retourenportal"] },
         { n: "[06]", t: "Fulfillment angebunden", d: "Aufträge können an einen Fulfillment-Dienstleister übergeben werden, der Rückmeldungen laufen wieder in NovaDash zusammen.", tags: ["LogoiX"] },
-        { n: "[07]", t: "Bestände abgleichen", d: "Mengen aus NovaDash oder aus Ihrem Fulfillment-Lager gehen regelmäßig an Ihre Angebote bei Amazon und eBay. Verkäufe, Stornierungen und Retouren verändern den Bestand automatisch.", tags: ["Automatisch", "Fulfillment-Lager"] },
-        { n: "[08]", t: "Salden und Auszahlungen", d: "Auszahlungen und Salden Ihrer Marktplatzkonten bei Amazon und eBay auf einen Blick. Wenn Sie bei Amazon verkaufen, fordern Sie eine Auszahlung direkt aus NovaDash an.", tags: ["Marktplatzkonten"] },
+        { n: "[07]", t: "Bestände abgleichen", d: "Mengen aus NovaDash oder aus Ihrem Fulfillment-Lager gehen regelmäßig an Ihre Angebote bei eBay, nach der Freigabe auch bei Amazon. Verkäufe, Stornierungen und Retouren verändern den Bestand automatisch.", tags: ["Automatisch", "Fulfillment-Lager"] },
+        { n: "[08]", t: "Salden und Auszahlungen", d: "Auszahlungen und Salden Ihres eBay-Kontos auf einen Blick. Nach der Freigabe durch Amazon sehen Sie auch Ihre Amazon-Auszahlungen und fordern sie direkt aus NovaDash an.", tags: ["Marktplatzkonten"] },
         { n: "[09]", t: "Rechnungen und Zollerklärungen", d: "NovaDash erstellt Rechnungen und Zollerklärungen zu Ihren Bestellungen in Ihrem Namen. Die Funktion wird auf Anfrage für Ihr Konto freigeschaltet.", tags: ["Auf Anfrage"] },
       ],
       amazon: {
         eyebrow: "// IHR VERKÄUFERKONTO",
         title: "Was NovaDash mit Ihrem Verkäuferkonto macht.",
-        intro: "Für Händler, die bei Amazon verkaufen: NovaDash verbindet sich über die Schnittstelle, die Amazon dafür bereitstellt, mit Ihrem Verkäuferkonto. Die Verbindung geben Sie selbst bei Amazon frei; NovaDash erhält nur die Berechtigungen, denen Sie zustimmen, und Sie können die Verbindung jederzeit trennen.",
+        intro: "Für Händler, die bei Amazon verkaufen. Die Anbindung ist in Vorbereitung und wird freigeschaltet, sobald Amazon sie genehmigt hat; dieser Abschnitt beschreibt, was NovaDash dann mit Ihrem Verkäuferkonto macht. NovaDash verbindet sich über die Schnittstelle, die Amazon dafür bereitstellt, mit Ihrem Verkäuferkonto. Die Verbindung geben Sie selbst bei Amazon frei; NovaDash erhält nur die Berechtigungen, denen Sie zustimmen, und Sie können die Verbindung jederzeit trennen.",
         items: [
           { t: "Bestellungen importieren", d: "Neue Amazon-Bestellungen erscheinen automatisch in Ihrer Auftragsliste – mit Artikeln, Mengen und Lieferadresse. Stornierungswünsche von Käufern werden am Auftrag angezeigt." },
           { t: "Versandlabels erstellen", d: "Für Amazon-Bestellungen erzeugen Sie Versand- und Retourenlabels über Ihre verbundenen Versanddienste – einzeln oder für viele Aufträge auf einmal." },
@@ -62,7 +62,7 @@ export const pagesB = {
         monthlyUnit: "pro Monat",
         yearly: "oder 390 € pro Jahr – zwei Monate geschenkt",
         includes: ["Alle Marktplätze und Versanddienste", "Versandlabels und Retourenlabels", "Print Client für den Etikettendrucker", "Tracking-Rückmeldung an die Marktplätze", "Retouren und Erstattungen", "Zwei-Faktor-Anmeldung"],
-        cta: "Early Access anfragen",
+        cta: "14 Tage kostenlos testen",
       },
       addon: {
         name: "RETOURENPORTAL",
@@ -74,7 +74,6 @@ export const pagesB = {
         "Preise inklusive Umsatzsteuer.",
         "14 Tage kostenlos testen, danach jederzeit zum Ende des laufenden Abrechnungszeitraums (Monat oder Jahr) kündbar.",
         "Versandkosten rechnen Sie wie bisher direkt mit Ihrem Versanddienstleister ab.",
-        "Während des Pilotbetriebs nehmen wir neue Händler einzeln auf.",
       ],
     },
     about: {
@@ -82,7 +81,7 @@ export const pagesB = {
       title: "Aus dem Handel. Für den Handel.",
       subtitle: "NovaDash entsteht in Salzburg – aus der eigenen Erfahrung, Bestellungen von mehreren Marktplätzen gleichzeitig zu versenden.",
       blocks: [
-        { t: "Warum es NovaDash gibt", d: "Wer auf Amazon, eBay und im eigenen Shop verkauft, arbeitet in drei Backends, druckt aus drei Portalen und pflegt Sendungsnummern von Hand nach. NovaDash fasst diese Arbeit an einem Ort zusammen." },
+        { t: "Warum es NovaDash gibt", d: "Wer auf eBay, Amazon und im eigenen Shop verkauft, arbeitet in drei Backends, druckt aus drei Portalen und pflegt Sendungsnummern von Hand nach. NovaDash fasst diese Arbeit an einem Ort zusammen." },
         { t: "Wie wir arbeiten", d: "Wir bauen zuerst das, was im Versandalltag Zeit kostet, und prüfen jede Funktion mit echten Bestellungen von Pilot-Händlern, bevor sie für alle freigeschaltet wird." },
         { t: "Worauf Sie sich verlassen können", d: "Käuferdaten werden verschlüsselt gespeichert und 30 Tage nach der Zustellung gelöscht, die Server stehen in der EU, und jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen." },
       ],
@@ -95,20 +94,20 @@ export const pagesB = {
       title: "Everything between order and parcel.",
       subtitle: "One workspace for orders, labels, printing, tracking and returns – for merchants selling on several marketplaces.",
       sections: [
-        { n: "[01]", t: "Orders from every channel", d: "New orders from Amazon, eBay, WooCommerce and Ecwid flow in automatically – sorted, searchable, without duplicates. Buyer cancellation requests show up right on the order.", tags: ["Marketplaces", "Online shops"] },
+        { n: "[01]", t: "Orders from every channel", d: "New orders from eBay, WooCommerce and Ecwid flow in automatically – sorted, searchable, without duplicates. Buyer cancellation requests show up right on the order.", tags: ["Marketplaces", "Online shops"] },
         { n: "[02]", t: "Shipping labels in batches", d: "Select orders, pick a carrier, create all labels at once – return labels included.", tags: ["DHL", "GLS", "Sendcloud", "SendDrop"] },
         { n: "[03]", t: "Printing without detours", d: "The NovaDash Print Client sends labels straight to your label printer. No downloading, no opening, no print dialog.", tags: ["Windows", "macOS"] },
         { n: "[04]", t: "Tracking flows back", d: "Tracking numbers go back to the marketplace automatically. Stuck shipments without a new status are flagged before the customer asks.", tags: ["Automatic feedback", "Shipment tracking"] },
         { n: "[05]", t: "Returns under control", d: "Returns and refunds from every channel in one place. Optionally with your own returns portal for buyers.", tags: ["Refunds", "Returns portal"] },
         { n: "[06]", t: "Fulfilment connected", d: "Orders can be handed to a fulfilment provider; its feedback comes back into NovaDash.", tags: ["LogoiX"] },
-        { n: "[07]", t: "Stock in sync", d: "Quantities from NovaDash or your fulfilment warehouse go to your listings on Amazon and eBay regularly. Sales, cancellations and returns change stock automatically.", tags: ["Automatic", "Fulfilment warehouse"] },
-        { n: "[08]", t: "Balances and payouts", d: "Payouts and balances of your marketplace accounts on Amazon and eBay at a glance. If you sell on Amazon, you request a payout straight from NovaDash.", tags: ["Marketplace accounts"] },
+        { n: "[07]", t: "Stock in sync", d: "Quantities from NovaDash or your fulfilment warehouse go to your eBay listings regularly, and to Amazon once Amazon has approved the connection. Sales, cancellations and returns change stock automatically.", tags: ["Automatic", "Fulfilment warehouse"] },
+        { n: "[08]", t: "Balances and payouts", d: "Payouts and balances of your eBay account at a glance. Once Amazon has approved the connection, you also see your Amazon payouts and request them straight from NovaDash.", tags: ["Marketplace accounts"] },
         { n: "[09]", t: "Invoices and customs declarations", d: "NovaDash creates invoices and customs declarations for your orders in your name. The feature is activated for your account on request.", tags: ["On request"] },
       ],
       amazon: {
         eyebrow: "// YOUR SELLER ACCOUNT",
         title: "What NovaDash does with your seller account.",
-        intro: "For businesses that sell on Amazon: NovaDash connects to your seller account through the interface Amazon provides for this. You authorise the connection yourself at Amazon; NovaDash only receives the permissions you agree to, and you can disconnect at any time.",
+        intro: "For businesses that sell on Amazon. The connection is in preparation and will be switched on once Amazon has approved it; this section describes what NovaDash will then do with your seller account. NovaDash connects to your seller account through the interface Amazon provides for this. You authorise the connection yourself at Amazon; NovaDash only receives the permissions you agree to, and you can disconnect at any time.",
         items: [
           { t: "Import orders", d: "New Amazon orders appear in your order list automatically – with items, quantities and delivery address. Buyer cancellation requests are shown on the order." },
           { t: "Create shipping labels", d: "For Amazon orders you create shipping and return labels through your connected carriers – one at a time or for many orders at once." },
@@ -144,7 +143,7 @@ export const pagesB = {
         monthlyUnit: "per month",
         yearly: "or €390 per year – two months free",
         includes: ["All marketplaces and carriers", "Shipping and return labels", "Print Client for your label printer", "Tracking feedback to the marketplaces", "Returns and refunds", "Two-factor sign-in"],
-        cta: "Request early access",
+        cta: "Start your 14-day free trial",
       },
       addon: {
         name: "RETURNS PORTAL",
@@ -156,7 +155,6 @@ export const pagesB = {
         "Prices include VAT.",
         "Try free for 14 days, then cancel at any time to the end of the current billing period (month or year).",
         "Shipping costs are billed directly by your carrier, as before.",
-        "During the pilot phase we onboard new merchants one by one.",
       ],
     },
     about: {
@@ -164,7 +162,7 @@ export const pagesB = {
       title: "From retail. For retail.",
       subtitle: "NovaDash is built in Salzburg – from first-hand experience of shipping orders from several marketplaces at once.",
       blocks: [
-        { t: "Why NovaDash exists", d: "Selling on Amazon, eBay and your own shop means three back offices, printing from three portals and copying tracking numbers by hand. NovaDash brings that work into one place." },
+        { t: "Why NovaDash exists", d: "Selling on eBay, Amazon and your own shop means three back offices, printing from three portals and copying tracking numbers by hand. NovaDash brings that work into one place." },
         { t: "How we work", d: "We build what costs time in daily shipping first, and test every feature with real orders from pilot merchants before releasing it to everyone." },
         { t: "What you can rely on", d: "Buyer data is stored encrypted and deleted 30 days after delivery, the servers are in the EU, and every connection uses the interfaces the marketplaces provide for this." },
       ],

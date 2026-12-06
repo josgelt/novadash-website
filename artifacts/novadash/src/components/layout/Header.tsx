@@ -1,11 +1,11 @@
 import React from 'react';
+import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from '@/i18n';
 import { Link, useLocation } from 'wouter';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Moon, Sun } from 'lucide-react';
 import { Logo } from '@/components/brand/Logo';
 import { getTheme, setTheme, type Theme } from '@/theme';
-import { DesignSwitch } from '@/components/DesignSwitch';
 
 function ThemeToggle() {
   const { lang } = useI18n();
@@ -78,11 +78,13 @@ export function Header() {
             <span className="text-[var(--color-border)]" aria-hidden="true">|</span>
             {langButton('en', t('nav.languageEn'))}
           </div>
-          <DesignSwitch className="hidden lg:inline text-[var(--color-faint)] hover:text-[var(--color-text)]" />
-          <ThemeToggle />
-          <Link href="/early-access" className="hidden lg:inline-flex nd-btn-lime px-[18px] py-3 text-[15px]">
-            {t('nav.earlyAccess')}
-          </Link>
+          {/* On phones the toggle moves into the menu, so logo, button and menu fit in one row. */}
+          <span className="hidden sm:inline-flex"><ThemeToggle /></span>
+          {/* Always visible: on phones with the short label. Wrapped spans switch the label, because the button class sets display itself and would beat Tailwind hidden/lg: classes. */}
+          <a href={SIGNUP_URL} className="nd-btn-lime px-3.5 py-2.5 text-[14px] lg:px-[18px] lg:py-3 lg:text-[15px] whitespace-nowrap">
+            <span className="lg:hidden">{t('nav.signupShort')}</span>
+            <span className="hidden lg:inline">{t('nav.signup')}</span>
+          </a>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
@@ -109,11 +111,11 @@ export function Header() {
               <div className="flex items-center gap-3 text-sm nd-mono border-t border-[var(--color-border)] pt-6">
                 {langButton('de', t('nav.languageDe'))}
                 {langButton('en', t('nav.languageEn'))}
+                <span className="ml-auto sm:hidden"><ThemeToggle /></span>
               </div>
-              <DesignSwitch className="self-start text-[var(--color-text-muted)]" />
-              <Link href="/early-access" onClick={() => setMobileOpen(false)} className="nd-btn-lime px-6 py-3">
-                {t('nav.earlyAccess')}
-              </Link>
+              <a href={SIGNUP_URL} onClick={() => setMobileOpen(false)} className="nd-btn-lime px-6 py-3">
+                {t('nav.signup')}
+              </a>
             </SheetContent>
           </Sheet>
         </div>

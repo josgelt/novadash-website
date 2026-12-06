@@ -1,4 +1,5 @@
 import { useI18n } from "@/i18n";
+import { SIGNUP_URL } from "@/lib/signup";
 import { useSEO } from "@/hooks/use-seo";
 import { pagesB } from "@/i18n/pages-b";
 import { Link } from "wouter";
@@ -112,10 +113,10 @@ export default function FeaturesClassic() {
             {t('home.cta.subtitle')}
           </p>
           <Button asChild className="nd-botanical-btn-primary px-8 py-6 text-sm font-mono uppercase tracking-wide flex items-center gap-3 mx-auto">
-            <Link href="/early-access">
+            <a href={SIGNUP_URL}>
               {t('home.cta.button')}
               <ArrowRight size={16} />
-            </Link>
+            </a>
           </Button>
         </div>
       </section>

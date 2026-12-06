@@ -2,11 +2,12 @@
 
 export const homeB = {
   de: {
-    eyebrow: "// FÜR HÄNDLER AUF MEHREREN MARKTPLÄTZEN",
-    title1: "Ihr Versand.",
-    title2: "Auf einen Blick.",
-    subtitle: "Alle Marktplatz-Aufträge in einer Steuerzentrale: Labels in Serie, Druck direkt am Etikettendrucker, Tracking und Retouren laufen automatisch zurück.",
-    ctaPrimary: "Early Access anfragen",
+    eyebrow: "// FÜR EBAY-HÄNDLER UND ONLINE-SHOPS",
+    title1: "Versandlabels für eBay und Ihren Shop.",
+    title2: "In einem Rutsch.",
+    subtitle: "NovaDash sammelt Ihre Bestellungen aus eBay, WooCommerce und Ecwid in einer Liste, erstellt Labels für DHL, GLS, Sendcloud und SendDrop in Serie, druckt direkt am Etikettendrucker und meldet die Sendungsnummern automatisch zurück.",
+    ctaPrimary: "14 Tage kostenlos testen",
+    trust: "14 Tage kostenlos · danach 39 € im Monat inkl. USt. · monatlich kündbar",
     ctaSecondary: "Funktionen ansehen",
     sampleNote: "Beispielansicht mit erfundenen Aufträgen",
     kpis: [
@@ -17,19 +18,20 @@ export const homeB = {
     ],
     status: { open: "OFFEN", label: "LABEL", print: "GEDRUCKT", sent: "VERSENDET" },
     features: [
-      { n: "[01] SAMMELN", t: "Ein Eingang für alle Kanäle", d: "Bestellungen aus Amazon, eBay, WooCommerce und Ecwid laufen automatisch in eine Liste." },
+      { n: "[01] SAMMELN", t: "Ein Eingang für alle Kanäle", d: "Bestellungen aus eBay, WooCommerce und Ecwid laufen automatisch in eine Liste. Amazon folgt." },
       { n: "[02] VERSENDEN", t: "Labels in Serie, Druck ohne Umweg", d: "Aufträge markieren, Labels erzeugen – der Print Client druckt direkt am Etikettendrucker." },
       { n: "[03] ABSCHLIESSEN", t: "Tracking und Retouren zurück", d: "Sendungsnummern gehen an den Marktplatz, Retouren werden erkannt und abgeschlossen." },
     ],
     ctaTitle: "Weniger Tabs. Mehr Pakete.",
-    ctaText: "Pilotbetrieb – wir nehmen neue Händler einzeln auf.",
+    ctaText: "14 Tage kostenlos testen, danach 39 € im Monat inklusive Umsatzsteuer. Monatlich kündbar.",
   },
   en: {
-    eyebrow: "// FOR MERCHANTS ON SEVERAL MARKETPLACES",
-    title1: "Your shipping.",
-    title2: "At a glance.",
-    subtitle: "All marketplace orders in one control centre: labels in batches, printing straight to the label printer, tracking and returns flow back automatically.",
-    ctaPrimary: "Request early access",
+    eyebrow: "// FOR EBAY SELLERS AND ONLINE SHOPS",
+    title1: "Shipping labels for eBay and your shop.",
+    title2: "All in one go.",
+    subtitle: "NovaDash collects your orders from eBay, WooCommerce and Ecwid in one list, creates labels for DHL, GLS, Sendcloud and SendDrop in batches, prints straight to your label printer and reports the tracking numbers back automatically.",
+    ctaPrimary: "Start your 14-day free trial",
+    trust: "14 days free · then €39 per month incl. VAT · cancel monthly",
     ctaSecondary: "See features",
     sampleNote: "Sample view with made-up orders",
     kpis: [
@@ -40,11 +42,11 @@ export const homeB = {
     ],
     status: { open: "OPEN", label: "LABEL", print: "PRINTED", sent: "SHIPPED" },
     features: [
-      { n: "[01] COLLECT", t: "One inbox for every channel", d: "Orders from Amazon, eBay, WooCommerce and Ecwid flow into one list automatically." },
+      { n: "[01] COLLECT", t: "One inbox for every channel", d: "Orders from eBay, WooCommerce and Ecwid flow into one list automatically. Amazon is coming." },
       { n: "[02] SHIP", t: "Labels in batches, printing without detours", d: "Select orders, create labels – the Print Client prints straight to the label printer." },
       { n: "[03] COMPLETE", t: "Tracking and returns flow back", d: "Tracking numbers go to the marketplace, returns are recognised and completed." },
     ],
     ctaTitle: "Fewer tabs. More parcels.",
-    ctaText: "Pilot phase – we onboard new merchants one by one.",
+    ctaText: "Try free for 14 days, then €39 per month including VAT. Cancel monthly.",
   },
 };

@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from "@/i18n";
 import { useSEO } from "@/hooks/use-seo";
 import { homeB } from "@/i18n/home-b";
@@ -44,9 +45,10 @@ function HomeB() {
         </h1>
         <p className="mb-9 max-w-[600px] text-[19px] leading-relaxed text-[var(--color-text-muted)]">{c.subtitle}</p>
         <div className="flex flex-wrap gap-3">
-          <Link href="/early-access" className="nd-btn-lime px-[22px] py-[15px] text-base">{c.ctaPrimary}</Link>
+          <a href={SIGNUP_URL} className="nd-btn-lime px-[22px] py-[15px] text-base">{c.ctaPrimary}</a>
           <Link href="/funktionen" className="nd-btn-ghost px-[22px] py-[14px] text-base">{c.ctaSecondary}</Link>
         </div>
+        <p className="mt-4 text-sm text-[var(--color-faint)]">{c.trust}</p>
       </section>
 
       {/* Control-room preview */}
@@ -110,7 +112,7 @@ function HomeB() {
           <h2 className="mb-2.5 text-[32px] md:text-[40px] tracking-[-0.025em] font-bold">{c.ctaTitle}</h2>
           <p className="text-[17px] text-[var(--color-text-muted)]">{c.ctaText}</p>
         </div>
-        <Link href="/early-access" className="nd-btn-lime px-6 py-4 text-base">{c.ctaPrimary}</Link>
+        <a href={SIGNUP_URL} className="nd-btn-lime px-6 py-4 text-base">{c.ctaPrimary}</a>
       </section>
     </>
   );
