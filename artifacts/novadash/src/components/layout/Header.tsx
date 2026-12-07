@@ -78,11 +78,16 @@ export function Header() {
             <span className="text-[var(--color-border)]" aria-hidden="true">|</span>
             {langButton('en', t('nav.languageEn'))}
           </div>
-          <DesignSwitch className="hidden lg:inline text-[var(--color-faint)] hover:text-[var(--color-text)]" />
-          <ThemeToggle />
-          <Link href="/early-access" className="hidden lg:inline-flex nd-btn-lime px-[18px] py-3 text-[15px]">
-            {t('nav.earlyAccess')}
-          </Link>
+          {/* Desktop only; below lg these live in the menu. The wrapper does the hiding:
+              `hidden` on the items themselves loses to the switch's own inline-flex and to
+              the unlayered .nd-btn-lime rule, which pushed the menu button off phone screens. */}
+          <div className="hidden lg:flex items-center gap-3">
+            <DesignSwitch className="lg:inline text-[var(--color-faint)] hover:text-[var(--color-text)]" />
+            <ThemeToggle />
+            <Link href="/early-access" className="nd-btn-lime px-[18px] py-3 text-[15px]">
+              {t('nav.earlyAccess')}
+            </Link>
+          </div>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
@@ -110,7 +115,10 @@ export function Header() {
                 {langButton('de', t('nav.languageDe'))}
                 {langButton('en', t('nav.languageEn'))}
               </div>
-              <DesignSwitch className="self-start text-[var(--color-text-muted)]" />
+              <div className="flex items-center gap-3">
+                <DesignSwitch className="text-[var(--color-text-muted)]" />
+                <ThemeToggle />
+              </div>
               <Link href="/early-access" onClick={() => setMobileOpen(false)} className="nd-btn-lime px-6 py-3">
                 {t('nav.earlyAccess')}
               </Link>
