@@ -17,7 +17,7 @@ export const translations = {
       privacy: "Datenschutz",
       terms: "AGB",
       imprint: "Impressum",
-      subProcessor: "Sub-Processor-Liste",
+      avv: "AVV",
       status: "Status",
       rights: "Alle Rechte vorbehalten.",
       product: "Produkt",
@@ -29,31 +29,31 @@ export const translations = {
     seo: {
       home: {
         title: "Order-Management für Marktplätze",
-        description: "NovaDash ist die cloudbasierte Order-Management-Plattform für E-Commerce im DACH-Raum. Bestellungen, Versand und Tracking automatisiert an einer zentralen Stelle."
+        description: "NovaDash ist eine cloudbasierte Order-Management-Plattform für Händler im DACH-Raum: Bestellungen, Versand und Tracking an einer zentralen Stelle."
       },
       features: {
         title: "Funktionen",
-        description: "Multi-Channel Order Management, regelbasierter Versand und Tracking-Synchronisation – entdecken Sie alle Funktionen von NovaDash für skalierbaren E-Commerce."
+        description: "Aufträge aus Amazon, eBay und Online-Shops, Versandlabels in Serie, Rückmeldung der Sendungsnummern, Retouren, Bestandsabgleich und Rechnungen – alle Funktionen von NovaDash im Überblick."
       },
       pricing: {
         title: "Preise",
-        description: "Transparente, skalierbare Pläne für jedes Bestellvolumen. Sichern Sie sich Sonderkonditionen während der Early-Access-Phase von NovaDash."
+        description: "NovaDash kostet 39 € pro Monat oder 390 € pro Jahr inklusive Umsatzsteuer – alle Marktplätze und Versanddienste, 14 Tage kostenlos testen. Retourenportal optional."
       },
       about: {
         title: "Über uns",
-        description: "Lernen Sie die Mission und das Team hinter NovaDash kennen – eine professionelle, sichere Order-Management-Lösung für europäische Händler."
+        description: "Warum es NovaDash gibt und wie wir arbeiten: Order-Management aus Salzburg für Händler, die auf mehreren Marktplätzen verkaufen."
       },
       contact: {
         title: "Kontakt",
-        description: "Sie haben Fragen zu NovaDash? Kontaktieren Sie unser Team – wir helfen Ihnen schnell und persönlich weiter."
+        description: "Sie haben Fragen zu NovaDash? Schreiben Sie uns über das Formular oder an info@novadash.eu."
       },
       earlyAccess: {
         title: "Early Access anfragen",
-        description: "Werden Sie Teil der NovaDash-Beta und sichern Sie sich frühzeitig Zugang zur Order-Management-Plattform für E-Commerce."
+        description: "Fragen Sie einen Zugang zu NovaDash an. Während des Pilotbetriebs nehmen wir neue Händler einzeln auf."
       },
       privacy: {
         title: "Datenschutzerklärung",
-        description: "Informationen zum Datenschutz und zur Verarbeitung Ihrer personenbezogenen Daten bei der Nutzung von NovaDash."
+        description: "Wie NovaDash Daten von Website-Besuchern, Händlern und Käufern erhebt, verwendet, speichert, schützt, weitergibt und löscht."
       },
       terms: {
         title: "Allgemeine Geschäftsbedingungen",
@@ -63,13 +63,13 @@ export const translations = {
         title: "Impressum",
         description: "Anbieterkennzeichnung und rechtliche Angaben zu NovaDash gemäß den gesetzlichen Vorgaben."
       },
-      subProcessor: {
-        title: "Sub-Processor-Liste",
-        description: "Übersicht der von NovaDash eingesetzten Sub-Processors und deren Rolle bei der Verarbeitung personenbezogener Daten."
+      avv: {
+        title: "Auftragsverarbeitungsvertrag",
+        description: "Vertrag über die Auftragsverarbeitung nach Art. 28 DSGVO für Händler, die NovaDash nutzen."
       },
       uptime: {
         title: "System-Status",
-        description: "Live-Statusseite von NovaDash: Verfügbarkeit und Betriebszustand aller Dienste in Echtzeit."
+        description: "Statusseite von NovaDash: aktuelle Verfügbarkeit und Betriebszustand der Dienste."
       },
       notFound: {
         title: "Seite nicht gefunden",
@@ -78,10 +78,10 @@ export const translations = {
     },
     home: {
       hero: {
-        badge: "v2.0 Beta Live",
+        badge: "Pilotbetrieb",
         title1: "Alle Marktplätze.",
         title2: "Eine Oberfläche.",
-        subtitle: "Die cloudbasierte Order-Management-Plattform für E-Commerce im DACH-Raum. Verwalten Sie Bestellungen, Versand und Tracking automatisiert an einer zentralen Stelle.",
+        subtitle: "Cloudbasiertes Order-Management für Händler im DACH-Raum. Verwalten Sie Bestellungen, Versand und Tracking an einer zentralen Stelle.",
         cta1: "Early Access anfragen",
         cta2: "Funktionen ansehen",
         imageAlt: "NovaDash Oberfläche",
@@ -89,14 +89,15 @@ export const translations = {
         statusLabel: "Status",
         statusValue: "SYNCED"
       },
-      integration: "Nahtlose API-Integrationen",
+      integration: "Anbindungen",
+      integrationText: "Für Händler, die bei Amazon, bei eBay oder im eigenen Shop mit WooCommerce oder Ecwid verkaufen – Versand mit DHL, GLS, Sendcloud oder SendDrop.",
       problems: {
         eyebrow: "Skalierbarkeit",
         title: "Wachsen Sie nicht aus Ihren Prozessen heraus.",
-        subtitle: "Mit jedem neuen Marktplatz multipliziert sich der Verwaltungsaufwand. Was mit 10 Bestellungen am Tag funktionierte, führt bei 100 zum Systemkollaps. Zeit ist Ihr wertvollstes Gut – verschwenden Sie sie nicht mit Copy & Paste.",
-        bullet1: "Kein Einloggen in 5 verschiedene Portale mehr",
-        bullet2: "Reduzierung manueller Übertragungsfehler auf 0",
-        bullet3: "Skalierbare Prozesse für das Weihnachtsgeschäft",
+        subtitle: "Mit jedem neuen Marktplatz wächst der Verwaltungsaufwand: Bestellungen abtippen, Labels einzeln erzeugen, Sendungsnummern zurückkopieren. Diese Zeit fehlt beim Verkaufen.",
+        bullet1: "Ein Arbeitsplatz statt mehrerer Marktplatz-Backends",
+        bullet2: "Sendungsnummern gehen automatisch an den Marktplatz zurück",
+        bullet3: "Labels für viele Aufträge auf einmal",
         items: [
           { title: "Manuelles Chaos", desc: "Bestellungen müssen aus diversen Kanälen abgetippt werden." },
           { title: "Versand-Fehler", desc: "Falsche Labels und verzögerter Versand schaden der Bewertung." },
@@ -105,65 +106,49 @@ export const translations = {
         ]
       },
       features: {
-        eyebrow: "Core Features",
+        eyebrow: "Funktionen",
         title1: "Alles an einem Ort.",
-        title2: "Vollautomatisiert.",
-        subtitle: "NovaDash ist nicht einfach ein weiteres Tool, sondern das Betriebssystem für Ihren E-Commerce-Erfolg.",
+        title2: "Weniger Handarbeit.",
+        subtitle: "Aufträge, Labels, Tracking und Retouren aus allen Kanälen in einer Oberfläche.",
         items: [
-          { title: "Zentrales Order-Management", desc: "Bestellungen von Amazon, eBay, Ihrem Onlineshop und mehr laufen in Echtzeit in einer sauberen Liste zusammen." },
+          { title: "Eine Auftragsliste", desc: "Bestellungen von Amazon, eBay, WooCommerce und Ecwid laufen automatisch in einer Liste zusammen." },
           { title: "Labels in Serie", desc: "Aufträge markieren, Versanddienst wählen und alle Labels auf einmal erzeugen – mit DHL, GLS, Sendcloud oder SendDrop." },
-          { title: "Echtzeit-Sendungsverfolgung", desc: "Automatischer Rückfluss der Tracking-IDs an die Marktplätze. Ihre Kunden sind immer informiert." }
+          { title: "Sendungsverfolgung", desc: "Sendungsnummern gehen automatisch an die Marktplätze zurück, hängende Sendungen fallen auf." }
         ]
       },
       trust: {
-        eyebrow: "Enterprise Security",
-        badge: "Made in Austria",
-        title: "Kompromisslose Sicherheit für Ihre Kundendaten.",
-        subtitle: "Als Profi-Werkzeug nehmen wir Datensicherheit ernst. Keine Experimente, keine Grauzonen. NovaDash ist von Grund auf für die strengen europäischen Datenschutzstandards konzipiert.",
+        eyebrow: "Datenschutz & Sicherheit",
+        badge: "Entwickelt in Salzburg",
+        title: "Sorgfalt mit den Daten Ihrer Käufer.",
+        subtitle: "NovaDash verarbeitet Käuferdaten nur für Versand, Retouren, Rechnungen und Zollerklärungen – kein Verkauf, keine Werbung, keine Auswertung über Händler hinweg. Die Anmeldung ist für alle Konten nur mit zweitem Faktor möglich.",
         items: [
-          { title: "DSGVO-konform", desc: "Vollständige Eindeckung europäischer Richtlinien." },
-          { title: "EU-Hosting", desc: "Ihre Bestelldaten liegen ausschließlich auf Servern in der EU." },
-          { title: "PII-Verschlüsselung", desc: "Personenbezogene Daten (PII) sind asymmetrisch verschlüsselt." }
-        ],
-        card1Title: "End-to-End-Verschlüsselung",
-        card1Desc: "TLS 1.3 bei der Übertragung, AES-256 im Ruhezustand",
-        card2Title: "99,99 % Uptime-SLA",
-        card2Desc: "Redundante Systeme"
+          { title: "Verschlüsselt gespeichert", desc: "Name, Straße, E-Mail-Adresse und Telefonnummer Ihrer Käufer werden mit AES-256-GCM verschlüsselt." },
+          { title: "Server in der EU", desc: "Anwendung und Datenbank laufen in einem Rechenzentrum in Helsinki, Finnland." },
+          { title: "Automatisch gelöscht", desc: "Name, Anschrift und Kontaktdaten der Käufer werden 30 Tage nach der Zustellung gelöscht." }
+        ]
       },
       pricingTeaser: {
-        title: "Einfache, faire Preise",
-        subtitle: "Skalierbar mit Ihrem Volumen. Keine versteckten Kosten.",
-        badge: "Pro Plan",
-        price: "€ 49",
+        title: "Ein Preis. Alles drin.",
+        subtitle: "Alle Marktplätze und Versanddienste, 14 Tage kostenlos testen. Preise inklusive Umsatzsteuer.",
+        badge: "NovaDash",
+        price: "39 €",
         perMonth: "/ Monat",
-        cta: "Alle Pläne ansehen"
+        cta: "Preise ansehen"
       },
       cta: {
         title: "Bereit für effizientes Order-Management?",
         title1: "Bereit für effizientes",
         title2: "Order-Management?",
-        subtitle: "Wir vergeben aktuell exklusive Plätze für unsere Early Access Phase. Sichern Sie sich Ihren Zugang und gestalten Sie die Zukunft des E-Commerce mit.",
-        button: "Jetzt für den Early Access vormerken"
+        subtitle: "Während des Pilotbetriebs nehmen wir neue Händler einzeln auf. Schreiben Sie uns, auf welchen Marktplätzen Sie verkaufen.",
+        button: "Early Access anfragen"
       }
-    },
-    features: {
-      eyebrow: "Plattform",
-      title: "Funktionen",
-      subtitle: "Die komplette Plattform für Ihren Versand",
-      hero: "Entdecken Sie, wie NovaDash Ihre E-Commerce-Prozesse automatisiert und skaliert.",
-      sections: [
-        { title: "Multi-Channel Order Management", desc: "Konsolidieren Sie alle Ihre Verkaufskanäle in einem einzigen Dashboard. Bestände, Bestellungen und Retouren zentralisiert.", items: ["Amazon", "eBay", "WooCommerce", "Ecwid"], placeholder: "Auftragsübersicht" },
-        { title: "Versandlabels in Serie", desc: "Erzeugen Sie Versand- und Retourenlabels für viele Aufträge auf einmal und drucken Sie sie direkt am Etikettendrucker.", items: ["DHL", "GLS", "Sendcloud", "SendDrop"], placeholder: "Versandlabels" },
-        { title: "Tracking-Synchronisation", desc: "Tracking-Nummern werden vollautomatisch an Amazon, eBay und andere Plattformen zurückgemeldet.", items: ["Automatische Rückmeldung", "Sendungsstatus", "Hängende Sendungen erkennen"], placeholder: "Sendungsverfolgung" },
-        { title: "Europäischer Datenschutz", desc: "Entwickelt mit Fokus auf DSGVO und Datensicherheit. Ihre Daten liegen auf Servern in der EU.", items: ["DSGVO", "EU-Server", "Verschlüsselte Kundendaten"], placeholder: "Datenschutz" }
-      ]
     },
     pricing: {
       eyebrow: "Preise",
       title: "Preise",
-      subtitle: "Skalierbare Pläne für jedes Volumen",
+      subtitle: "Ein Preis für jedes Bestellvolumen",
       earlyAccess: "Preise inklusive Umsatzsteuer. Während des Pilotbetriebs nehmen wir neue Händler einzeln auf.",
-      popular: "Beliebt",
+      shippingNote: "Versandkosten rechnen Sie wie bisher direkt mit Ihrem Versanddienstleister ab.",
       tiers: [
         { name: "NovaDash", price: "39 € / Monat", features: ["Oder 390 € pro Jahr", "Alle Marktplätze und Versanddienste", "Versand- und Retourenlabels", "Print Client, Tracking, Retouren", "14 Tage kostenlos testen"] },
         { name: "Retourenportal", price: "+ 7,99 € / Monat", features: ["Oder 79,90 € pro Jahr", "Käufer melden Rücksendungen selbst an", "Retourenlabel direkt für den Käufer"] }
@@ -200,7 +185,7 @@ export const translations = {
         submit: "Nachricht senden",
         successTitle: "Vielen Dank!",
         sendError: "Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie uns direkt an info@novadash.eu.",
-        success: "Ihre Nachricht wurde erfolgreich gesendet. Wir melden uns Kürze bei Ihnen.",
+        success: "Ihre Nachricht wurde gesendet. Wir melden uns in Kürze bei Ihnen.",
         newMessage: "Neue Nachricht",
         placeholders: {
           name: "Max Mustermann",
@@ -218,8 +203,8 @@ export const translations = {
     },
     earlyAccess: {
       title: "Early Access anfragen",
-      subtitle: "Werden Sie Teil der NovaDash-Beta",
-      badge: "Early Access Beta",
+      subtitle: "Während des Pilotbetriebs nehmen wir neue Händler einzeln auf",
+      badge: "Pilotbetrieb",
       form: {
         name: "Name",
         email: "E-Mail",
@@ -235,7 +220,7 @@ export const translations = {
           name: "Max Mustermann",
           email: "max@unternehmen.de",
           company: "Unternehmen GmbH",
-          marketplaces: "z.B. Amazon, eBay, Shopify...",
+          marketplaces: "z. B. Amazon, eBay, WooCommerce",
           message: "Besondere Anforderungen oder Fragen?"
         },
         validation: {
@@ -251,37 +236,8 @@ export const translations = {
       dateLabel: "Stand:",
       privacyTitle: "Datenschutzerklärung",
       termsTitle: "Allgemeine Geschäftsbedingungen",
+      avvTitle: "Auftragsverarbeitungsvertrag",
       imprintTitle: "Impressum",
-      subProcessorTitle: "Sub-Processor-Liste",
-      placeholderText: "Dieses Dokument wird derzeit überarbeitet. Die finale Fassung folgt in Kürze.",
-      privacy: {
-        s1Title: "1. Datenschutz auf einen Blick",
-        generalSubtitle: "Allgemeine Hinweise",
-        generalText: "Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen.",
-        s2Title: "2. Hosting und Content Delivery Networks (CDN)",
-        s2Text: "Wir hosten die Inhalte unserer Website bei folgenden Anbietern: [Name des Hosters, z.B. AWS Frankfurt]",
-        s3Title: "3. Allgemeine Hinweise und Pflichtinformationen",
-        dataProtectionSubtitle: "Datenschutz",
-        dataProtectionText: "Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.",
-        responsibleSubtitle: "Hinweis zur verantwortlichen Stelle",
-        responsibleIntro: "Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:",
-        responsibleName: "Josef Albert Gelter",
-        addressLine: "Erzabt-Klotz-Straße 21",
-        cityLine: "5020 Salzburg, Österreich",
-        emailLine: "E-Mail: info@novadash.eu"
-      },
-      terms: {
-        s1Title: "§ 1 Geltungsbereich",
-        s1Text: "Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge, die zwischen Josef Albert Gelter, Einzelunternehmer, Erzabt-Klotz-Straße 21, 5020 Salzburg, Österreich (nachfolgend \"Anbieter\") und seinen Kunden (nachfolgend \"Kunde\") über die Nutzung der SaaS-Plattform NovaDash geschlossen werden.",
-        s2Title: "§ 2 Leistungen des Anbieters",
-        s2Text: "Der Anbieter stellt dem Kunden die Software NovaDash als webbasierte SaaS-Lösung zur Verfügung. Der genaue Leistungsumfang ergibt sich aus der Leistungsbeschreibung des gebuchten Tarifs.",
-        s3Title: "§ 3 Nutzungsrechte",
-        s3Text: "Der Kunde erhält ein nicht-ausschließliches, auf die Laufzeit des Vertrages beschränktes Recht, auf die Software über das Internet zuzugreifen.",
-        s4Title: "§ 4 Preise und Zahlungsbedingungen",
-        s4Text: "Die Preise richten sich nach dem jeweils gebuchten Tarif. Alle Preise verstehen sich zuzüglich der gesetzlichen Mehrwertsteuer. Die Zahlung erfolgt [Zahlungsart, z.B. monatlich im Voraus].",
-        s5Title: "§ 5 Haftung",
-        s5Text: "Der Anbieter haftet unbeschränkt bei Vorsatz und grober Fahrlässigkeit. Bei leichter Fahrlässigkeit haftet der Anbieter nur bei Verletzung vertragswesentlicher Pflichten (Kardinalpflichten)."
-      },
       imprint: {
         ownerTitle: "Medieninhaber und Diensteanbieter",
         name: "Josef Albert Gelter",
@@ -294,29 +250,12 @@ export const translations = {
         vatLine: "UID-Nummer: ATU82245125",
         purposeTitle: "Unternehmensgegenstand",
         purposeText: "Entwicklung und Betrieb der Software-Plattform NovaDash für Bestellabwicklung und Versandmanagement im Online-Handel.",
-      },
-      subProcessor: {
-        intro: "Um unsere Dienste als NovaDash bereitzustellen, beauftragen wir externe Dienstleister (Sub-Processors / Unterauftragsverarbeiter), die in unserem Auftrag personenbezogene Daten verarbeiten. Wir stellen durch vertragliche Vereinbarungen (Auftragsverarbeitungsverträge) sicher, dass alle Dienstleister strenge Datenschutzstandards (DSGVO) einhalten.",
-        colName: "Name des Sub-Processors",
-        colPurpose: "Zweck der Verarbeitung",
-        colLocation: "Standort / Region",
-        rows: [
-          { name: "Hetzner Online GmbH", purpose: "Hosting von Website, Plattform, Datenbank und Datensicherungen", location: "Deutschland (EU)" },
-          { name: "Sendcloud B.V.", purpose: "Erstellung von Versand- und Retourenlabels (sofern vom Händler verbunden)", location: "Niederlande (EU)" },
-          { name: "SendDrop GmbH", purpose: "Erstellung von Versandlabels (sofern vom Händler verbunden)", location: "Deutschland (EU)" },
-          { name: "DHL", purpose: "Versand und Sendungsverfolgung (sofern vom Händler verbunden)", location: "Deutschland (EU)" },
-          { name: "GLS", purpose: "Versand und Sendungsverfolgung (sofern vom Händler verbunden)", location: "Deutschland / Niederlande (EU)" },
-          { name: "LogoiX", purpose: "Fulfillment und Kommissionierung (sofern vom Händler verbunden)", location: "Österreich (EU)" },
-          { name: "17TRACK", purpose: "Sendungsverfolgung – ausschließlich Sendungsnummern, keine Namen oder Adressen", location: "China / Hongkong" },
-          { name: "Functional Software, Inc. (Sentry)", purpose: "Fehlerüberwachung – personenbezogene Inhalte werden vor der Übermittlung entfernt", location: "USA (EU-Standardvertragsklauseln)" },
-          { name: "Better Stack", purpose: "Verfügbarkeitsüberwachung und technische Protokolle ohne personenbezogene Inhalte", location: "EU" }
-        ]
       }
     },
     uptime: {
       eyebrow: "System-Status",
       title: "Verfügbarkeit & Status",
-      subtitle: "Live-Überblick über die Verfügbarkeit aller NovaDash-Dienste in Echtzeit.",
+      subtitle: "Aktuelle Verfügbarkeit der NovaDash-Dienste.",
       openExternal: "Status-Seite in neuem Tab öffnen"
     },
     notFound: {
@@ -345,7 +284,7 @@ export const translations = {
       privacy: "Privacy Policy",
       terms: "Terms of Service",
       imprint: "Imprint",
-      subProcessor: "Sub-Processors",
+      avv: "DPA",
       status: "Status",
       rights: "All rights reserved.",
       product: "Product",
@@ -357,31 +296,31 @@ export const translations = {
     seo: {
       home: {
         title: "Order Management for Marketplaces",
-        description: "NovaDash is the cloud-based order management platform for e-commerce in the DACH region. Orders, shipping, and tracking automated in one central place."
+        description: "NovaDash is a cloud-based order management platform for merchants in the DACH region: orders, shipping and tracking in one central place."
       },
       features: {
         title: "Features",
-        description: "Multi-channel order management, rule-based shipping, and tracking synchronization – explore every NovaDash feature for scalable e-commerce."
+        description: "Orders from Amazon, eBay and online shops, shipping labels in batches, tracking feedback, returns, stock sync and invoices – all NovaDash features at a glance."
       },
       pricing: {
         title: "Pricing",
-        description: "Transparent, scalable plans for every order volume. Secure special conditions during the NovaDash Early Access phase."
+        description: "NovaDash costs €39 per month or €390 per year including VAT – all marketplaces and carriers, 14-day free trial. Returns portal optional."
       },
       about: {
         title: "About Us",
-        description: "Discover the mission and team behind NovaDash – a professional, secure order management solution for European merchants."
+        description: "Why NovaDash exists and how we work: order management from Salzburg for merchants selling on several marketplaces."
       },
       contact: {
         title: "Contact",
-        description: "Questions about NovaDash? Get in touch with our team – we are happy to help you quickly and personally."
+        description: "Questions about NovaDash? Write to us using the form or at info@novadash.eu."
       },
       earlyAccess: {
         title: "Request Early Access",
-        description: "Join the NovaDash beta and secure early access to the order management platform for e-commerce."
+        description: "Request access to NovaDash. During the pilot phase we onboard new merchants one by one."
       },
       privacy: {
         title: "Privacy Policy",
-        description: "Information on data protection and the processing of your personal data when using NovaDash."
+        description: "How NovaDash collects, uses, stores, protects, shares and deletes data of website visitors, merchants and buyers."
       },
       terms: {
         title: "Terms & Conditions",
@@ -391,13 +330,13 @@ export const translations = {
         title: "Imprint",
         description: "Provider identification and legal information about NovaDash in accordance with statutory requirements."
       },
-      subProcessor: {
-        title: "Sub-Processors List",
-        description: "Overview of the sub-processors used by NovaDash and their role in processing personal data."
+      avv: {
+        title: "Data Processing Agreement",
+        description: "Data processing agreement pursuant to Art. 28 GDPR for merchants using NovaDash."
       },
       uptime: {
         title: "System Status",
-        description: "NovaDash live status page: real-time availability and operational state of all services."
+        description: "NovaDash status page: current availability and operational state of the services."
       },
       notFound: {
         title: "Page Not Found",
@@ -406,10 +345,10 @@ export const translations = {
     },
     home: {
       hero: {
-        badge: "v2.0 Beta Live",
+        badge: "Pilot phase",
         title1: "All Marketplaces.",
         title2: "One Interface.",
-        subtitle: "The cloud-based order management platform for E-commerce in the DACH region. Manage orders, shipping, and tracking automatically from a central location.",
+        subtitle: "Cloud-based order management for merchants in the DACH region. Manage orders, shipping and tracking from one central place.",
         cta1: "Request Early Access",
         cta2: "View Features",
         imageAlt: "NovaDash Interface",
@@ -417,14 +356,15 @@ export const translations = {
         statusLabel: "Status",
         statusValue: "SYNCED"
       },
-      integration: "Seamless API Integrations",
+      integration: "Connections",
+      integrationText: "For businesses that sell on Amazon, on eBay or in their own WooCommerce or Ecwid shop – shipping with DHL, GLS, Sendcloud or SendDrop.",
       problems: {
         eyebrow: "Scalability",
         title: "Don't outgrow your processes.",
-        subtitle: "With every new marketplace, your administrative effort multiplies. What worked for 10 orders a day leads to system collapse at 100. Time is your most valuable asset – don't waste it on copy & paste.",
-        bullet1: "No more logging into 5 different portals",
-        bullet2: "Reduction of manual transfer errors to 0",
-        bullet3: "Scalable processes for the holiday season",
+        subtitle: "Every new marketplace adds admin work: typing up orders, creating labels one by one, copying tracking numbers back. That time is missing for selling.",
+        bullet1: "One workspace instead of several marketplace back offices",
+        bullet2: "Tracking numbers go back to the marketplace automatically",
+        bullet3: "Labels for many orders at once",
         items: [
           { title: "Manual Chaos", desc: "Orders must be typed in from various channels." },
           { title: "Shipping Errors", desc: "Incorrect labels and delayed shipping harm ratings." },
@@ -433,65 +373,49 @@ export const translations = {
         ]
       },
       features: {
-        eyebrow: "Core Features",
+        eyebrow: "Features",
         title1: "Everything in one place.",
-        title2: "Fully automated.",
-        subtitle: "NovaDash isn't just another tool, it's the operating system for your E-commerce success.",
+        title2: "Less manual work.",
+        subtitle: "Orders, labels, tracking and returns from every channel in one interface.",
         items: [
-          { title: "Central Order Management", desc: "Orders from Amazon, eBay, your online shop and more converge in real-time in a clean list." },
+          { title: "One order list", desc: "Orders from Amazon, eBay, WooCommerce and Ecwid flow into one list automatically." },
           { title: "Labels in batches", desc: "Select orders, pick a carrier and create all labels at once – with DHL, GLS, Sendcloud or SendDrop." },
-          { title: "Real-time Tracking", desc: "Automatic sync of tracking IDs back to marketplaces. Your customers are always informed." }
+          { title: "Shipment tracking", desc: "Tracking numbers go back to the marketplaces automatically, stuck shipments are flagged." }
         ]
       },
       trust: {
-        eyebrow: "Enterprise Security",
-        badge: "Made in Austria",
-        title: "Uncompromising security for your customer data.",
-        subtitle: "As a professional tool, we take data security seriously. No experiments, no gray areas. NovaDash is designed from the ground up for strict European data protection standards.",
+        eyebrow: "Data protection & security",
+        badge: "Built in Salzburg",
+        title: "Care with your buyers' data.",
+        subtitle: "NovaDash processes buyer data only for shipping, returns, invoices and customs declarations – no sale, no advertising, no analysis across merchants. Every account signs in with a second factor.",
         items: [
-          { title: "GDPR Compliant", desc: "Full coverage of European guidelines." },
-          { title: "EU Hosting", desc: "Your order data is stored exclusively on servers in the EU." },
-          { title: "PII Encryption", desc: "Personally identifiable information (PII) is asymmetrically encrypted." }
-        ],
-        card1Title: "End-to-End Encryption",
-        card1Desc: "TLS 1.3 in transit, AES-256 at rest",
-        card2Title: "99.99% Uptime SLA",
-        card2Desc: "Redundant systems"
+          { title: "Stored encrypted", desc: "Your buyers' name, street, email address and phone number are encrypted with AES-256-GCM." },
+          { title: "Servers in the EU", desc: "The application and database run in a data centre in Helsinki, Finland." },
+          { title: "Deleted automatically", desc: "Buyers' name, address and contact details are deleted 30 days after delivery." }
+        ]
       },
       pricingTeaser: {
-        title: "Simple, fair pricing",
-        subtitle: "Scales with your volume. No hidden costs.",
-        badge: "Pro Plan",
-        price: "€ 49",
+        title: "One price. Everything included.",
+        subtitle: "All marketplaces and carriers, 14-day free trial. Prices include VAT.",
+        badge: "NovaDash",
+        price: "€39",
         perMonth: "/ month",
-        cta: "View all plans"
+        cta: "See pricing"
       },
       cta: {
         title: "Ready for efficient order management?",
         title1: "Ready for efficient",
         title2: "order management?",
-        subtitle: "We are currently assigning exclusive spots for our Early Access phase. Secure your access and help shape the future of E-commerce.",
-        button: "Register for Early Access now"
+        subtitle: "During the pilot phase we onboard new merchants one by one. Tell us which marketplaces you sell on.",
+        button: "Request early access"
       }
-    },
-    features: {
-      eyebrow: "Platform",
-      title: "Features",
-      subtitle: "The complete platform for your shipping",
-      hero: "Discover how NovaDash automates and scales your E-commerce processes.",
-      sections: [
-        { title: "Multi-Channel Order Management", desc: "Consolidate all your sales channels in a single dashboard. Inventory, orders, and returns centralized.", items: ["Amazon", "eBay", "WooCommerce", "Ecwid"], placeholder: "Order overview" },
-        { title: "Shipping labels in batches", desc: "Create shipping and return labels for many orders at once and print them straight to your label printer.", items: ["DHL", "GLS", "Sendcloud", "SendDrop"], placeholder: "Shipping labels" },
-        { title: "Tracking Synchronization", desc: "Tracking numbers are automatically reported back to Amazon, eBay, and other platforms.", items: ["Automatic feedback", "Shipment status", "Stuck shipment alerts"], placeholder: "Shipment tracking" },
-        { title: "European Data Protection", desc: "Developed with a focus on GDPR and data security. Your data is stored on servers in the EU.", items: ["GDPR", "EU servers", "Encrypted customer data"], placeholder: "Data protection" }
-      ]
     },
     pricing: {
       eyebrow: "Pricing",
       title: "Pricing",
-      subtitle: "Scalable plans for every volume",
+      subtitle: "One price for every order volume",
       earlyAccess: "Prices include VAT. During the pilot phase we onboard new merchants one by one.",
-      popular: "Popular",
+      shippingNote: "Shipping costs are billed directly by your carrier, as before.",
       tiers: [
         { name: "NovaDash", price: "€39 / month", features: ["Or €390 per year", "All marketplaces and carriers", "Shipping and return labels", "Print Client, tracking, returns", "Try free for 14 days"] },
         { name: "Returns portal", price: "+ €7.99 / month", features: ["Or €79.90 per year", "Buyers register returns themselves", "Return label straight to the buyer"] }
@@ -546,8 +470,8 @@ export const translations = {
     },
     earlyAccess: {
       title: "Request Early Access",
-      subtitle: "Join the NovaDash Beta",
-      badge: "Early Access Beta",
+      subtitle: "During the pilot phase we onboard new merchants one by one",
+      badge: "Pilot phase",
       form: {
         name: "Name",
         email: "Email",
@@ -563,7 +487,7 @@ export const translations = {
           name: "John Doe",
           email: "john@company.com",
           company: "Company Inc.",
-          marketplaces: "e.g. Amazon, eBay, Shopify...",
+          marketplaces: "e.g. Amazon, eBay, WooCommerce",
           message: "Special requirements or questions?"
         },
         validation: {
@@ -579,37 +503,8 @@ export const translations = {
       dateLabel: "As of:",
       privacyTitle: "Privacy Policy",
       termsTitle: "Terms & Conditions",
+      avvTitle: "Data Processing Agreement",
       imprintTitle: "Imprint",
-      subProcessorTitle: "Sub-Processors List",
-      placeholderText: "This document is currently being revised. The final version will follow shortly.",
-      privacy: {
-        s1Title: "1. Data Protection at a Glance",
-        generalSubtitle: "General Information",
-        generalText: "The following notes provide a simple overview of what happens to your personal data when you visit this website.",
-        s2Title: "2. Hosting and Content Delivery Networks (CDN)",
-        s2Text: "We host the contents of our website with the following providers: [Hosting Provider Name, e.g. AWS Frankfurt]",
-        s3Title: "3. General Information and Mandatory Information",
-        dataProtectionSubtitle: "Data Protection",
-        dataProtectionText: "The operators of these pages take the protection of your personal data very seriously. We treat your personal data confidentially and in accordance with the statutory data protection regulations and this privacy policy.",
-        responsibleSubtitle: "Information on the Responsible Party",
-        responsibleIntro: "The party responsible for data processing on this website is:",
-        responsibleName: "Josef Albert Gelter",
-        addressLine: "Erzabt-Klotz-Straße 21",
-        cityLine: "5020 Salzburg, Austria",
-        emailLine: "Email: info@novadash.eu"
-      },
-      terms: {
-        s1Title: "§ 1 Scope",
-        s1Text: "These Terms and Conditions (T&C) apply to all contracts concluded between Josef Albert Gelter, sole proprietor, Erzabt-Klotz-Straße 21, 5020 Salzburg, Austria (hereinafter \"Provider\") and its customers (hereinafter \"Customer\") regarding the use of the SaaS platform NovaDash.",
-        s2Title: "§ 2 Services of the Provider",
-        s2Text: "The Provider makes the NovaDash software available to the Customer as a web-based SaaS solution. The exact scope of services results from the service description of the selected plan.",
-        s3Title: "§ 3 Rights of Use",
-        s3Text: "The Customer receives a non-exclusive right, limited to the term of the contract, to access the software via the internet.",
-        s4Title: "§ 4 Prices and Payment Terms",
-        s4Text: "Prices are based on the respective selected plan. All prices are exclusive of statutory VAT. Payment is made [payment method, e.g. monthly in advance].",
-        s5Title: "§ 5 Liability",
-        s5Text: "The Provider is liable without limitation for intent and gross negligence. In the case of slight negligence, the Provider is only liable for the breach of essential contractual obligations (cardinal obligations)."
-      },
       imprint: {
         ownerTitle: "Service provider and media owner",
         name: "Josef Albert Gelter",
@@ -622,29 +517,12 @@ export const translations = {
         vatLine: "VAT ID: ATU82245125",
         purposeTitle: "Business purpose",
         purposeText: "Development and operation of the NovaDash software platform for order processing and shipping management in online retail.",
-      },
-      subProcessor: {
-        intro: "To provide our services as NovaDash, we engage external service providers (sub-processors) who process personal data on our behalf. Through contractual agreements (data processing agreements), we ensure that all service providers comply with strict data protection standards (GDPR).",
-        colName: "Sub-Processor Name",
-        colPurpose: "Purpose of Processing",
-        colLocation: "Location / Region",
-        rows: [
-          { name: "Hetzner Online GmbH", purpose: "Hosting of website, platform, database and backups", location: "Germany (EU)" },
-          { name: "Sendcloud B.V.", purpose: "Creation of shipping and return labels (if connected by the merchant)", location: "Netherlands (EU)" },
-          { name: "SendDrop GmbH", purpose: "Creation of shipping labels (if connected by the merchant)", location: "Germany (EU)" },
-          { name: "DHL", purpose: "Shipping and tracking (if connected by the merchant)", location: "Germany (EU)" },
-          { name: "GLS", purpose: "Shipping and tracking (if connected by the merchant)", location: "Germany / Netherlands (EU)" },
-          { name: "LogoiX", purpose: "Fulfilment and picking (if connected by the merchant)", location: "Austria (EU)" },
-          { name: "17TRACK", purpose: "Shipment tracking – tracking numbers only, no names or addresses", location: "China / Hong Kong" },
-          { name: "Functional Software, Inc. (Sentry)", purpose: "Error monitoring – personal content is removed before transmission", location: "USA (EU Standard Contractual Clauses)" },
-          { name: "Better Stack", purpose: "Availability monitoring and technical logs without personal content", location: "EU" }
-        ]
       }
     },
     uptime: {
       eyebrow: "System Status",
       title: "Uptime & Status",
-      subtitle: "A real-time overview of the availability of all NovaDash services.",
+      subtitle: "Current availability of the NovaDash services.",
       openExternal: "Open status page in a new tab"
     },
     notFound: {

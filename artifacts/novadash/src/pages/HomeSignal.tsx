@@ -5,7 +5,7 @@ import { homeSignal } from "@/i18n/home-signal";
 
 // Sample rows for the hero card (illustrative, not real orders).
 const SAMPLE = [
-  { id: "#302-4417", item: "Kaffeemühle Edelstahl", channel: "Amazon" },
+  { id: "#12-4417", item: "Kaffeemühle Edelstahl", channel: "eBay" },
   { id: "#11-0293", item: "Thermobecher 2er Set", channel: "eBay" },
   { id: "#WC-1084", item: "Filterhalter Keramik", channel: "WooCommerce" },
 ];
@@ -61,7 +61,7 @@ export default function HomeSignal() {
               {/* Below sm the connector lines drop out and the steps may wrap: at full width the
                   row needs ~414 px and widened the whole page on phones, pushing the header's
                   menu button off screen. */}
-              <ol className="mt-5 flex flex-wrap sm:flex-nowrap items-center gap-2 text-[13px] text-[#CFCABE]" aria-label="Ablauf">
+              <ol className="mt-5 flex flex-wrap sm:flex-nowrap items-center gap-2 text-[13px] text-[#CFCABE]" aria-label={lang === "de" ? "Ablauf" : "Process"}>
                 {c.steps.map((s, i) => (
                   <li key={s} className={`flex items-center gap-2 ${i < c.steps.length - 1 ? "flex-1" : ""}`}>
                     <span
