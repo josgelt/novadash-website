@@ -8,13 +8,16 @@
 // in josgelt/nova), the sub-processor list and the processing record, as
 // checked on 2026-12-02. The public privacy policy names recipients only as
 // categories; the sub-processors are named in the AVV annex only. The
-// operator's name appears only in the imprint.
+// operator's name appears only in the imprint. Exception: the ad platforms in
+// "Werbeanzeigen und Erfolgsmessung" are named, because a consent and a joint
+// controllership (Art. 26 GDPR) require naming them (2026-12-06; facts in
+// josgelt/nova shared/ad-attribution.ts, sources re-checked 2026-12-06).
 
 export type LegalSection = { title: string; body: (string | string[])[] };
 export type LegalDoc = { updated: string; intro?: string; sections: LegalSection[] };
 
 const privacyDe: LegalDoc = {
-  updated: "2. Dezember 2026",
+  updated: "6. Dezember 2026",
   intro:
     "Diese Datenschutzerklärung beschreibt, welche personenbezogenen Daten beim Besuch dieser Website und bei der Nutzung von NovaDash verarbeitet werden und wie sie erhoben, verwendet, gespeichert, geschützt, weitergegeben und gelöscht werden.",
   sections: [
@@ -28,8 +31,8 @@ const privacyDe: LegalDoc = {
     {
       title: "Besuch dieser Website",
       body: [
-        "Beim Aufruf verarbeitet der Server IP-Adresse, Zeitpunkt, aufgerufene Seite, verweisende Seite und Browser-Kennung, um die Website sicher und stabil bereitzustellen und Angriffe zu erkennen (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Empfänger sind unser Hosting-Dienstleister mit Servern in der EU und ein Dienstleister für Verfügbarkeitsüberwachung und Protokollauswertung in der EU. Die Server-Protokolle werden spätestens nach 400 Tagen gelöscht.",
-        "Diese Website setzt keine Cookies und bindet keine Analyse- oder Werbedienste ein. Wählen Sie Sprache oder Design, speichert Ihr Browser diese Auswahl lokal; sie wird nicht an uns übertragen.",
+        "Beim Aufruf verarbeitet der Server IP-Adresse, Zeitpunkt, aufgerufene Seite, verweisende Seite und Browser-Kennung, um die Website sicher und stabil bereitzustellen und Angriffe zu erkennen (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Empfänger sind unser Hosting-Dienstleister mit Servern in der EU und ein Dienstleister für Verfügbarkeitsüberwachung und Protokollauswertung in der EU. Die aufgerufene Seite wird ohne den Teil der Adresse nach dem „?“ protokolliert, damit Klick-Kennungen und Kampagnen-Angaben nicht in die Protokolle gelangen. Die Server-Protokolle werden spätestens nach 400 Tagen gelöscht.",
+        "Diese Website setzt keine Cookies und bindet keine Analyse- oder Werbedienste ein, auch keinen Code einer Werbeplattform. Wählen Sie Sprache oder Design, speichert Ihr Browser diese Auswahl lokal; sie wird nicht an uns übertragen.",
         "Beim Öffnen der Seite „Status“ wird Ihre IP-Adresse an den Anbieter der dort eingebundenen Verfügbarkeitsanzeige übermittelt (Art. 6 Abs. 1 lit. f DSGVO).",
         "Ohne die Server-Daten kann die Website nicht angezeigt werden.",
       ],
@@ -50,6 +53,25 @@ const privacyDe: LegalDoc = {
         "Empfänger sind unser Hosting-Dienstleister (Finnland, EU), unser E-Mail-Dienstleister (Österreich), Dienstleister für Betriebsprotokolle und Fehlererkennung mit Datenhaltung in der EU (Namen, Anschriften, E-Mail-Adressen und Passwörter werden vorher unkenntlich gemacht) sowie ein Dienstleister, der Registrierung und Anmeldung vor automatisierten Zugriffen schützt (USA). Dieser erhält technische Verbindungsdaten wie IP-Adresse und Browser-Kennung, nicht aber Ihre Formulareingaben; die Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework und der EU-Standardvertragsklauseln.",
         "Für ein kostenpflichtiges Abo wickelt ein Zahlungsdienstleister mit Sitz in Irland und den USA Bezahlung, Rechnung und Umsatzsteuer ab (Art. 6 Abs. 1 lit. b DSGVO). Er erhält von uns die Kennung Ihres Kontos und eine E-Mail-Adresse; Name, Anschrift und Zahlungsdaten geben Sie direkt bei ihm ein, wir erhalten sie nicht. Bestell- und Käuferdaten erhält er nicht. Für Betrugsabwehr, eigene gesetzliche Pflichten und die Abwicklung als Händler des Bezahlvorgangs ist er selbst verantwortlich. Die Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework und der EU-Standardvertragsklauseln.",
         "Wird ein Konto aufgelöst, werden seine Daten innerhalb von 30 Tagen gelöscht, soweit keine gesetzliche Aufbewahrungspflicht besteht. Technische Protokolle werden spätestens nach 12 Monaten gelöscht.",
+      ],
+    },
+    {
+      title: "Werbeanzeigen und Erfolgsmessung",
+      body: [
+        "Wir schalten Anzeigen bei Google, Microsoft (Bing) und Meta (Facebook, Instagram). Klicken Sie auf eine solche Anzeige, hängt der Anbieter eine Klick-Kennung an die Adresse dieser Website (gclid, gbraid oder wbraid bei Google, msclkid bei Microsoft, fbclid bei Meta), oft zusammen mit Kampagnen-Angaben (utm_source, utm_medium, utm_campaign und ähnliche). Diese Website speichert beides nicht, weder in Cookies noch im Speicher Ihres Browsers, und wertet es nicht aus. Sie gibt es nur in der Adresse des Links zur Registrierung an die Anwendung unter app.novadash.eu weiter; alle anderen Angaben aus der Adresse gehen nicht mit.",
+        "Zweck: Bei der Registrierung fragen wir mit einem nicht vorangekreuzten Kästchen, ob wir speichern dürfen, über welche Anzeige Sie gekommen sind, und dies dem jeweiligen Anbieter zur Erfolgsmessung übermitteln dürfen. Nur wenn Sie es ankreuzen, speichern wir die Klick-Kennung zusammen mit dem Zeitpunkt Ihrer Einwilligung, der Fassung des Einwilligungstextes und dem Anbieter, und teilen dem Anbieter mit, dass über diese Anzeige eine Registrierung zustande gekommen ist (Klick-Kennung, Zeitpunkt, Art des Ereignisses). Name, E-Mail-Adresse und Firmendaten übermitteln wir dabei nicht. So erfahren wir, welche Anzeigen zu Registrierungen führen, und der Anbieter kann die Ausspielung danach ausrichten. Kreuzen Sie nicht an, wird die Klick-Kennung verworfen.",
+        "Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 165 Abs. 3 Telekommunikationsgesetz 2021). Sie ist freiwillig; Registrierung und Nutzung von NovaDash funktionieren ohne sie genauso.",
+        "Widerruf: Sie können die Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, in NovaDash unter Einstellungen → Account („Einwilligung widerrufen“) oder per E-Mail an info@novadash.eu. Eine noch nicht übermittelte Klick-Kennung löschen wir dann sofort. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt (Art. 7 Abs. 3 DSGVO).",
+        "Empfänger, je nachdem, über welche Anzeige Sie gekommen sind:",
+        [
+          "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland (Google Ads)",
+          "Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Irland (Microsoft Advertising)",
+          "Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland (Werbung auf Facebook und Instagram)",
+        ],
+        "Google und Microsoft verarbeiten die übermittelten Daten in eigener Verantwortung nach ihren Datenschutzerklärungen. Für die Erhebung der Daten und ihre Übermittlung an Meta sind wir mit Meta Platforms Ireland Limited gemeinsam verantwortlich (Art. 26 DSGVO); das Wesentliche der Vereinbarung steht im Nachtrag für Verantwortliche von Meta (www.facebook.com/legal/controller_addendum). Für die weitere Verarbeitung nach der Übermittlung ist Meta allein verantwortlich. Ihre Rechte können Sie bei uns und bei jedem der Verantwortlichen geltend machen (Art. 26 Abs. 3 DSGVO).",
+        "Übermittlung in die USA: Die Anbieter gehören zu Konzernen mit Sitz in den USA (Google LLC, Microsoft Corporation, Meta Platforms, Inc.); die Daten können dorthin übermittelt werden. Grundlage ist der Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework vom 10. Juli 2023 (Art. 45 DSGVO); alle drei Unternehmen sind danach zertifiziert.",
+        "Speicherdauer: Die Klick-Kennung löschen wir unmittelbar nach der Übermittlung an den Anbieter, spätestens nach 90 Tagen, auch wenn keine Übermittlung stattgefunden hat, und in jedem Fall mit Ihrem Konto. Wie lange der Anbieter die Daten aufbewahrt, richtet sich nach seiner Datenschutzerklärung.",
+        "Unabhängig vom Kästchen zählen wir die Kampagnen-Angaben (Quelle, Medium, Kampagne) nur als Summe der Registrierungen je Tag, ohne Bezug zu einem Konto oder einer Person (berechtigtes Interesse an der Auswertung unserer Werbung, Art. 6 Abs. 1 lit. f DSGVO).",
       ],
     },
     {
@@ -130,7 +152,7 @@ const privacyDe: LegalDoc = {
       body: [
         "Sendungsnummern gehen an einen Dienst zur Sendungsverfolgung, der sie auf Servern in den USA verarbeitet. Grundlage sind die Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO); Namen oder Anschriften gehen dabei nicht mit.",
         "Schaltet ein Händler Lagerbenachrichtigungen per Messenger ein, speichert der Messenger-Dienst die Daten von Nutzern aus dem EWR in Rechenzentren in den Niederlanden; das Unternehmen hat seinen Sitz außerhalb der EU.",
-        "Für Händlerkonten erhalten der Dienstleister für die Sicherheitsprüfung bei Registrierung und Anmeldung und der Zahlungsdienstleister Daten auch in den USA (Abschnitt „Konten der Händler“); Grundlage sind das EU-US Data Privacy Framework und die EU-Standardvertragsklauseln. Alle übrigen Empfänger verarbeiten die Daten in der EU.",
+        "Für Händlerkonten erhalten der Dienstleister für die Sicherheitsprüfung bei Registrierung und Anmeldung und der Zahlungsdienstleister Daten auch in den USA (Abschnitt „Konten der Händler“); Grundlage sind das EU-US Data Privacy Framework und die EU-Standardvertragsklauseln. Mit Ihrer Einwilligung bei der Registrierung können auch die Anbieter von Werbeanzeigen Daten in den USA verarbeiten (Abschnitt „Werbeanzeigen und Erfolgsmessung“). Alle übrigen Empfänger verarbeiten die Daten in der EU.",
       ],
     },
     {
@@ -143,7 +165,7 @@ const privacyDe: LegalDoc = {
     {
       title: "Ihre Rechte",
       body: [
-        "Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Wenden Sie sich dazu an info@novadash.eu.",
+        "Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Eine Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Wenden Sie sich dazu an info@novadash.eu.",
         "Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, in Österreich bei der Datenschutzbehörde, Barichgasse 40–42, 1030 Wien (www.dsb.gv.at).",
         "Eine automatisierte Entscheidungsfindung einschließlich Profiling findet nicht statt.",
       ],
@@ -158,7 +180,7 @@ const privacyDe: LegalDoc = {
 };
 
 const privacyEn: LegalDoc = {
-  updated: "2 December 2026",
+  updated: "6 December 2026",
   intro:
     "This privacy policy describes which personal data is processed when you visit this website and when NovaDash is used, and how it is collected, used, stored, protected, shared and deleted.",
   sections: [
@@ -172,8 +194,8 @@ const privacyEn: LegalDoc = {
     {
       title: "Visiting this website",
       body: [
-        "When you visit, the server processes IP address, time, requested page, referring page and browser identifier to provide the website securely and reliably and to detect attacks (legitimate interest, Art. 6(1)(f) GDPR). Recipients are our hosting provider with servers in the EU and a provider for availability monitoring and log analysis in the EU. Server logs are deleted after 400 days at the latest.",
-        "This website sets no cookies and embeds no analytics or advertising services. If you choose a language or design, your browser stores that choice locally; it is not sent to us.",
+        "When you visit, the server processes IP address, time, requested page, referring page and browser identifier to provide the website securely and reliably and to detect attacks (legitimate interest, Art. 6(1)(f) GDPR). Recipients are our hosting provider with servers in the EU and a provider for availability monitoring and log analysis in the EU. The requested page is logged without the part of the address after the “?”, so click identifiers and campaign tags do not end up in the logs. Server logs are deleted after 400 days at the latest.",
+        "This website sets no cookies and embeds no analytics or advertising services, nor any code of an advertising platform. If you choose a language or design, your browser stores that choice locally; it is not sent to us.",
         "When you open the “Status” page, your IP address is transmitted to the provider of the embedded availability display (Art. 6(1)(f) GDPR).",
         "Without the server data the website cannot be displayed.",
       ],
@@ -194,6 +216,25 @@ const privacyEn: LegalDoc = {
         "Recipients are our hosting provider (Finland, EU), our email provider (Austria), providers for operational logs and error monitoring with data storage in the EU (names, addresses, email addresses and passwords are masked beforehand) and a provider that protects registration and sign-in against automated access (USA). The latter receives technical connection data such as IP address and browser identifier, but not your form entries; transfers to the USA are based on the EU-U.S. Data Privacy Framework and the EU Standard Contractual Clauses.",
         "For a paid subscription, a payment service provider based in Ireland and the USA handles payment, invoicing and VAT (Art. 6(1)(b) GDPR). We give it your account identifier and an email address; you enter your name, address and payment details directly with the provider, and we do not receive them. It receives no order or buyer data. The provider is itself responsible for fraud prevention, its own legal obligations and handling the transaction as merchant of record. Transfers to the USA are based on the EU-U.S. Data Privacy Framework and the EU Standard Contractual Clauses.",
         "When an account is closed, its data is deleted within 30 days unless a statutory retention obligation applies. Technical logs are deleted after 12 months at the latest.",
+      ],
+    },
+    {
+      title: "Advertising and conversion measurement",
+      body: [
+        "We run ads with Google, Microsoft (Bing) and Meta (Facebook, Instagram). If you click such an ad, the provider appends a click identifier to the address of this website (gclid, gbraid or wbraid for Google, msclkid for Microsoft, fbclid for Meta), often together with campaign tags (utm_source, utm_medium, utm_campaign and similar). This website stores neither, not in cookies and not in your browser’s storage, and does not evaluate them. It only passes them on in the address of the registration link to the application at app.novadash.eu; no other part of the address is passed on.",
+        "Purpose: at registration we ask, with a checkbox that is not pre-ticked, whether we may store which ad you came from and send this to the respective provider to measure the ad’s success. Only if you tick it do we store the click identifier together with the time of your consent, the version of the consent text and the provider, and tell the provider that a registration came about through this ad (click identifier, time, type of event). We do not send your name, email address or company details. This tells us which ads lead to registrations, and the provider can target its ads accordingly. If you do not tick the box, the click identifier is discarded.",
+        "The legal basis is your consent (Art. 6(1)(a) GDPR and § 165(3) of the Austrian Telecommunications Act 2021). Consent is voluntary; registration and use of NovaDash work just the same without it.",
+        "Withdrawal: you can withdraw your consent at any time with effect for the future, in NovaDash under Settings → Account (“Einwilligung widerrufen”) or by email to info@novadash.eu. We then delete a click identifier that has not yet been sent immediately. Withdrawal does not affect the lawfulness of processing before it (Art. 7(3) GDPR).",
+        "Recipients, depending on the ad you came from:",
+        [
+          "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland (Google Ads)",
+          "Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Ireland (Microsoft Advertising)",
+          "Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Ireland (advertising on Facebook and Instagram)",
+        ],
+        "Google and Microsoft process the data they receive under their own responsibility and their own privacy policies. For collecting the data and transmitting it to Meta, we and Meta Platforms Ireland Limited are joint controllers (Art. 26 GDPR); the essence of the arrangement is set out in Meta’s Controller Addendum (www.facebook.com/legal/controller_addendum). Meta alone is responsible for further processing after the transmission. You can exercise your rights with us and with each of the controllers (Art. 26(3) GDPR).",
+        "Transfers to the USA: the providers belong to groups based in the USA (Google LLC, Microsoft Corporation, Meta Platforms, Inc.); the data may be transferred there. The basis is the European Commission’s adequacy decision on the EU-U.S. Data Privacy Framework of 10 July 2023 (Art. 45 GDPR); all three companies are certified under it.",
+        "Retention: we delete the click identifier immediately after sending it to the provider, after 90 days at the latest even if it was never sent, and in any case together with your account. How long the provider keeps the data is set out in its privacy policy.",
+        "Regardless of the checkbox, we count the campaign tags (source, medium, campaign) only as the total number of registrations per day, without any link to an account or a person (legitimate interest in evaluating our advertising, Art. 6(1)(f) GDPR).",
       ],
     },
     {
@@ -274,7 +315,7 @@ const privacyEn: LegalDoc = {
       body: [
         "Tracking numbers go to a shipment tracking service that processes them on servers in the USA. The basis is the European Commission’s Standard Contractual Clauses (Art. 46(2)(c) GDPR); no names or addresses are included.",
         "If a merchant turns on warehouse notifications by messenger, the messenger service stores data of users from the EEA in data centres in the Netherlands; the company is based outside the EU.",
-        "For merchant accounts, the provider of the security check at registration and sign-in and the payment service provider also receive data in the USA (section “Merchant accounts”); the basis is the EU-U.S. Data Privacy Framework and the EU Standard Contractual Clauses. All other recipients process the data in the EU.",
+        "For merchant accounts, the provider of the security check at registration and sign-in and the payment service provider also receive data in the USA (section “Merchant accounts”); the basis is the EU-U.S. Data Privacy Framework and the EU Standard Contractual Clauses. With your consent at registration, the advertising providers may also process data in the USA (section “Advertising and conversion measurement”). All other recipients process the data in the EU.",
       ],
     },
     {
@@ -287,7 +328,7 @@ const privacyEn: LegalDoc = {
     {
       title: "Your rights",
       body: [
-        "You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object to processing based on legitimate interests (Art. 21). Please contact info@novadash.eu.",
+        "You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object to processing based on legitimate interests (Art. 21). You can withdraw a consent at any time with effect for the future (Art. 7(3)). Please contact info@novadash.eu.",
         "You may also lodge a complaint with a data protection supervisory authority, in Austria the Data Protection Authority (Datenschutzbehörde), Barichgasse 40–42, 1030 Vienna (www.dsb.gv.at).",
         "No automated decision-making, including profiling, takes place.",
       ],
@@ -656,6 +697,7 @@ const avvDe: LegalDoc = {
         [
           "Cloudflare, Inc. – Sicherheitsprüfung bei Registrierung und Anmeldung; technische Verbindungsdaten der Anmeldenden, keine Bestell- oder Käuferdaten – USA; Grundlage: EU-US Data Privacy Framework und EU-Standardvertragsklauseln",
           "Stripe (Stripe Managed Payments) und Link (Sold through Link, LLC) – Abrechnung des NovaDash-Abos; Kundennummer, Abo-Kennungen und eine Rechnungs-E-Mail, keine Bestell- oder Käuferdaten – Irland / USA; Grundlage: EU-US Data Privacy Framework und EU-Standardvertragsklauseln",
+          "Google Ireland Limited, Microsoft Ireland Operations Limited, Meta Platforms Ireland Limited – Erfolgsmessung von Werbeanzeigen, nur mit Einwilligung bei der Registrierung; die Klick-Kennung der Anzeige, über die sich der Kunde registriert hat, keine Bestell- oder Käuferdaten – Irland, Konzerne in den USA; eigene bzw. bei Meta gemeinsame Verantwortung, keine Unterauftragsverarbeiter",
         ],
       ],
     },
@@ -815,6 +857,7 @@ const avvEn: LegalDoc = {
         [
           "Cloudflare, Inc. – security check at registration and sign-in; technical connection data of the person signing in, no order or buyer data – USA; basis: EU-U.S. Data Privacy Framework and EU Standard Contractual Clauses",
           "Stripe (Stripe Managed Payments) and Link (Sold through Link, LLC) – billing of the NovaDash subscription; customer number, subscription identifiers and one billing email, no order or buyer data – Ireland / USA; basis: EU-U.S. Data Privacy Framework and EU Standard Contractual Clauses",
+          "Google Ireland Limited, Microsoft Ireland Operations Limited, Meta Platforms Ireland Limited – measuring the success of ads, only with consent at registration; the click identifier of the ad through which the Customer registered, no order or buyer data – Ireland, groups in the USA; own or, for Meta, joint responsibility, not sub-processors",
         ],
       ],
     },
