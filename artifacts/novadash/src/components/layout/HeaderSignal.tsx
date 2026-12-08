@@ -1,9 +1,9 @@
 import React from 'react';
+import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from '@/i18n';
 import { Link, useLocation } from 'wouter';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu } from 'lucide-react';
-import { DesignSwitch } from '@/components/DesignSwitch';
 
 // "Signal" design: warm-black bar, yellow underline on the active link, yellow CTA.
 export function SignalWordmark({ size = 24 }: { size?: number }) {
@@ -60,21 +60,19 @@ export function HeaderSignal() {
           })}
         </nav>
 
-        <div className="ml-auto flex items-center gap-4">
+        <div className="ml-auto flex items-center gap-2 sm:gap-4">
           <div className="hidden lg:flex items-center gap-2 text-xs">
             {langButton('de', t('nav.languageDe'))}
             <span className="text-white/20" aria-hidden="true">|</span>
             {langButton('en', t('nav.languageEn'))}
           </div>
-          {/* Desktop only; below lg both live in the menu. The wrapper does the hiding:
-              `hidden` on the items themselves loses to the switch's own inline-flex and to
-              the unlayered .nd-signal-btn rule, which pushed the menu button off phone screens. */}
-          <div className="hidden lg:flex items-center gap-4">
-            <DesignSwitch className="text-[#BDB8AC]" />
-            <Link href="/early-access" className="nd-signal-btn px-5 py-3 text-[15px]">
-              {t('nav.earlyAccess')}
-            </Link>
-          </div>
+          {/* On phones with the short label; hidden only below 380px, where it would push the menu button off screen. The wrapper span does the hiding: the button class sets display itself and beats Tailwind hidden classes. */}
+          <span className="hidden min-[380px]:inline-flex">
+            <a href={SIGNUP_URL} className="nd-signal-btn px-2.5 py-2 text-[13px] sm:px-3.5 sm:py-2.5 sm:text-[14px] lg:px-5 lg:py-3 lg:text-[15px] whitespace-nowrap">
+              <span className="lg:hidden">{t('nav.signupShort')}</span>
+              <span className="hidden lg:inline">{t('nav.signup')}</span>
+            </a>
+          </span>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
@@ -102,10 +100,9 @@ export function HeaderSignal() {
                 {langButton('de', t('nav.languageDe'))}
                 {langButton('en', t('nav.languageEn'))}
               </div>
-              <DesignSwitch className="text-[#BDB8AC]" />
-              <Link href="/early-access" onClick={() => setMobileOpen(false)} className="nd-signal-btn px-6 py-3">
-                {t('nav.earlyAccess')}
-              </Link>
+              <a href={SIGNUP_URL} onClick={() => setMobileOpen(false)} className="nd-signal-btn px-6 py-3">
+                {t('nav.signup')}
+              </a>
             </SheetContent>
           </Sheet>
         </div>

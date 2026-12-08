@@ -1,4 +1,5 @@
 import { useI18n } from '@/i18n';
+import { SIGNUP_URL } from "@/lib/signup";
 import { Link } from 'wouter';
 import { Logo } from '@/components/brand/LogoClassic';
 
@@ -39,7 +40,7 @@ export function FooterClassic() {
               <li><Link href="/funktionen" className="hover:text-[var(--color-primary)] transition-colors">{t('nav.features')}</Link></li>
               <li><Link href="/preise" className="hover:text-[var(--color-primary)] transition-colors">{t('nav.pricing')}</Link></li>
               <li><Link href="/funktionen" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.integrations')}</Link></li>
-              <li><Link href="/early-access" className="hover:text-[var(--color-primary)] transition-colors font-semibold">{t('nav.earlyAccess')}</Link></li>
+              <li><a href={SIGNUP_URL} className="hover:text-[var(--color-primary)] transition-colors font-semibold">{t('nav.signup')}</a></li>
             </ul>
           </div>
 

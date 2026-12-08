@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { SIGNUP_URL } from "@/lib/signup";
 
 // Design B page header: mono eyebrow, large title, muted subtitle.
 export function PageHero({ eyebrow, title, subtitle }: { eyebrow: string; title: string; subtitle?: string }) {
@@ -13,7 +14,7 @@ export function PageHero({ eyebrow, title, subtitle }: { eyebrow: string; title:
 
 // Closing call to action shared by the B subpages.
 
-export function CtaRow({ title, text, button, href = "/early-access" }: { title: string; text?: string; button: string; href?: string }) {
+export function CtaRow({ title, text, button, href = SIGNUP_URL }: { title: string; text?: string; button: string; href?: string }) {
   return (
     <section className="border-t border-[var(--color-border)]">
       <div className="mx-auto max-w-[1200px] px-6 py-[72px] flex flex-wrap gap-7 items-center justify-between">
@@ -21,7 +22,9 @@ export function CtaRow({ title, text, button, href = "/early-access" }: { title:
           <h2 className="mb-2.5 text-[30px] md:text-[38px] tracking-[-0.025em] font-bold">{title}</h2>
           {text && <p className="text-[17px] text-[var(--color-text-muted)]">{text}</p>}
         </div>
-        <Link href={href} className="nd-btn-lime px-6 py-4 text-base">{button}</Link>
+        {href.startsWith("http")
+          ? <a href={href} className="nd-btn-lime px-6 py-4 text-base">{button}</a>
+          : <Link href={href} className="nd-btn-lime px-6 py-4 text-base">{button}</Link>}
       </div>
     </section>
   );

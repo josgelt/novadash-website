@@ -7,6 +7,8 @@ export const translations = {
       about: "Über uns",
       contact: "Kontakt",
       earlyAccess: "Early Access",
+      signup: "14 Tage kostenlos testen",
+      signupShort: "Kostenlos testen",
       openApp: "App öffnen",
       menu: "Menü öffnen",
       close: "Menü schließen",
@@ -28,12 +30,12 @@ export const translations = {
     },
     seo: {
       home: {
-        title: "Order-Management für Marktplätze",
-        description: "NovaDash ist eine cloudbasierte Order-Management-Plattform für Händler im DACH-Raum: Bestellungen, Versand und Tracking an einer zentralen Stelle."
+        title: "Versandlabels für eBay und Online-Shops",
+        description: "NovaDash bündelt Bestellungen aus eBay, WooCommerce und Ecwid, erstellt Versandlabels für DHL, GLS, Sendcloud und SendDrop in Serie und meldet Sendungsnummern automatisch zurück. 14 Tage kostenlos testen."
       },
       features: {
         title: "Funktionen",
-        description: "Aufträge aus Amazon, eBay und Online-Shops, Versandlabels in Serie, Rückmeldung der Sendungsnummern, Retouren, Bestandsabgleich und Rechnungen – alle Funktionen von NovaDash im Überblick."
+        description: "Aufträge aus eBay und Online-Shops, Versandlabels in Serie, Rückmeldung der Sendungsnummern, Retouren, Bestandsabgleich und Rechnungen – alle Funktionen von NovaDash im Überblick."
       },
       pricing: {
         title: "Preise",
@@ -49,7 +51,7 @@ export const translations = {
       },
       earlyAccess: {
         title: "Early Access anfragen",
-        description: "Fragen Sie einen Zugang zu NovaDash an. Während des Pilotbetriebs nehmen wir neue Händler einzeln auf."
+        description: "Lieber zuerst persönlich sprechen? Schreiben Sie uns, auf welchen Marktplätzen Sie verkaufen – wir melden uns."
       },
       privacy: {
         title: "Datenschutzerklärung",
@@ -78,11 +80,11 @@ export const translations = {
     },
     home: {
       hero: {
-        badge: "Pilotbetrieb",
+        badge: "14 Tage kostenlos",
         title1: "Alle Marktplätze.",
         title2: "Eine Oberfläche.",
         subtitle: "Cloudbasiertes Order-Management für Händler im DACH-Raum. Verwalten Sie Bestellungen, Versand und Tracking an einer zentralen Stelle.",
-        cta1: "Early Access anfragen",
+        cta1: "14 Tage kostenlos testen",
         cta2: "Funktionen ansehen",
         imageAlt: "NovaDash Oberfläche",
         orderId: "Order ID",
@@ -90,7 +92,7 @@ export const translations = {
         statusValue: "SYNCED"
       },
       integration: "Anbindungen",
-      integrationText: "Für Händler, die bei Amazon, bei eBay oder im eigenen Shop mit WooCommerce oder Ecwid verkaufen – Versand mit DHL, GLS, Sendcloud oder SendDrop.",
+      integrationText: "Für Händler, die bei eBay oder im eigenen Shop mit WooCommerce oder Ecwid verkaufen – Versand mit DHL, GLS, Sendcloud oder SendDrop. Amazon folgt.",
       problems: {
         eyebrow: "Skalierbarkeit",
         title: "Wachsen Sie nicht aus Ihren Prozessen heraus.",
@@ -102,7 +104,7 @@ export const translations = {
           { title: "Manuelles Chaos", desc: "Bestellungen müssen aus diversen Kanälen abgetippt werden." },
           { title: "Versand-Fehler", desc: "Falsche Labels und verzögerter Versand schaden der Bewertung." },
           { title: "Tracking-Lücken", desc: "Kunden fragen 'Wo ist mein Paket?', weil Updates fehlen." },
-          { title: "Silo-Systeme", desc: "Ständiges Einloggen in Amazon, eBay und Versanddienstleister." }
+          { title: "Silo-Systeme", desc: "Ständiges Einloggen bei eBay, im Shop-System und bei Versanddienstleistern." }
         ]
       },
       features: {
@@ -111,7 +113,7 @@ export const translations = {
         title2: "Weniger Handarbeit.",
         subtitle: "Aufträge, Labels, Tracking und Retouren aus allen Kanälen in einer Oberfläche.",
         items: [
-          { title: "Eine Auftragsliste", desc: "Bestellungen von Amazon, eBay, WooCommerce und Ecwid laufen automatisch in einer Liste zusammen." },
+          { title: "Eine Auftragsliste", desc: "Bestellungen von eBay, WooCommerce und Ecwid laufen automatisch in einer Liste zusammen. Amazon folgt." },
           { title: "Labels in Serie", desc: "Aufträge markieren, Versanddienst wählen und alle Labels auf einmal erzeugen – mit DHL, GLS, Sendcloud oder SendDrop." },
           { title: "Sendungsverfolgung", desc: "Sendungsnummern gehen automatisch an die Marktplätze zurück, hängende Sendungen fallen auf." }
         ]
@@ -139,15 +141,15 @@ export const translations = {
         title: "Bereit für effizientes Order-Management?",
         title1: "Bereit für effizientes",
         title2: "Order-Management?",
-        subtitle: "Während des Pilotbetriebs nehmen wir neue Händler einzeln auf. Schreiben Sie uns, auf welchen Marktplätzen Sie verkaufen.",
-        button: "Early Access anfragen"
+        subtitle: "14 Tage kostenlos testen, danach 39 € im Monat inklusive Umsatzsteuer. Monatlich kündbar.",
+        button: "14 Tage kostenlos testen"
       }
     },
     pricing: {
       eyebrow: "Preise",
       title: "Preise",
       subtitle: "Ein Preis für jedes Bestellvolumen",
-      earlyAccess: "Preise inklusive Umsatzsteuer. Während des Pilotbetriebs nehmen wir neue Händler einzeln auf.",
+      earlyAccess: "Preise inklusive Umsatzsteuer. 14 Tage kostenlos testen, monatlich kündbar.",
       shippingNote: "Versandkosten rechnen Sie wie bisher direkt mit Ihrem Versanddienstleister ab.",
       tiers: [
         { name: "NovaDash", price: "39 € / Monat", features: ["Oder 390 € pro Jahr", "Alle Marktplätze und Versanddienste", "Versand- und Retourenlabels", "Print Client, Tracking, Retouren", "14 Tage kostenlos testen"] },
@@ -203,13 +205,13 @@ export const translations = {
     },
     earlyAccess: {
       title: "Early Access anfragen",
-      subtitle: "Während des Pilotbetriebs nehmen wir neue Händler einzeln auf",
-      badge: "Pilotbetrieb",
+      subtitle: "Lieber zuerst persönlich sprechen? Schreiben Sie uns, auf welchen Marktplätzen Sie verkaufen – wir melden uns.",
+      badge: "Persönlich",
       form: {
         name: "Name",
         email: "E-Mail",
         company: "Unternehmen",
-        marketplaces: "Genutzte Marktplätze (z.B. Amazon, eBay)",
+        marketplaces: "Genutzte Marktplätze (z. B. eBay, WooCommerce)",
         message: "Optionale Nachricht",
         submit: "Für Early Access bewerben",
         successTitle: "Anfrage erfolgreich",
@@ -220,7 +222,7 @@ export const translations = {
           name: "Max Mustermann",
           email: "max@unternehmen.de",
           company: "Unternehmen GmbH",
-          marketplaces: "z. B. Amazon, eBay, WooCommerce",
+          marketplaces: "z. B. eBay, WooCommerce, Ecwid",
           message: "Besondere Anforderungen oder Fragen?"
         },
         validation: {
@@ -274,6 +276,8 @@ export const translations = {
       about: "About Us",
       contact: "Contact",
       earlyAccess: "Early Access",
+      signup: "Start free trial",
+      signupShort: "Free trial",
       openApp: "Open App",
       menu: "Open menu",
       close: "Close menu",
@@ -295,12 +299,12 @@ export const translations = {
     },
     seo: {
       home: {
-        title: "Order Management for Marketplaces",
-        description: "NovaDash is a cloud-based order management platform for merchants in the DACH region: orders, shipping and tracking in one central place."
+        title: "Shipping labels for eBay and online shops",
+        description: "NovaDash brings together orders from eBay, WooCommerce and Ecwid, creates shipping labels for DHL, GLS, Sendcloud and SendDrop in batches and reports tracking numbers back automatically. 14-day free trial."
       },
       features: {
         title: "Features",
-        description: "Orders from Amazon, eBay and online shops, shipping labels in batches, tracking feedback, returns, stock sync and invoices – all NovaDash features at a glance."
+        description: "Orders from eBay and online shops, shipping labels in batches, tracking feedback, returns, stock sync and invoices – all NovaDash features at a glance."
       },
       pricing: {
         title: "Pricing",
@@ -316,7 +320,7 @@ export const translations = {
       },
       earlyAccess: {
         title: "Request Early Access",
-        description: "Request access to NovaDash. During the pilot phase we onboard new merchants one by one."
+        description: "Prefer to talk first? Tell us which marketplaces you sell on – we will get back to you."
       },
       privacy: {
         title: "Privacy Policy",
@@ -345,11 +349,11 @@ export const translations = {
     },
     home: {
       hero: {
-        badge: "Pilot phase",
+        badge: "14 days free",
         title1: "All Marketplaces.",
         title2: "One Interface.",
         subtitle: "Cloud-based order management for merchants in the DACH region. Manage orders, shipping and tracking from one central place.",
-        cta1: "Request Early Access",
+        cta1: "Start free trial",
         cta2: "View Features",
         imageAlt: "NovaDash Interface",
         orderId: "Order ID",
@@ -357,7 +361,7 @@ export const translations = {
         statusValue: "SYNCED"
       },
       integration: "Connections",
-      integrationText: "For businesses that sell on Amazon, on eBay or in their own WooCommerce or Ecwid shop – shipping with DHL, GLS, Sendcloud or SendDrop.",
+      integrationText: "For businesses that sell on eBay or in their own WooCommerce or Ecwid shop – shipping with DHL, GLS, Sendcloud or SendDrop. Amazon is coming.",
       problems: {
         eyebrow: "Scalability",
         title: "Don't outgrow your processes.",
@@ -369,7 +373,7 @@ export const translations = {
           { title: "Manual Chaos", desc: "Orders must be typed in from various channels." },
           { title: "Shipping Errors", desc: "Incorrect labels and delayed shipping harm ratings." },
           { title: "Tracking Gaps", desc: "Customers ask 'Where is my package?' because updates are missing." },
-          { title: "Siloed Systems", desc: "Constant logging into Amazon, eBay, and shipping providers." }
+          { title: "Siloed Systems", desc: "Constant logging into eBay, your shop system and shipping providers." }
         ]
       },
       features: {
@@ -378,7 +382,7 @@ export const translations = {
         title2: "Less manual work.",
         subtitle: "Orders, labels, tracking and returns from every channel in one interface.",
         items: [
-          { title: "One order list", desc: "Orders from Amazon, eBay, WooCommerce and Ecwid flow into one list automatically." },
+          { title: "One order list", desc: "Orders from eBay, WooCommerce and Ecwid flow into one list automatically. Amazon is coming." },
           { title: "Labels in batches", desc: "Select orders, pick a carrier and create all labels at once – with DHL, GLS, Sendcloud or SendDrop." },
           { title: "Shipment tracking", desc: "Tracking numbers go back to the marketplaces automatically, stuck shipments are flagged." }
         ]
@@ -406,15 +410,15 @@ export const translations = {
         title: "Ready for efficient order management?",
         title1: "Ready for efficient",
         title2: "order management?",
-        subtitle: "During the pilot phase we onboard new merchants one by one. Tell us which marketplaces you sell on.",
-        button: "Request early access"
+        subtitle: "Try free for 14 days, then €39 per month including VAT. Cancel monthly.",
+        button: "Start free trial"
       }
     },
     pricing: {
       eyebrow: "Pricing",
       title: "Pricing",
       subtitle: "One price for every order volume",
-      earlyAccess: "Prices include VAT. During the pilot phase we onboard new merchants one by one.",
+      earlyAccess: "Prices include VAT. 14-day free trial, cancel monthly.",
       shippingNote: "Shipping costs are billed directly by your carrier, as before.",
       tiers: [
         { name: "NovaDash", price: "€39 / month", features: ["Or €390 per year", "All marketplaces and carriers", "Shipping and return labels", "Print Client, tracking, returns", "Try free for 14 days"] },
@@ -470,13 +474,13 @@ export const translations = {
     },
     earlyAccess: {
       title: "Request Early Access",
-      subtitle: "During the pilot phase we onboard new merchants one by one",
-      badge: "Pilot phase",
+      subtitle: "Prefer to talk first? Tell us which marketplaces you sell on – we will get back to you.",
+      badge: "Personal",
       form: {
         name: "Name",
         email: "Email",
         company: "Company",
-        marketplaces: "Marketplaces used (e.g. Amazon, eBay)",
+        marketplaces: "Marketplaces used (e.g. eBay, WooCommerce)",
         message: "Optional Message",
         submit: "Apply for Early Access",
         successTitle: "Request successful",
@@ -487,7 +491,7 @@ export const translations = {
           name: "John Doe",
           email: "john@company.com",
           company: "Company Inc.",
-          marketplaces: "e.g. Amazon, eBay, WooCommerce",
+          marketplaces: "e.g. eBay, WooCommerce, Ecwid",
           message: "Special requirements or questions?"
         },
         validation: {
