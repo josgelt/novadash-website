@@ -1,0 +1,83 @@
+# Runbook: Vorab-gerenderte Seiten ausliefern (nginx, www.novadash.eu)
+
+Stand 2026-12-06. Gehört zum Zweig `claude/seo-vorrendern` (Bauplan „Sichtbarkeit Google, Bing, KI“, Stufe 1, im SaaS-Repo `docs/bauplan-sichtbarkeit-google-bing-ki.md`).
+
+**STOP-Gate:** Serveränderung. Nur mit Josefs ausdrücklicher Freigabe, und **nicht vor dem 14.12.2026**: Dem Pentester ist zugesagt, dass bis 13.12. an Server, nginx, Firewall und DNS nichts geändert wird.
+
+## Worum es geht
+
+Der Website-Build legt jetzt für jede Adresse eine fertige HTML-Datei ab (`dist/public/preise/index.html` usw.), dazu `404.html`, `robots.txt`, `sitemap.xml` und `llms.txt`.
+
+nginx muss diese Dateien auch ausliefern. Heute gilt im www-Block `try_files $uri /index.html;`. Das heißt: Gibt es die Datei genau unter diesem Namen, kommt sie, sonst immer die Startseite.
+
+- `robots.txt`, `sitemap.xml`, `llms.txt` kommen damit schon heute richtig an, ohne Änderung (echte Dateien unter genau diesem Namen).
+- `/preise`, `/funktionen` usw. bekämen aber die **Startseite** mit deren Titel und kanonischer Adresse „/“. Besucher merken nichts (die App zeichnet die richtige Seite), Roboter ohne JavaScript sehen aber Startseiten-Text unter `/preise`.
+- Unbekannte Adressen antworten mit „200 OK“ statt „404 nicht gefunden“.
+
+**Deshalb: Website-Deploy und diese nginx-Änderung im selben Schritt ausrollen.**
+
+## Die Änderung (vier Zeilen im www-Block)
+
+| Vorher | Nachher | Wozu |
+|---|---|---|
+| `index index.html;` | dahinter neu: `error_page 404 /404.html;` | echte Fehlerseite mit Status 404 |
+| `location ~ ^/(impressum\|datenschutz\|agb)/?$ {` | `location ~ ^/(impressum\|datenschutz\|agb\|avv)/?$ {` | AVV bekommt wie die anderen Rechtstexte `X-Robots-Tag: noindex` |
+| `try_files /index.html =404;` (Rechtstexte) | `try_files /$1/index.html =404;` | Rechtstexte bekommen ihre eigene Datei statt der Startseite |
+| `try_files $uri /index.html;` | `try_files $uri $uri/index.html =404;` | `/preise` → `preise/index.html`; Unbekanntes → 404 |
+
+Jede der vier Ausgangszeilen kommt in `/etc/nginx/sites-available/novadash` genau einmal vor (geprüft 2026-12-06, nur lesend).
+
+## Befehle (App-Server, `ssh josef@100.88.53.117`)
+
+Reihenfolge: erst der Website-Deploy (die Dateien müssen da sein), dann nginx.
+
+```bash
+# 1. Website ausrollen (Zweig muss vorher in replit-agent gemergt sein)
+sudo -i /usr/local/bin/deploy-website.sh
+ls /var/www/novadash-website/artifacts/novadash/dist/public/{404.html,preise/index.html,robots.txt,sitemap.xml}
+
+# 2. Sicherung
+sudo cp /etc/nginx/sites-available/novadash /root/nginx-novadash.backup-$(date +%Y-%m-%d)-vorrendern
+
+# 3. Die vier Zeilen ändern
+sudo sed -i \
+  -e 's#^\(\s*\)index index.html;$#\1index index.html;\n\1error_page 404 /404.html;#' \
+  -e 's#location ~ ^/(impressum|datenschutz|agb)/?\$ {#location ~ ^/(impressum|datenschutz|agb|avv)/?$ {#' \
+  -e 's#try_files /index.html =404;#try_files /$1/index.html =404;#' \
+  -e 's#try_files \$uri /index.html;#try_files $uri $uri/index.html =404;#' \
+  /etc/nginx/sites-available/novadash
+
+# 4. Kontrolle: Unterschied zur Sicherung zeigen, Syntax prüfen, erst dann neu laden
+sudo diff /root/nginx-novadash.backup-$(date +%Y-%m-%d)-vorrendern /etc/nginx/sites-available/novadash
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+Erwarteter `diff`: genau vier geänderte bzw. neue Zeilen, alle im Block `server_name www.novadash.eu`.
+
+## Prüfung danach
+
+```bash
+for p in / /funktionen /preise /ueber-uns /kontakt /impressum /avv /gibtsnicht; do
+  printf '%-12s ' "$p"
+  curl -s -o /tmp/p -w '%{http_code} ' "https://www.novadash.eu$p"
+  grep -o '<title>[^<]*' /tmp/p | sed 's/<title>//'
+done
+curl -sI https://www.novadash.eu/avv | grep -i x-robots
+curl -s https://www.novadash.eu/robots.txt | head -3
+curl -s https://www.novadash.eu/sitemap.xml | grep -c '<loc>'
+```
+
+Soll: jede Seite `200` mit eigenem Titel, `/gibtsnicht` → `404` „Seite nicht gefunden“, `/avv` mit `X-Robots-Tag: noindex, follow`, robots.txt beginnt mit dem Kommentar, Sitemap hat 5 Einträge.
+
+## Zurück
+
+```bash
+sudo cp /root/nginx-novadash.backup-<DATUM>-vorrendern /etc/nginx/sites-available/novadash
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+Die vorab gerenderten Dateien stören die alte Regel nicht: Die App erkennt, dass die gelieferte Datei zu einer anderen Adresse gehört, und zeichnet die richtige Seite (lokal geprüft).
+
+## Danach (Bauplan Stufe 3, Josef)
+
+Sitemap `https://www.novadash.eu/sitemap.xml` in der Google Search Console und den Bing Webmaster Tools einreichen.

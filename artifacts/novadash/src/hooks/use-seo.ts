@@ -1,37 +1,59 @@
 import { useEffect } from 'react';
+import { useLocation } from 'wouter';
 import { useI18n } from '@/i18n';
+import { SITE_URL, findPage, fullTitle, normalizePath } from '@/seo/site';
+
+// The pre-rendered HTML (scripts/prerender.mjs) already carries the full <head>
+// for each address. This hook only keeps it in step while a visitor navigates
+// inside the app (and switches DE/EN): it updates the existing tags instead of
+// adding new ones, so nothing is duplicated.
+function setMeta(attr: 'name' | 'property', key: string, content: string) {
+  let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attr, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+}
+
+function setCanonical(href: string) {
+  let el = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+  if (!el) {
+    el = document.createElement('link');
+    el.setAttribute('rel', 'canonical');
+    document.head.appendChild(el);
+  }
+  el.setAttribute('href', href);
+}
 
 export function useSEO(titleKey: string, descriptionKey: string, options: { noindex?: boolean } = {}) {
   const { t, lang } = useI18n();
+  const [location] = useLocation();
 
   useEffect(() => {
-    // Basic translation, if we want to pass specific strings we can, 
-    // but typically we can just resolve from translations.
     const title = t(titleKey);
     const description = t(descriptionKey);
+    const finalTitle = title !== titleKey ? fullTitle(title) : 'NovaDash';
+    const finalDescription = description !== descriptionKey ? description : '';
 
-    // Fallback if not found
-    const finalTitle = title !== titleKey ? `${title} | NovaDash` : 'NovaDash | Order Management Platform';
-    
     document.title = finalTitle;
-    
-    let metaDesc = document.querySelector('meta[name="description"]');
-    if (!metaDesc) {
-      metaDesc = document.createElement('meta');
-      metaDesc.setAttribute('name', 'description');
-      document.head.appendChild(metaDesc);
-    }
-    metaDesc.setAttribute('content', description !== descriptionKey ? description : 'Cloud-based multi-channel order management platform.');
-    
-  }, [t, titleKey, descriptionKey, lang]);
+    if (finalDescription) setMeta('name', 'description', finalDescription);
+    // Legal pages carry the operator's name; keep them out of search results.
+    setMeta('name', 'robots', options.noindex ? 'noindex, follow' : 'index, follow');
 
-  // Legal pages carry the operator's name; keep them out of search results.
-  useEffect(() => {
-    if (!options.noindex) return;
-    const meta = document.createElement('meta');
-    meta.setAttribute('name', 'robots');
-    meta.setAttribute('content', 'noindex, follow');
-    document.head.appendChild(meta);
-    return () => meta.remove();
-  }, [options.noindex]);
+    const page = findPage(location);
+    if (page) {
+      const path = normalizePath(location);
+      const url = path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`;
+      setCanonical(url);
+      setMeta('property', 'og:url', url);
+    }
+    setMeta('property', 'og:title', finalTitle);
+    setMeta('name', 'twitter:title', finalTitle);
+    if (finalDescription) {
+      setMeta('property', 'og:description', finalDescription);
+      setMeta('name', 'twitter:description', finalDescription);
+    }
+  }, [t, titleKey, descriptionKey, lang, location, options.noindex]);
 }
