@@ -60,17 +60,19 @@ export function HeaderSignal() {
           })}
         </nav>
 
-        <div className="ml-auto flex items-center gap-4">
+        <div className="ml-auto flex items-center gap-2 sm:gap-4">
           <div className="hidden lg:flex items-center gap-2 text-xs">
             {langButton('de', t('nav.languageDe'))}
             <span className="text-white/20" aria-hidden="true">|</span>
             {langButton('en', t('nav.languageEn'))}
           </div>
-          {/* Always visible: on phones with the short label. Wrapped spans switch the label, because the button class sets display itself and would beat Tailwind hidden/lg: classes. */}
-          <a href={SIGNUP_URL} className="nd-signal-btn px-3.5 py-2.5 text-[14px] lg:px-5 lg:py-3 lg:text-[15px] whitespace-nowrap">
-            <span className="lg:hidden">{t('nav.signupShort')}</span>
-            <span className="hidden lg:inline">{t('nav.signup')}</span>
-          </a>
+          {/* On phones with the short label; hidden only below 380px, where it would push the menu button off screen. The wrapper span does the hiding: the button class sets display itself and beats Tailwind hidden classes. */}
+          <span className="hidden min-[380px]:inline-flex">
+            <a href={SIGNUP_URL} className="nd-signal-btn px-2.5 py-2 text-[13px] sm:px-3.5 sm:py-2.5 sm:text-[14px] lg:px-5 lg:py-3 lg:text-[15px] whitespace-nowrap">
+              <span className="lg:hidden">{t('nav.signupShort')}</span>
+              <span className="hidden lg:inline">{t('nav.signup')}</span>
+            </a>
+          </span>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
