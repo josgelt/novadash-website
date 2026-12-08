@@ -58,7 +58,10 @@ export default function HomeSignal() {
                   <p className="mt-3 text-xs text-[#6B675C]">{c.cardNote}</p>
                 </div>
               </div>
-              <ol className="mt-5 flex items-center gap-2 text-[13px] text-[#CFCABE]" aria-label={lang === "de" ? "Ablauf" : "Process"}>
+              {/* Below sm the connector lines drop out and the steps may wrap: at full width the
+                  row needs ~414 px and widened the whole page on phones, pushing the header's
+                  menu button off screen. */}
+              <ol className="mt-5 flex flex-wrap sm:flex-nowrap items-center gap-2 text-[13px] text-[#CFCABE]" aria-label={lang === "de" ? "Ablauf" : "Process"}>
                 {c.steps.map((s, i) => (
                   <li key={s} className={`flex items-center gap-2 ${i < c.steps.length - 1 ? "flex-1" : ""}`}>
                     <span
@@ -68,7 +71,7 @@ export default function HomeSignal() {
                       {i === 0 ? "●" : "✓"}
                     </span>
                     <span>{s}</span>
-                    {i < c.steps.length - 1 && <span className="h-px min-w-6 flex-1 bg-white/15" aria-hidden="true"></span>}
+                    {i < c.steps.length - 1 && <span className="hidden sm:block h-px min-w-6 flex-1 bg-white/15" aria-hidden="true"></span>}
                   </li>
                 ))}
               </ol>

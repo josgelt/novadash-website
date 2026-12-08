@@ -66,10 +66,15 @@ export function HeaderSignal() {
             <span className="text-white/20" aria-hidden="true">|</span>
             {langButton('en', t('nav.languageEn'))}
           </div>
-          <DesignSwitch className="hidden lg:inline-flex text-[#BDB8AC]" />
-          <Link href="/early-access" className="hidden lg:inline-flex nd-signal-btn px-5 py-3 text-[15px]">
-            {t('nav.earlyAccess')}
-          </Link>
+          {/* Desktop only; below lg both live in the menu. The wrapper does the hiding:
+              `hidden` on the items themselves loses to the switch's own inline-flex and to
+              the unlayered .nd-signal-btn rule, which pushed the menu button off phone screens. */}
+          <div className="hidden lg:flex items-center gap-4">
+            <DesignSwitch className="text-[#BDB8AC]" />
+            <Link href="/early-access" className="nd-signal-btn px-5 py-3 text-[15px]">
+              {t('nav.earlyAccess')}
+            </Link>
+          </div>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
