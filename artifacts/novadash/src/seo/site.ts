@@ -9,11 +9,16 @@
 // on the imprint. Nothing here may contain it: the Organization carries the
 // brand and "Salzburg, Österreich" only, and the legal pages stay noindex.
 import { translations } from "../i18n/translations";
+import { guides, homeFaq, pricingFaq, type GuideId } from "../i18n/guides";
+import { plainText } from "../components/b/RichText";
 
 export const SITE_URL = "https://www.novadash.eu";
 export const OG_IMAGE = `${SITE_URL}/og-novadash.png`;
 const OG_IMAGE_WIDTH = 1200;
 const OG_IMAGE_HEIGHT = 630;
+// Sample view with made-up orders (the control-room panel of the home page);
+// source and command: scripts/screenshot-card.html.
+export const SCREENSHOT = `${SITE_URL}/images/novadash-auftragsliste.png`;
 
 export type SeoKey = keyof typeof translations.de.seo;
 
@@ -30,6 +35,8 @@ export interface PageMeta {
   crumb?: string;
   /** Pages that describe the product and its price get the SoftwareApplication block. */
   product?: boolean;
+  /** Guide, comparison and returns-portal pages (text in src/i18n/guides.ts). */
+  guide?: GuideId;
 }
 
 // Every route of src/App.tsx. scripts/prerender.mjs fails the build if a route
@@ -40,6 +47,10 @@ export const PAGES: PageMeta[] = [
   { path: "/preise", seo: "pricing", sitemap: true, crumb: "Preise", product: true },
   { path: "/ueber-uns", seo: "about", sitemap: true, crumb: "Über uns" },
   { path: "/kontakt", seo: "contact", sitemap: true, crumb: "Kontakt" },
+  { path: "/versandetiketten-drucken", seo: "guideLabels", sitemap: true, crumb: "Versandetiketten drucken", guide: "labels" },
+  { path: "/sendungsnummern-uebertragen", seo: "guideTracking", sitemap: true, crumb: "Sendungsnummern übertragen", guide: "tracking" },
+  { path: "/retourenportal", seo: "returnsPortal", sitemap: true, crumb: "Retourenportal", guide: "returnsPortal", product: true },
+  { path: "/billbee-alternative", seo: "billbee", sitemap: true, crumb: "Billbee-Alternative", guide: "billbee" },
   // Second path to the contact form, replaced as main call to action by the
   // direct sign-up (2026-12-06): thin duplicate of /kontakt, keep it out.
   { path: "/early-access", seo: "earlyAccess", noindex: true },
@@ -147,6 +158,15 @@ const SOFTWARE_APPLICATION = {
   inLanguage: "de",
   description: translations.de.seo.home.description,
   image: OG_IMAGE,
+  screenshot: SCREENSHOT,
+  featureList: [
+    "Bestellungen aus eBay, WooCommerce und Ecwid in einer Liste",
+    "Versandlabels in Serie für DHL, GLS, Sendcloud und SendDrop",
+    "Direktdruck am Etikettendrucker über den NovaDash Print Client (Windows, macOS)",
+    "Automatische Rückmeldung der Sendungsnummern",
+    "Retouren und Erstattungen, optionales Retourenportal für Käufer",
+    "Übergabe an den Fulfillment-Dienstleister LogoiX",
+  ],
   publisher: { "@id": `${SITE_URL}/#organization` },
   offers: [
     trialThen(39, "MON", "NovaDash monatlich"),
@@ -154,10 +174,56 @@ const SOFTWARE_APPLICATION = {
   ],
 };
 
+// Questions answered on the page, as shown there (answers without link markup).
+function faqPage(page: PageMeta, items: { q: string; a: string }[]) {
+  return {
+    "@type": "FAQPage",
+    "@id": `${canonicalUrl(page)}#faq`,
+    inLanguage: "de",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: plainText(item.a) },
+    })),
+  };
+}
+
+// Guides: the section headings that are questions, each with its first paragraph.
+function guideQuestions(id: GuideId) {
+  return guides[id].sections
+    .filter((s) => s.h.trim().endsWith("?"))
+    .map((s) => ({ q: s.h, a: s.p[0] }));
+}
+
+function article(page: PageMeta, id: GuideId) {
+  const g = guides[id];
+  return {
+    "@type": "Article",
+    "@id": `${canonicalUrl(page)}#article`,
+    headline: g.title,
+    description: seoText(page).description,
+    inLanguage: "de",
+    datePublished: g.published,
+    dateModified: g.modified,
+    image: g.image ? `${SITE_URL}${g.image.src}` : OG_IMAGE,
+    mainEntityOfPage: canonicalUrl(page),
+    // The brand is the author: no personal name anywhere outside the imprint.
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+  };
+}
+
 export function structuredData(page: PageMeta): object | null {
   if (page.noindex) return null;
   const graph: object[] = [ORGANIZATION, WEBSITE];
   if (page.product) graph.push(SOFTWARE_APPLICATION);
+  if (page.path === "/") graph.push(faqPage(page, homeFaq.items));
+  if (page.path === "/preise") graph.push(faqPage(page, pricingFaq.items));
+  if (page.guide) {
+    graph.push(article(page, page.guide));
+    const questions = guideQuestions(page.guide);
+    if (questions.length > 0) graph.push(faqPage(page, questions));
+  }
   if (page.crumb) {
     graph.push({
       "@type": "BreadcrumbList",
@@ -209,7 +275,7 @@ export function headTags(page: PageMeta): string {
       `<meta property="og:image" content="${OG_IMAGE}" />`,
       `<meta property="og:image:width" content="${OG_IMAGE_WIDTH}" />`,
       `<meta property="og:image:height" content="${OG_IMAGE_HEIGHT}" />`,
-      `<meta property="og:image:alt" content="NovaDash – Versandlabels für eBay und Online-Shops" />`,
+      `<meta property="og:image:alt" content="NovaDash – Versandsoftware für eBay und Online-Shops" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="${esc(t)}" />`,
       `<meta name="twitter:description" content="${esc(description)}" />`,
@@ -259,6 +325,21 @@ export function llmsTxt(): string {
     "",
     "NovaDash ist eine Web-Software (SaaS) für Händler in Österreich, Deutschland und der Schweiz. Sitz: Salzburg, Österreich. Server in der EU. Oberfläche auf Deutsch.",
     "",
+    "## Fakten (Stand Dezember 2026)",
+    "",
+    "- Art: Versandsoftware für kleine und mittlere Händler, die auf mehreren Kanälen verkaufen",
+    "- Angebunden: eBay, WooCommerce, Ecwid; die Anbindung an Amazon ist in Vorbereitung",
+    "- Versanddienste: DHL, GLS, Sendcloud, SendDrop; Fulfillment: LogoiX",
+    "- Druck: NovaDash Print Client für Windows und macOS, direkt am Etikettendrucker",
+    "- Preis: 39 € pro Monat oder 390 € pro Jahr inklusive Umsatzsteuer, fest, ohne Staffeln nach Bestellvolumen und ohne Aufpreis je Marktplatz",
+    "- Retourenportal für Käufer: zusätzlich 7,99 € pro Monat oder 79,90 € pro Jahr",
+    "- Test: 14 Tage kostenlos, danach monatlich kündbar",
+    "- Daten: Server in Helsinki, Finnland (EU); Käuferdaten verschlüsselt (AES-256-GCM), Löschung 30 Tage nach der Zustellung; Zwei-Faktor-Anmeldung",
+    "- Kein Rechnungsprogramm: Rechnungen gehören nicht zum Standardumfang",
+    "",
+    "## Häufige Fragen",
+    "",
+    ...homeFaq.items.flatMap((item) => [`### ${item.q}`, "", plainText(item.a), ""]),
     "## Seiten",
     "",
     ...PAGES.filter((p) => p.sitemap && !p.noindex).map(

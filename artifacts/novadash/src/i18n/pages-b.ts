@@ -5,6 +5,8 @@
 // josgelt/nova, checked 2026-12-02). Amazon is named only descriptively in
 // running text (Solution Provider Portal Agreement §12.2): never in headings,
 // eyebrows, tags or buttons, no logo, no partner/official wording.
+// Cross-links are written as "[label](/path)" inside the German texts and
+// rendered by components/b/RichText.
 
 export const pagesB = {
   de: {
@@ -14,10 +16,10 @@ export const pagesB = {
       subtitle: "Ein Arbeitsplatz für Aufträge, Labels, Druck, Tracking und Retouren – für Händler, die auf mehreren Marktplätzen verkaufen.",
       sections: [
         { n: "[01]", t: "Aufträge aus allen Kanälen", d: "Neue Bestellungen von eBay, WooCommerce und Ecwid laufen automatisch ein – sortiert, durchsuchbar, ohne Doppelte. Stornierungswünsche von Käufern sind direkt am Auftrag sichtbar. Die Anbindung an Amazon folgt, sobald Amazon sie freigegeben hat.", tags: ["Marktplätze", "Online-Shops"] },
-        { n: "[02]", t: "Versandlabels in Serie", d: "Aufträge markieren, Versanddienst wählen, alle Labels auf einmal erzeugen – auch Retourenlabels.", tags: ["DHL", "GLS", "Sendcloud", "SendDrop"] },
+        { n: "[02]", t: "Versandlabels in Serie", d: "Aufträge markieren, Versanddienst wählen, alle Labels auf einmal erzeugen – auch Retourenlabels. Wie das Schritt für Schritt geht, steht im Ratgeber [Versandetiketten in Serie drucken](/versandetiketten-drucken).", tags: ["DHL", "GLS", "Sendcloud", "SendDrop"] },
         { n: "[03]", t: "Drucken ohne Umweg", d: "Der NovaDash Print Client schickt Labels direkt an Ihren Etikettendrucker. Kein Herunterladen, kein Öffnen, kein Druckdialog.", tags: ["Windows", "macOS"] },
-        { n: "[04]", t: "Tracking und Rückmeldung", d: "Sendungsnummern gehen automatisch an den Marktplatz zurück. Hängende Sendungen ohne neuen Status fallen auf, bevor der Kunde fragt.", tags: ["Automatische Rückmeldung", "Sendungsverfolgung"] },
-        { n: "[05]", t: "Retouren im Griff", d: "Rücksendungen und Erstattungen aus allen Kanälen an einem Ort. Auf Wunsch mit eigenem Retourenportal für Ihre Käufer.", tags: ["Erstattungen", "Retourenportal"] },
+        { n: "[04]", t: "Tracking und Rückmeldung", d: "Sendungsnummern gehen [automatisch an den Marktplatz zurück](/sendungsnummern-uebertragen). Hängende Sendungen ohne neuen Status fallen auf, bevor der Kunde fragt.", tags: ["Automatische Rückmeldung", "Sendungsverfolgung"] },
+        { n: "[05]", t: "Retouren im Griff", d: "Rücksendungen und Erstattungen aus allen Kanälen an einem Ort. Auf Wunsch mit [eigenem Retourenportal](/retourenportal) für Ihre Käufer, für 7,99 € im Monat zusätzlich – alle [Preise](/preise) auf einen Blick.", tags: ["Erstattungen", "Retourenportal"] },
         { n: "[06]", t: "Fulfillment angebunden", d: "Aufträge können an einen Fulfillment-Dienstleister übergeben werden, der Rückmeldungen laufen wieder in NovaDash zusammen.", tags: ["LogoiX"] },
         { n: "[07]", t: "Bestände abgleichen", d: "Mengen aus NovaDash oder aus Ihrem Fulfillment-Lager gehen regelmäßig an Ihre Angebote bei eBay, nach der Freigabe auch bei Amazon. Verkäufe, Stornierungen und Retouren verändern den Bestand automatisch.", tags: ["Automatisch", "Fulfillment-Lager"] },
         { n: "[08]", t: "Salden und Auszahlungen", d: "Auszahlungen und Salden Ihres eBay-Kontos auf einen Blick. Nach der Freigabe durch Amazon sehen Sie auch Ihre Amazon-Auszahlungen und fordern sie direkt aus NovaDash an.", tags: ["Marktplatzkonten"] },
@@ -61,14 +63,14 @@ export const pagesB = {
         monthly: "39 €",
         monthlyUnit: "pro Monat",
         yearly: "oder 390 € pro Jahr – zwei Monate geschenkt",
-        includes: ["Alle Marktplätze und Versanddienste", "Versandlabels und Retourenlabels", "Print Client für den Etikettendrucker", "Tracking-Rückmeldung an die Marktplätze", "Retouren und Erstattungen", "Zwei-Faktor-Anmeldung"],
+        includes: ["Alle Marktplätze und Versanddienste", "Versandlabels und Retourenlabels", "[Print Client für den Etikettendrucker](/funktionen)", "Tracking-Rückmeldung an die Marktplätze", "Retouren und Erstattungen", "Zwei-Faktor-Anmeldung"],
         cta: "14 Tage kostenlos testen",
       },
       addon: {
         name: "RETOURENPORTAL",
         price: "+ 7,99 € pro Monat",
         yearly: "oder 79,90 € pro Jahr",
-        d: "Ihre Käufer melden Rücksendungen selbst an und erhalten das Retourenlabel direkt – ohne E-Mail-Pingpong.",
+        d: "Ihre Käufer melden Rücksendungen selbst an und erhalten das Retourenlabel direkt – ohne E-Mail-Pingpong. [So funktioniert das Retourenportal](/retourenportal).",
       },
       notes: [
         "Preise inklusive Umsatzsteuer.",
@@ -81,9 +83,9 @@ export const pagesB = {
       title: "Aus dem Handel. Für den Handel.",
       subtitle: "NovaDash entsteht in Salzburg – aus der eigenen Erfahrung, Bestellungen von mehreren Marktplätzen gleichzeitig zu versenden.",
       blocks: [
-        { t: "Warum es NovaDash gibt", d: "Wer auf eBay, Amazon und im eigenen Shop verkauft, arbeitet in drei Backends, druckt aus drei Portalen und pflegt Sendungsnummern von Hand nach. NovaDash fasst diese Arbeit an einem Ort zusammen." },
+        { t: "Warum es NovaDash gibt", d: "Wer auf eBay, Amazon und im eigenen Shop verkauft, arbeitet in drei Backends, druckt aus drei Portalen und pflegt Sendungsnummern von Hand nach. Die [Versandsoftware NovaDash](/) fasst diese Arbeit an einem Ort zusammen." },
         { t: "Wie wir arbeiten", d: "Wir bauen zuerst das, was im Versandalltag Zeit kostet, und prüfen jede Funktion mit echten Bestellungen von Pilot-Händlern, bevor sie für alle freigeschaltet wird." },
-        { t: "Worauf Sie sich verlassen können", d: "Käuferdaten werden verschlüsselt gespeichert und 30 Tage nach der Zustellung gelöscht, die Server stehen in der EU, und jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen." },
+        { t: "Worauf Sie sich verlassen können", d: "Käuferdaten werden [verschlüsselt gespeichert](/funktionen) und 30 Tage nach der Zustellung gelöscht, die Server stehen in der EU, und jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen." },
       ],
       cta: "Kontakt aufnehmen",
     },

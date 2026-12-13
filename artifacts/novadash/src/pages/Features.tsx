@@ -5,6 +5,7 @@ import { useDesign } from "@/theme";
 import { pagesB } from "@/i18n/pages-b";
 import { homeB } from "@/i18n/home-b";
 import { PageHero, CtaRow } from "@/components/b/PageHero";
+import { RichText } from "@/components/b/RichText";
 import FeaturesClassic from "./FeaturesClassic";
 
 export default function Features() {
@@ -29,7 +30,7 @@ function FeaturesB() {
             <article key={s.n} className="bg-[var(--color-surface)] px-7 pt-8 pb-9">
               <div className="nd-mono mb-4 text-xs text-[var(--color-primary)]">{s.n}</div>
               <h2 className="mb-2.5 text-[22px] tracking-[-0.015em] font-semibold">{s.t}</h2>
-              <p className="mb-5 text-[15px] leading-relaxed text-[var(--color-text-muted)]">{s.d}</p>
+              <p className="mb-5 text-[15px] leading-relaxed text-[var(--color-text-muted)]"><RichText text={s.d} /></p>
               <ul className="flex flex-wrap gap-2" aria-label={s.t}>
                 {s.tags.map((tag) => (
                   <li key={tag} className="nd-mono rounded border border-[var(--color-border)] px-2 py-1 text-[11px] text-[var(--color-faint)]">

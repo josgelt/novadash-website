@@ -3,6 +3,8 @@ import { SIGNUP_URL } from "@/lib/signup";
 import { useI18n } from "@/i18n";
 import { useSEO } from "@/hooks/use-seo";
 import { homeB } from "@/i18n/home-b";
+import { homeFaq } from "@/i18n/guides";
+import { FaqList } from "@/components/b/Faq";
 import { useDesign } from "@/theme";
 import HomeClassic from "./HomeClassic";
 import HomeSignal from "./HomeSignal";
@@ -98,13 +100,24 @@ function HomeB() {
             {c.features.map((f) => (
               <div key={f.n} className="bg-[var(--color-bg)] px-7 pt-8 pb-9">
                 <div className="nd-mono mb-[18px] text-xs text-[var(--color-primary)]">{f.n}</div>
-                <h3 className="mb-2.5 text-[22px] tracking-[-0.015em] font-semibold">{f.t}</h3>
+                <h2 className="mb-2.5 text-[22px] tracking-[-0.015em] font-semibold">{f.t}</h2>
                 <p className="text-[15px] leading-relaxed text-[var(--color-text-muted)]">{f.d}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
+
+      {/* Questions and answers; German only (see Guide.tsx) */}
+      {lang === "de" && (
+        <section className="border-t border-[var(--color-border)]">
+          <div className="mx-auto max-w-[1200px] px-6 pt-20 pb-16">
+            <p className="nd-mono mb-4 text-[13px] tracking-[0.04em] text-[var(--color-primary)]">{homeFaq.eyebrow}</p>
+            <h2 className="mb-8 max-w-[860px] text-[28px] md:text-[34px] leading-tight tracking-[-0.025em] font-bold">{homeFaq.title}</h2>
+            <FaqList items={homeFaq.items} />
+          </div>
+        </section>
+      )}
 
       {/* CTA */}
       <section className="mx-auto max-w-[1200px] px-6 pt-6 pb-[88px] flex flex-wrap gap-7 items-center justify-between">

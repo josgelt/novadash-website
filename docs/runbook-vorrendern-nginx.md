@@ -57,7 +57,7 @@ Erwarteter `diff`: genau vier geänderte bzw. neue Zeilen, alle im Block `server
 ## Prüfung danach
 
 ```bash
-for p in / /funktionen /preise /ueber-uns /kontakt /impressum /avv /gibtsnicht; do
+for p in / /funktionen /preise /ueber-uns /kontakt /versandetiketten-drucken /sendungsnummern-uebertragen /retourenportal /billbee-alternative /impressum /avv /gibtsnicht; do
   printf '%-12s ' "$p"
   curl -s -o /tmp/p -w '%{http_code} ' "https://www.novadash.eu$p"
   grep -o '<title>[^<]*' /tmp/p | sed 's/<title>//'
@@ -65,9 +65,10 @@ done
 curl -sI https://www.novadash.eu/avv | grep -i x-robots
 curl -s https://www.novadash.eu/robots.txt | head -3
 curl -s https://www.novadash.eu/sitemap.xml | grep -c '<loc>'
+curl -s https://www.novadash.eu/googled6692eef5c6005ac.html
 ```
 
-Soll: jede Seite `200` mit eigenem Titel, `/gibtsnicht` → `404` „Seite nicht gefunden“, `/avv` mit `X-Robots-Tag: noindex, follow`, robots.txt beginnt mit dem Kommentar, Sitemap hat 5 Einträge.
+Soll: jede Seite `200` mit eigenem Titel, `/gibtsnicht` → `404` „Seite nicht gefunden“, `/avv` mit `X-Robots-Tag: noindex, follow`, robots.txt beginnt mit dem Kommentar, Sitemap hat 9 Einträge (seit 2026-12-13: vier Ratgeber- und Vergleichsseiten dazu), die Google-Datei antwortet mit `google-site-verification: googled6692eef5c6005ac.html`.
 
 ## Zurück
 
@@ -78,6 +79,6 @@ sudo nginx -t && sudo systemctl reload nginx
 
 Die vorab gerenderten Dateien stören die alte Regel nicht: Die App erkennt, dass die gelieferte Datei zu einer anderen Adresse gehört, und zeichnet die richtige Seite (lokal geprüft).
 
-## Danach (Bauplan Stufe 3, Josef)
+## Danach (Bauplan Stufe 3)
 
-Sitemap `https://www.novadash.eu/sitemap.xml` in der Google Search Console und den Bing Webmaster Tools einreichen.
+Die Property `https://www.novadash.eu/` ist in der Google Search Console seit 2026-12-13 angelegt, aber noch unbestätigt. Der Besitznachweis ist die Datei `artifacts/novadash/public/googled6692eef5c6005ac.html`; sie geht mit dem Website-Deploy live und darf danach nicht gelöscht werden. Nach dem Deploy: in der Search Console „Bestätigen“ klicken, dann die Sitemap `https://www.novadash.eu/sitemap.xml` einreichen. Bing Webmaster Tools: Übernahme aus der Search Console.
