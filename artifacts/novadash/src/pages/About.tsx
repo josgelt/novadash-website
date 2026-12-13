@@ -21,7 +21,7 @@ function AboutB() {
       <PageHero eyebrow={c.eyebrow} title={c.title} subtitle={c.subtitle} />
 
       <section className="mx-auto max-w-[1200px] px-6 pb-20">
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-px bg-[var(--color-border)] border border-[var(--color-border)] rounded-xl overflow-hidden">
+        <div className={`grid ${c.blocks.length % 2 === 0 ? "grid-cols-1 md:grid-cols-2" : "grid-cols-[repeat(auto-fit,minmax(280px,1fr))]"} gap-px bg-[var(--color-border)] border border-[var(--color-border)] rounded-xl overflow-hidden`}>
           {c.blocks.map((b, i) => (
             <article key={b.t} className="bg-[var(--color-surface)] px-7 pt-8 pb-9">
               <div className="nd-mono mb-4 text-xs text-[var(--color-primary)]">[0{i + 1}]</div>
