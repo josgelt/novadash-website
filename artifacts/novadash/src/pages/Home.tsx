@@ -70,6 +70,14 @@ function HomeB() {
           <div className="overflow-x-auto rounded-lg border border-[var(--color-border)]">
             <table className="w-full min-w-[720px] border-collapse text-sm">
               <caption className="sr-only">{c.sampleNote}</caption>
+              <thead className="sr-only">
+                <tr>
+                  {(lang === "de"
+                    ? ["Auftrag", "Artikel", "Kanal", "Versanddienst", "Status"]
+                    : ["Order", "Item", "Channel", "Carrier", "Status"]
+                  ).map((h) => <th key={h} scope="col">{h}</th>)}
+                </tr>
+              </thead>
               <tbody>
                 {SAMPLE_ROWS.map((r, i) => (
                   <tr key={r.id} className={i > 0 ? "border-t border-[var(--color-border)]" : ""}>
