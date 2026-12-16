@@ -83,7 +83,8 @@ export const pagesB = {
       title: "Aus dem Handel. Für den Handel.",
       subtitle: "NovaDash entsteht in Salzburg – aus der eigenen Erfahrung, Bestellungen von mehreren Marktplätzen gleichzeitig zu versenden.",
       blocks: [
-        { t: "Warum es NovaDash gibt", d: "Wer auf eBay, Amazon und im eigenen Shop verkauft, arbeitet in drei Backends, druckt aus drei Portalen und pflegt Sendungsnummern von Hand nach. Die [Versandsoftware NovaDash](/) fasst diese Arbeit an einem Ort zusammen." },
+        { t: "Warum es NovaDash gibt", d: "Wir haben selbst so angefangen: Verkauf auf Amazon und eBay, ohne Vorwissen. Die Etiketten kamen erst über Sendcloud, später über SendDrop, die Bestellungen standen in Excel-Listen, und jede Sendungsnummer wurde von Hand nachgetragen. Aus den Listen wurde Schritt für Schritt ein Programm, das diese Arbeit selbst erledigt. Die [Versandsoftware NovaDash](/) soll anderen Händlern diesen Umweg ersparen." },
+        { t: "Für wen wir bauen", d: "Für Händler, die mit dem Online-Verkauf anfangen oder wachsen und Ordnung in ihre Bestellungen bringen wollen. NovaDash bleibt deshalb bewusst einfach: Verkaufskanäle verbinden, Bestellungen in einer Liste sehen, Labels drucken. Rechnungen und Buchhaltung bleiben in dem Programm, das Sie dafür schon nutzen." },
         { t: "Wie wir arbeiten", d: "Wir bauen zuerst das, was im Versandalltag Zeit kostet, und prüfen jede Funktion mit echten Bestellungen von Pilot-Händlern, bevor sie für alle freigeschaltet wird." },
         { t: "Worauf Sie sich verlassen können", d: "Käuferdaten werden [verschlüsselt gespeichert](/funktionen) und 30 Tage nach der Zustellung gelöscht, die Server stehen in der EU, und jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen." },
       ],

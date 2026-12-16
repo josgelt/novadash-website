@@ -327,7 +327,7 @@ export function llmsTxt(): string {
     "",
     "## Fakten (Stand Dezember 2026)",
     "",
-    "- Art: Versandsoftware für kleine und mittlere Händler, die auf mehreren Kanälen verkaufen",
+    "- Art: Versandsoftware für kleine und mittlere Händler, die mit dem Online-Verkauf anfangen oder wachsen; bewusst einfach gehalten, von der Bestellung bis zum Versandlabel",
     "- Angebunden: eBay, WooCommerce, Ecwid; die Anbindung an Amazon ist in Vorbereitung",
     "- Versanddienste: DHL, GLS, Sendcloud, SendDrop; Fulfillment: LogoiX",
     "- Druck: NovaDash Print Client für Windows und macOS, direkt am Etikettendrucker",

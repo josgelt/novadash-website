@@ -30,9 +30,10 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
   items: [
     {
       q: "Für wen ist NovaDash gedacht?",
-      a: "NovaDash ist für kleine und mittlere Händler gedacht, die auf mehreren Kanälen verkaufen, zum Beispiel auf eBay und im eigenen Online-Shop, und ihre Pakete selbst versenden oder an einen Fulfillment-Dienstleister übergeben. Die Versandsoftware ersetzt das Wechseln zwischen mehreren Backends durch einen Arbeitsplatz für Aufträge, Labels, Druck, Tracking und Retouren.",
+      a: "NovaDash ist für kleine und mittlere Händler gedacht, die mit dem Online-Verkauf anfangen oder wachsen und Ordnung in ihre Bestellungen bringen wollen. Die Versandsoftware holt die Bestellungen aus eBay und dem eigenen Online-Shop in eine Liste und führt von dort auf geradem Weg bis zum gedruckten Versandlabel.",
       more: [
-        "NovaDash entsteht in Salzburg, aus der eigenen Erfahrung, Bestellungen von mehreren Marktplätzen gleichzeitig zu versenden. Mehr dazu steht unter [Warum es NovaDash gibt](/ueber-uns).",
+        "NovaDash ist bewusst schlank gehalten: keine Warenwirtschaft und kein Rechnungsprogramm, sondern Aufträge, Labels, Druck, Tracking und Retouren an einem Arbeitsplatz. Wer bisher mit Excel-Listen und mehreren Portalen arbeitet, ersetzt genau diese Handarbeit.",
+        "NovaDash entsteht in Salzburg, aus der eigenen Erfahrung als Händler. Mehr dazu steht unter [Warum es NovaDash gibt](/ueber-uns).",
       ],
     },
     {
@@ -496,10 +497,11 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Für wen passt NovaDash besser?",
         p: [
-          "NovaDash passt besser, wenn Ihr Engpass der Versand ist und Ihre Kosten nicht mit jeder Bestellung steigen sollen.",
+          "NovaDash passt besser, wenn Ihr Engpass der Versand ist, Sie ein überschaubares Programm ohne lange Einarbeitung suchen und Ihre Kosten nicht mit jeder Bestellung steigen sollen.",
         ],
         list: [
           "Sie verkaufen auf eBay und im eigenen Shop mit WooCommerce oder Ecwid.",
+          "Sie fangen mit dem Online-Verkauf an oder arbeiten bisher mit Excel-Listen und wollen nur das, was es von der Bestellung bis zum Label braucht.",
           "Sie wollen einen Preis, der mit wachsender Bestellzahl nicht steigt.",
           "Sie wollen [Etiketten in Serie](/versandetiketten-drucken) erzeugen und direkt am Etikettendrucker drucken.",
           "Sie wollen Ihren Käufern ein [Retourenportal](/retourenportal) anbieten.",
