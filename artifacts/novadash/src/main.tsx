@@ -2,6 +2,7 @@ import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App";
 import { getDesign, getTheme } from "./theme";
 import { normalizePath } from "./seo/site";
+import { SIGNUP_BASE_URL, SIGNUP_URL } from "./lib/signup";
 import "./theme";
 import "./fonts";
 import "./index.css";
@@ -21,6 +22,15 @@ const matches =
   getTheme() === "dark";
 
 if (matches) {
+  // A visitor from an ad has a click ID in the address, which belongs on the
+  // sign-up links (lib/signup.ts). The finished HTML carries the plain links,
+  // and hydrating never changes an attribute that differs, so the click ID
+  // would be lost. Set the links first; then the HTML matches what React draws.
+  if (SIGNUP_URL !== SIGNUP_BASE_URL) {
+    for (const link of container.querySelectorAll("a")) {
+      if (link.getAttribute("href") === SIGNUP_BASE_URL) link.setAttribute("href", SIGNUP_URL);
+    }
+  }
   hydrateRoot(container, <App />);
 } else {
   container.textContent = "";
