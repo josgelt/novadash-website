@@ -90,7 +90,7 @@ const privacyDe: LegalDoc = {
           "Bestelldaten: Name, Lieferanschrift, E-Mail-Adresse und Telefonnummer, soweit der Marktplatz sie übermittelt, bestellte Artikel, Mengen, Preise und Bestellnummern",
           "Versanddaten: Sendungsnummern, Versanddienst, Paketstatus, Versand- und Retourenlabels",
           "Retourendaten: Rücksendegrund, Status und Erstattungsbeträge",
-          "Rechnungen und Zollerklärungen, die NovaDash im Namen des Händlers erstellt, sofern diese Funktion für sein Konto freigeschaltet ist",
+          "Rechnungen und Zollerklärungen, die NovaDash im Namen des Händlers erstellt, sofern der Händler diese Funktionen nutzt",
         ],
         "NovaDash verwendet diese Daten ausschließlich, um für den jeweiligen Händler Bestellungen abzuwickeln:",
         [
@@ -253,7 +253,7 @@ const privacyEn: LegalDoc = {
           "Order data: name, delivery address, email address and phone number where the marketplace provides them, ordered items, quantities, prices and order numbers",
           "Shipping data: tracking numbers, carrier, parcel status, shipping and return labels",
           "Returns data: return reason, status and refund amounts",
-          "Invoices and customs declarations that NovaDash creates in the merchant’s name, if this feature is activated for the merchant’s account",
+          "Invoices and customs declarations that NovaDash creates in the merchant’s name, if the merchant uses these features",
         ],
         "NovaDash uses this data exclusively to process orders for the respective merchant:",
         [
@@ -363,7 +363,7 @@ const termsDe: LegalDoc = {
     {
       title: "Leistungen",
       body: [
-        "Der Anbieter stellt dem Kunden NovaDash als webbasierte Software (Software as a Service) über das Internet zur Verfügung. Der Leistungsumfang ergibt sich aus dem gebuchten Abo (Grundpaket und gebuchte Erweiterungen wie das Retourenportal) bzw. der individuellen Vereinbarung.",
+        "Der Anbieter stellt dem Kunden NovaDash als webbasierte Software (Software as a Service) über das Internet zur Verfügung. Der Leistungsumfang ergibt sich aus dem gebuchten Abo (Grundpaket und gebuchte Erweiterungen wie das Retourenportal oder Rechnungen) bzw. der individuellen Vereinbarung.",
         "NovaDash verbindet sich mit Diensten Dritter (insbesondere Marktplätzen und Versanddienstleistern). Deren Verfügbarkeit, Schnittstellen und Bedingungen liegen außerhalb des Einflusses des Anbieters. Ändert ein Drittanbieter seine Schnittstelle, passt der Anbieter die Anbindung in angemessener Frist an; ein Anspruch auf eine bestimmte Integration besteht nicht.",
         "Der Anbieter entwickelt NovaDash laufend weiter und darf Funktionen ändern, sofern der vertragliche Kernnutzen erhalten bleibt. In der Pilot- und Early-Access-Phase können Funktionen eingeschränkt oder vorläufig sein.",
       ],
@@ -386,6 +386,18 @@ const termsDe: LegalDoc = {
       ],
     },
     {
+      title: "Erweiterung „Rechnungen“",
+      body: [
+        "Mit der Erweiterung „Rechnungen“ kann der Kunde in NovaDash Rechnungen zu seinen Bestellungen sowie Stornorechnungen und Rechnungskorrekturen erstellen. Aussteller dieser Belege ist ausschließlich der Kunde; sie ergehen in seinem Namen an seine Käufer. Der Anbieter stellt nur das Werkzeug bereit und wird weder Aussteller der Belege noch Vertragspartner der Käufer.",
+        "Die Erweiterung steht Kunden mit Sitz in Österreich oder Deutschland offen.",
+        "Vor der ersten Rechnung legt der Kunde in NovaDash seine steuerlichen Angaben fest, insbesondere Sitzland, Besteuerung (Kleinunternehmer oder regelbesteuert), Teilnahme am One-Stop-Shop (OSS) sowie UID-Nummer bzw. Steuernummer, und bestätigt, dass er für den Inhalt seiner Rechnungen verantwortlich ist. Ändert er die Angaben, bestätigt er sie erneut. NovaDash wendet die Angaben an und weist auf erkennbare Widersprüche hin, prüft sie aber nicht auf Richtigkeit. Der Anbieter erbringt keine Steuer- oder Rechtsberatung.",
+        "Der Kunde ist für Inhalt, Richtigkeit und steuerliche Behandlung seiner Rechnungen verantwortlich und prüft sie, bevor er sie weitergibt. Fehlerhafte Rechnungen berichtigt er über Storno oder Rechnungskorrektur in NovaDash.",
+        "Ohne gebuchte Erweiterung und im Lesemodus kann der Kunde keine neuen Rechnungen erstellen. Bereits erstellte Rechnungen kann er weiterhin abrufen, herunterladen, exportieren, stornieren und korrigieren.",
+        "Die gesetzliche Aufbewahrungspflicht für die Rechnungen liegt beim Kunden. Er kann die Belege jederzeit exportieren. Wie lange NovaDash die Belege speichert, regelt der Vertrag über die Auftragsverarbeitung ({avv}).",
+        "Der Anbieter kann das Erstellen neuer Rechnungen für ein Konto sperren, wenn ein begründeter Verdacht auf Missbrauch oder auf offensichtlich falsche steuerliche Angaben besteht. Die Sperre wird dem Kunden in NovaDash angezeigt. Abrufen, Exportieren, Stornieren und Korrigieren bestehender Rechnungen bleiben möglich.",
+      ],
+    },
+    {
       title: "Nutzungsrechte",
       body: [
         "Der Kunde erhält für die Vertragslaufzeit ein nicht ausschließliches, nicht übertragbares Recht, NovaDash für eigene geschäftliche Zwecke zu nutzen. Die Daten des Kunden bleiben sein Eigentum; er kann sie während der Laufzeit exportieren.",
@@ -397,7 +409,7 @@ const termsDe: LegalDoc = {
         "Es gelten die Preise, die in NovaDash vor dem Abschluss angezeigt werden. Sie enthalten die gesetzliche Umsatzsteuer. Bei Unternehmen mit gültiger UID-Nummer kann die Steuerschuld auf den Kunden übergehen (Reverse Charge); der Betrag bleibt dann gleich und enthält keine Umsatzsteuer.",
         "Bezahlt wird über Stripe Managed Payments. Bezahlvorgang, Rechnung und Umsatzsteuer übernimmt Link (Sold through Link, LLC), ein Unternehmen der Stripe-Gruppe; die Rechnung stellt Link im eigenen Namen aus. Für den Bezahlvorgang gelten ergänzend die Bedingungen von Link für Käufe „Verkauft über Link“ (link.com/terms).",
         "Abgebucht wird im Voraus für den gewählten Abrechnungszeitraum (Monat oder Jahr) vom Zahlungsmittel, das der Kunde auf der Bezahlseite hinterlegt, erstmals bei Abschluss bzw. am Ende des Testzeitraums. Wird eine Erweiterung während eines laufenden Zeitraums dazugebucht, wird sie für den Rest dieses Zeitraums anteilig sofort berechnet.",
-        "Neue Kunden können NovaDash einmalig 14 Tage ab der Registrierung kostenlos testen, im Umfang des Grundpakets einschließlich des Retourenportals. Ein Zahlungsmittel ist dafür nicht nötig, und der Testzeitraum geht nicht automatisch in ein kostenpflichtiges Abo über. Schließt der Kunde das Abo schon während des Testzeitraums ab, erfolgt die erste Abbuchung nicht vor dessen Ende. Besteht nach Ablauf des Testzeitraums kein Abo, wechselt das Konto in den Lesemodus: Daten ansehen und exportieren bleibt möglich, Abgleiche, Etiketten und automatische Abläufe ruhen, bis ein Abo besteht.",
+        "Neue Kunden können NovaDash einmalig 14 Tage ab der Registrierung kostenlos testen, im Umfang des Grundpakets einschließlich des Retourenportals. Rechnungen erstellen kann der Kunde im Testzeitraum nur, wenn er das Abo mit der Erweiterung „Rechnungen“ abschließt. Ein Zahlungsmittel ist für den Testzeitraum nicht nötig, und der Testzeitraum geht nicht automatisch in ein kostenpflichtiges Abo über. Schließt der Kunde das Abo schon während des Testzeitraums ab, erfolgt die erste Abbuchung nicht vor dessen Ende. Besteht nach Ablauf des Testzeitraums kein Abo, wechselt das Konto in den Lesemodus: Daten ansehen und exportieren bleibt möglich, Abgleiche, Etiketten und automatische Abläufe ruhen, bis ein Abo besteht.",
         "Schlägt eine Abbuchung fehl, wird sie während rund zwei Wochen erneut versucht, und der Kunde wird in NovaDash darauf hingewiesen. Gelingt sie nicht, endet das Abo und das Konto wechselt in den Lesemodus: Daten ansehen und exportieren bleibt möglich, Abgleiche, Etiketten und automatische Abläufe ruhen, bis wieder ein Abo besteht.",
         "Bezahlte Zeiträume werden bei Kündigung oder Abbestellung nicht anteilig erstattet. Unberührt bleiben die Erstattungsrichtlinie von Link (support.link.com/questions/sold-through-link-refunds) und gesetzliche Ansprüche.",
       ],
@@ -406,7 +418,7 @@ const termsDe: LegalDoc = {
       title: "Laufzeit und Kündigung",
       body: [
         "Ein Abo läuft für den gewählten Abrechnungszeitraum (Monat oder Jahr) und verlängert sich automatisch um denselben Zeitraum zum selben Preis, wenn es nicht vor dessen Ende gekündigt wird.",
-        "Der Kunde kann jederzeit zum Ende des laufenden Zeitraums kündigen: in NovaDash unter Einstellungen → Abrechnung → „Abo verwalten“, über sein Link-Konto oder per E-Mail an info@novadash.eu. Bis zum Ende des bezahlten Zeitraums bleibt der gebuchte Umfang freigeschaltet. Erweiterungen wie das Retourenportal kann der Kunde in NovaDash einzeln abbestellen; sie laufen bis zum Ende des bezahlten Zeitraums weiter.",
+        "Der Kunde kann jederzeit zum Ende des laufenden Zeitraums kündigen: in NovaDash unter Einstellungen → Abrechnung → „Abo verwalten“, über sein Link-Konto oder per E-Mail an info@novadash.eu. Bis zum Ende des bezahlten Zeitraums bleibt der gebuchte Umfang freigeschaltet. Erweiterungen wie das Retourenportal oder Rechnungen kann der Kunde in NovaDash einzeln abbestellen; sie laufen bis zum Ende des bezahlten Zeitraums weiter.",
         "Der Anbieter kann ein Abo mit einer Frist von vier Wochen zum Ende eines Abrechnungszeitraums kündigen. Das Recht beider Seiten zur außerordentlichen Kündigung aus wichtigem Grund bleibt unberührt.",
         "Endet das Abo, bleibt das Konto im Lesemodus bestehen. Das Konto insgesamt kann der Kunde jederzeit per E-Mail auflösen; danach werden seine Daten gelöscht, soweit keine gesetzlichen Aufbewahrungspflichten bestehen. Der Kunde ist dafür verantwortlich, benötigte Daten vorher zu exportieren.",
       ],
@@ -463,7 +475,7 @@ const termsEn: LegalDoc = {
     {
       title: "Services",
       body: [
-        "The Provider makes NovaDash available to the customer as web-based software (software as a service) over the internet. The scope of services follows from the subscription booked (base plan and add-ons such as the returns portal) or the individual agreement.",
+        "The Provider makes NovaDash available to the customer as web-based software (software as a service) over the internet. The scope of services follows from the subscription booked (base plan and add-ons such as the returns portal or invoices) or the individual agreement.",
         "NovaDash connects to third-party services (in particular marketplaces and shipping providers). Their availability, interfaces and terms are outside the Provider’s control. If a third party changes its interface, the Provider adapts the connection within a reasonable period; there is no entitlement to any particular integration.",
         "The Provider continuously develops NovaDash and may change features as long as the core contractual benefit is preserved. During the pilot and early-access phase, features may be limited or preliminary.",
       ],
@@ -486,6 +498,18 @@ const termsEn: LegalDoc = {
       ],
     },
     {
+      title: "“Invoices” add-on",
+      body: [
+        "With the “Invoices” add-on, the customer can create invoices for its orders as well as cancellation invoices and invoice corrections in NovaDash. The customer alone is the issuer of these documents; they are issued in its name to its buyers. The Provider only supplies the tool and becomes neither the issuer of the documents nor a contracting party of the buyers.",
+        "The add-on is available to customers established in Austria or Germany.",
+        "Before the first invoice, the customer sets its tax details in NovaDash, in particular country of establishment, tax status (small business or standard VAT), participation in the One-Stop Shop (OSS) and VAT ID or tax number, and confirms that it is responsible for the content of its invoices. If it changes these details, it confirms them again. NovaDash applies the details and points out recognisable inconsistencies, but does not check them for correctness. The Provider does not give tax or legal advice.",
+        "The customer is responsible for the content, correctness and tax treatment of its invoices and checks them before passing them on. It corrects incorrect invoices through cancellation or invoice correction in NovaDash.",
+        "Without the add-on and in read-only mode, the customer cannot create new invoices. It can still view, download, export, cancel and correct invoices already created.",
+        "The statutory retention obligation for the invoices lies with the customer. It can export the documents at any time. How long NovaDash stores the documents is governed by the data processing agreement ({avv}).",
+        "The Provider may block the creation of new invoices for an account if there is a reasonable suspicion of misuse or of obviously incorrect tax details. The block is shown to the customer in NovaDash. Viewing, exporting, cancelling and correcting existing invoices remain possible.",
+      ],
+    },
+    {
       title: "Rights of use",
       body: [
         "For the term of the contract, the customer receives a non-exclusive, non-transferable right to use NovaDash for its own business purposes. The customer’s data remains its property; it can export it during the term.",
@@ -497,7 +521,7 @@ const termsEn: LegalDoc = {
         "The prices shown in NovaDash before the purchase apply. They include statutory VAT. For businesses with a valid VAT ID, the reverse-charge mechanism may apply; the amount then stays the same and contains no VAT.",
         "Payment is processed through Stripe Managed Payments. Link (Sold through Link, LLC), a Stripe group company, handles the payment, the invoice and VAT and issues the invoice in its own name. Link’s terms for purchases “Sold through Link” (link.com/terms) additionally apply to the payment process.",
         "Fees are charged in advance for the chosen billing period (month or year) to the payment method the customer provides on the checkout page, first at purchase or at the end of the trial. An add-on booked during a running period is charged immediately and pro rata for the rest of that period.",
-        "New customers can test NovaDash free of charge once, for 14 days from registration, with the base package including the returns portal. No payment method is required, and the trial does not convert into a paid subscription automatically. If the customer takes out the subscription during the trial, the first charge does not take place before the trial ends. If no subscription exists when the trial ends, the account switches to read-only mode: viewing and exporting data remain possible, while syncs, labels and automated processes pause until a subscription exists.",
+        "New customers can test NovaDash free of charge once, for 14 days from registration, with the base package including the returns portal. During the trial, the customer can create invoices only if it takes out the subscription with the “Invoices” add-on. No payment method is required for the trial, and the trial does not convert into a paid subscription automatically. If the customer takes out the subscription during the trial, the first charge does not take place before the trial ends. If no subscription exists when the trial ends, the account switches to read-only mode: viewing and exporting data remain possible, while syncs, labels and automated processes pause until a subscription exists.",
         "If a charge fails, it is retried over about two weeks and the customer is notified in NovaDash. If it does not succeed, the subscription ends and the account switches to read-only mode: viewing and exporting data remain possible, while syncs, labels and automated processes pause until a subscription exists again.",
         "Paid periods are not refunded pro rata on cancellation or removal of an add-on. Link’s refund policy (support.link.com/questions/sold-through-link-refunds) and statutory claims remain unaffected.",
       ],
@@ -506,7 +530,7 @@ const termsEn: LegalDoc = {
       title: "Term and termination",
       body: [
         "A subscription runs for the chosen billing period (month or year) and renews automatically for the same period at the same price unless cancelled before the period ends.",
-        "The customer may cancel at any time with effect from the end of the current period: in NovaDash under Settings → Billing → “Manage subscription”, via its Link account or by email to info@novadash.eu. The booked scope stays available until the end of the paid period. Add-ons such as the returns portal can be removed individually in NovaDash and remain active until the end of the paid period.",
+        "The customer may cancel at any time with effect from the end of the current period: in NovaDash under Settings → Billing → “Manage subscription”, via its Link account or by email to info@novadash.eu. The booked scope stays available until the end of the paid period. Add-ons such as the returns portal or invoices can be removed individually in NovaDash and remain active until the end of the paid period.",
         "The Provider may cancel a subscription with four weeks’ notice to the end of a billing period. The right of both parties to terminate for good cause remains unaffected.",
         "When the subscription ends, the account remains in read-only mode. The customer may close the account as a whole at any time by email; its data is then deleted unless statutory retention obligations apply. The customer is responsible for exporting any data it needs beforehand.",
       ],
@@ -576,7 +600,7 @@ const avvDe: LegalDoc = {
           "Retouren und Erstattungen erfassen, auf Wunsch über ein Retourenportal",
           "Bestände mit den Marktplätzen abgleichen",
           "Bestellungen an ein Fulfillment-Lager übergeben, sofern der Kunde das nutzt",
-          "Rechnungen und Zollerklärungen im Namen des Kunden erstellen, sofern diese Funktion für sein Konto freigeschaltet ist",
+          "Rechnungen und Zollerklärungen im Namen des Kunden erstellen, sofern der Kunde diese Funktionen nutzt",
         ],
         "Eine Verwendung zu anderen Zwecken, insbesondere Verkauf, Werbung, Profilbildung oder die Zusammenführung mit Daten anderer Kunden, ist ausgeschlossen.",
       ],
@@ -592,7 +616,7 @@ const avvDe: LegalDoc = {
           "Bestell- und Positionsnummern, bestellte Artikel, Mengen, Preise und Beträge",
           "Sendungsnummern, Versanddienst, Paketstatus, Versand- und Retourenlabels",
           "Rücksendegründe, Retourenstatus und Erstattungsbeträge",
-          "Rechnungen und Zollerklärungen, sofern diese Funktion für das Konto des Kunden freigeschaltet ist",
+          "Rechnungen und Zollerklärungen, sofern der Kunde diese Funktionen nutzt",
         ],
         "Besondere Kategorien personenbezogener Daten (Art. 9 DSGVO) sind nicht Gegenstand der Verarbeitung.",
       ],
@@ -736,7 +760,7 @@ const avvEn: LegalDoc = {
           "Recording returns and refunds, optionally through a returns portal",
           "Synchronising stock levels with the marketplaces",
           "Handing orders to a fulfilment warehouse if the Customer uses one",
-          "Creating invoices and customs declarations in the Customer’s name if this feature is activated for its account",
+          "Creating invoices and customs declarations in the Customer’s name if the Customer uses these features",
         ],
         "Use for any other purpose, in particular sale, advertising, profiling or combining with other customers’ data, is excluded.",
       ],
