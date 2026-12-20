@@ -302,7 +302,7 @@ const privacyEn: LegalDoc = {
 };
 
 const termsDe: LegalDoc = {
-  updated: "2. Dezember 2026",
+  updated: "20. Dezember 2026",
   sections: [
     {
       title: "Geltungsbereich",
@@ -356,7 +356,7 @@ const termsDe: LegalDoc = {
         "Es gelten die Preise, die in NovaDash vor dem Abschluss angezeigt werden. Sie enthalten die gesetzliche Umsatzsteuer. Bei Unternehmen mit gültiger UID-Nummer kann die Steuerschuld auf den Kunden übergehen (Reverse Charge); der Betrag bleibt dann gleich und enthält keine Umsatzsteuer.",
         "Bezahlt wird über Stripe Managed Payments. Bezahlvorgang, Rechnung und Umsatzsteuer übernimmt Link (Sold through Link, LLC), ein Unternehmen der Stripe-Gruppe; die Rechnung stellt Link im eigenen Namen aus. Für den Bezahlvorgang gelten ergänzend die Bedingungen von Link für Käufe „Verkauft über Link“ (link.com/terms).",
         "Abgebucht wird im Voraus für den gewählten Abrechnungszeitraum (Monat oder Jahr) vom Zahlungsmittel, das der Kunde auf der Bezahlseite hinterlegt, erstmals bei Abschluss bzw. am Ende des Testzeitraums. Wird eine Erweiterung während eines laufenden Zeitraums dazugebucht, wird sie für den Rest dieses Zeitraums anteilig sofort berechnet.",
-        "Neue Kunden können NovaDash einmalig 14 Tage kostenlos testen. Das Zahlungsmittel wird beim Start hinterlegt. Wird das Abo nicht vor Ende des Testzeitraums gekündigt, geht es automatisch in das gewählte kostenpflichtige Abo über; die erste Abbuchung erfolgt am Ende des Testzeitraums.",
+        "Neue Kunden können NovaDash einmalig 14 Tage ab der Registrierung kostenlos testen, im Umfang des Grundpakets einschließlich des Retourenportals. Ein Zahlungsmittel ist dafür nicht nötig, und der Testzeitraum geht nicht automatisch in ein kostenpflichtiges Abo über. Schließt der Kunde das Abo schon während des Testzeitraums ab, erfolgt die erste Abbuchung nicht vor dessen Ende. Besteht nach Ablauf des Testzeitraums kein Abo, wechselt das Konto in den Lesemodus: Daten ansehen und exportieren bleibt möglich, Abgleiche, Etiketten und automatische Abläufe ruhen, bis ein Abo besteht.",
         "Schlägt eine Abbuchung fehl, wird sie während rund zwei Wochen erneut versucht, und der Kunde wird in NovaDash darauf hingewiesen. Gelingt sie nicht, endet das Abo und das Konto wechselt in den Lesemodus: Daten ansehen und exportieren bleibt möglich, Abgleiche, Etiketten und automatische Abläufe ruhen, bis wieder ein Abo besteht.",
         "Bezahlte Zeiträume werden bei Kündigung oder Abbestellung nicht anteilig erstattet. Unberührt bleiben die Erstattungsrichtlinie von Link (support.link.com/questions/sold-through-link-refunds) und gesetzliche Ansprüche.",
       ],
@@ -401,7 +401,7 @@ const termsDe: LegalDoc = {
 };
 
 const termsEn: LegalDoc = {
-  updated: "2 December 2026",
+  updated: "20 December 2026",
   intro: "This English version is provided for convenience. In case of any discrepancy, the German version prevails.",
   sections: [
     {
@@ -456,7 +456,7 @@ const termsEn: LegalDoc = {
         "The prices shown in NovaDash before the purchase apply. They include statutory VAT. For businesses with a valid VAT ID, the reverse-charge mechanism may apply; the amount then stays the same and contains no VAT.",
         "Payment is processed through Stripe Managed Payments. Link (Sold through Link, LLC), a Stripe group company, handles the payment, the invoice and VAT and issues the invoice in its own name. Link’s terms for purchases “Sold through Link” (link.com/terms) additionally apply to the payment process.",
         "Fees are charged in advance for the chosen billing period (month or year) to the payment method the customer provides on the checkout page, first at purchase or at the end of the trial. An add-on booked during a running period is charged immediately and pro rata for the rest of that period.",
-        "New customers can test NovaDash free of charge once for 14 days. The payment method is provided at the start. Unless the subscription is cancelled before the trial ends, it automatically converts into the chosen paid subscription; the first charge takes place at the end of the trial.",
+        "New customers can test NovaDash free of charge once, for 14 days from registration, with the base package including the returns portal. No payment method is required, and the trial does not convert into a paid subscription automatically. If the customer takes out the subscription during the trial, the first charge does not take place before the trial ends. If no subscription exists when the trial ends, the account switches to read-only mode: viewing and exporting data remain possible, while syncs, labels and automated processes pause until a subscription exists.",
         "If a charge fails, it is retried over about two weeks and the customer is notified in NovaDash. If it does not succeed, the subscription ends and the account switches to read-only mode: viewing and exporting data remain possible, while syncs, labels and automated processes pause until a subscription exists again.",
         "Paid periods are not refunded pro rata on cancellation or removal of an add-on. Link’s refund policy (support.link.com/questions/sold-through-link-refunds) and statutory claims remain unaffected.",
       ],
