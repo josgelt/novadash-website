@@ -302,7 +302,7 @@ const privacyEn: LegalDoc = {
 };
 
 const termsDe: LegalDoc = {
-  updated: "18. Dezember 2026",
+  updated: "20. Dezember 2026",
   sections: [
     {
       title: "Geltungsbereich",
@@ -401,7 +401,7 @@ const termsDe: LegalDoc = {
 };
 
 const termsEn: LegalDoc = {
-  updated: "18 December 2026",
+  updated: "20 December 2026",
   intro: "This English version is provided for convenience. In case of any discrepancy, the German version prevails.",
   sections: [
     {
