@@ -44,7 +44,7 @@ export const translations = {
       },
       pricing: {
         title: "Preise: 39 € im Monat, keine Staffeln",
-        description: "NovaDash kostet 39 € im Monat oder 390 € im Jahr, ohne Staffeln nach Bestellvolumen. Retourenportal für 7,99 € im Monat. 14 Tage kostenlos testen."
+        description: "NovaDash kostet 39 € im Monat oder 390 € im Jahr, ohne Staffeln nach Bestellvolumen. Retourenportal und Rechnungen als Erweiterungen für je 7,99 € im Monat. 14 Tage kostenlos testen."
       },
       about: {
         title: "Über uns",
@@ -174,7 +174,8 @@ export const translations = {
       shippingNote: "Versandkosten rechnen Sie wie bisher direkt mit Ihrem Versanddienstleister ab.",
       tiers: [
         { name: "NovaDash", price: "39 € / Monat", features: ["Oder 390 € pro Jahr", "Alle Marktplätze und Versanddienste", "Versand- und Retourenlabels", "Print Client, Tracking, Retouren", "14 Tage kostenlos testen"] },
-        { name: "Retourenportal", price: "+ 7,99 € / Monat", features: ["Oder 79,90 € pro Jahr", "Käufer melden Rücksendungen selbst an", "Retourenlabel direkt für den Käufer"] }
+        { name: "Retourenportal", price: "+ 7,99 € / Monat", features: ["Oder 79,90 € pro Jahr", "Käufer melden Rücksendungen selbst an", "Retourenlabel direkt für den Käufer"] },
+        { name: "Rechnungen", price: "+ 7,99 € / Monat", features: ["Oder 79,90 € pro Jahr", "Rechnungen zu Ihren Bestellungen in Ihrem Namen", "Storno, Rechnungskorrektur und Export", "Für Händler mit Sitz in Österreich oder Deutschland"] }
       ]
     },
     about: {
@@ -334,7 +335,7 @@ export const translations = {
       },
       pricing: {
         title: "Pricing: €39 per month, no tiers",
-        description: "NovaDash costs €39 per month or €390 per year, with no tiers by order volume. Returns portal for €7.99 per month. 14-day free trial."
+        description: "NovaDash costs €39 per month or €390 per year, with no tiers by order volume. Returns portal and invoices as add-ons for €7.99 per month each. 14-day free trial."
       },
       about: {
         title: "About Us",
@@ -464,7 +465,8 @@ export const translations = {
       shippingNote: "Shipping costs are billed directly by your carrier, as before.",
       tiers: [
         { name: "NovaDash", price: "€39 / month", features: ["Or €390 per year", "All marketplaces and carriers", "Shipping and return labels", "Print Client, tracking, returns", "Try free for 14 days"] },
-        { name: "Returns portal", price: "+ €7.99 / month", features: ["Or €79.90 per year", "Buyers register returns themselves", "Return label straight to the buyer"] }
+        { name: "Returns portal", price: "+ €7.99 / month", features: ["Or €79.90 per year", "Buyers register returns themselves", "Return label straight to the buyer"] },
+        { name: "Invoices", price: "+ €7.99 / month", features: ["Or €79.90 per year", "Invoices for your orders in your name", "Cancellation, invoice correction and export", "For merchants established in Austria or Germany"] }
       ]
     },
     about: {

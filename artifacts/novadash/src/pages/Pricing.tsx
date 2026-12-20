@@ -43,11 +43,15 @@ function PricingB() {
           <a href={SIGNUP_URL} className="nd-btn-lime mt-8 px-6 py-4 text-base">{c.plan.cta}</a>
         </div>
 
-        <div className="flex-[1_1_300px] rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-8">
-          <div className="nd-mono text-xs tracking-[0.06em] text-[var(--color-faint)]">{c.addon.name}</div>
-          <div className="nd-mono mt-3 text-[28px] font-semibold" style={{ color: "var(--st-label)" }}>{c.addon.price}</div>
-          <p className="mt-1 text-sm text-[var(--color-text-muted)]">{c.addon.yearly}</p>
-          <p className="mt-5 text-[15px] leading-relaxed text-[var(--color-text-muted)]"><RichText text={c.addon.d} /></p>
+        <div className="flex-[1_1_300px] flex flex-col gap-5">
+          {c.addons.map((addon) => (
+            <div key={addon.name} className="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-8">
+              <div className="nd-mono text-xs tracking-[0.06em] text-[var(--color-faint)]">{addon.name}</div>
+              <div className="nd-mono mt-3 text-[28px] font-semibold" style={{ color: "var(--st-label)" }}>{addon.price}</div>
+              <p className="mt-1 text-sm text-[var(--color-text-muted)]">{addon.yearly}</p>
+              <p className="mt-5 text-[15px] leading-relaxed text-[var(--color-text-muted)]"><RichText text={addon.d} /></p>
+            </div>
+          ))}
         </div>
       </section>
 

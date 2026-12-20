@@ -10,8 +10,10 @@
 //  - Amazon only descriptively in running text, never in a heading, and never
 //    as an available connection (Solution Provider Portal Agreement §12.2; the
 //    connection is not released yet).
-//  - NovaDash does not write invoices as a standard feature (Josef, 2026-12-13):
-//    never advertise it; say so plainly where a reader would expect it.
+//  - Invoices are a paid add-on (7.99 €/month, merchants established in AT or
+//    DE; josgelt/nova docs/konzept-rechnungsportal.md, replacing the
+//    2026-12-13 rule "no invoices"): name them only as an add-on. NovaDash is
+//    still no accounting program: no delivery notes, no DATEV export.
 //  - No Österreichische Post as an integration (not planned, Josef 2026-12-13).
 //  - Statements about competitors: only what their own website says, with the
 //    address and the date, factual and verifiable (comparative advertising,
@@ -32,7 +34,7 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
       q: "Für wen ist NovaDash gedacht?",
       a: "NovaDash ist für kleine und mittlere Händler gedacht, die mit dem Online-Verkauf anfangen oder wachsen und Ordnung in ihre Bestellungen bringen wollen. Die Versandsoftware holt die Bestellungen aus eBay und dem eigenen Online-Shop in eine Liste und führt von dort auf geradem Weg bis zum gedruckten Versandlabel.",
       more: [
-        "NovaDash ist bewusst schlank gehalten: keine Warenwirtschaft und kein Rechnungsprogramm, sondern Aufträge, Labels, Druck, Tracking und Retouren an einem Arbeitsplatz. Wer bisher mit Excel-Listen und mehreren Portalen arbeitet, ersetzt genau diese Handarbeit.",
+        "NovaDash ist bewusst schlank gehalten: keine Warenwirtschaft und keine Buchhaltung, sondern Aufträge, Labels, Druck, Tracking und Retouren an einem Arbeitsplatz; Rechnungen zu den Bestellungen gibt es als Erweiterung. Wer bisher mit Excel-Listen und mehreren Portalen arbeitet, ersetzt genau diese Handarbeit.",
         "NovaDash entsteht in Salzburg, aus der eigenen Erfahrung als Händler. Mehr dazu steht unter [Warum es NovaDash gibt](/ueber-uns).",
       ],
     },
@@ -122,7 +124,7 @@ export const pricingFaq: { eyebrow: string; title: string; items: FaqItem[]; not
       q: "Was ist im Preis enthalten, und was nicht?",
       a: "Enthalten sind alle angebundenen Marktplätze, Shops und Versanddienste, Versand- und Retourenlabels in Serie, der Print Client für den Etikettendrucker, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen.",
       more: [
-        "Nicht enthalten ist das [Retourenportal für Käufer](/retourenportal): Es kostet 7,99 € pro Monat oder 79,90 € pro Jahr zusätzlich. NovaDash ist außerdem kein Rechnungsprogramm; Rechnungen gehören nicht zum Standardumfang.",
+        "Nicht enthalten sind die beiden Erweiterungen [Retourenportal für Käufer](/retourenportal) und Rechnungen: Sie kosten je 7,99 € pro Monat oder 79,90 € pro Jahr zusätzlich. Die Erweiterung Rechnungen gibt es für Händler mit Sitz in Österreich oder Deutschland; eine Buchhaltung ersetzt sie nicht.",
       ],
     },
     {
@@ -434,12 +436,12 @@ export const guides: Record<GuideId, GuideContent> = {
     lead: "NovaDash und Billbee lösen ähnliche Aufgaben mit unterschiedlichem Zuschnitt. Dieser Vergleich nennt Preise und Funktionen beider Seiten mit Quelle und sagt offen, für wen Billbee die bessere Wahl ist.",
     updated: `Stand: ${STAND}`,
     published: "2026-12-13",
-    modified: "2026-12-13",
+    modified: "2026-12-20",
     sections: [
       {
         h: "Was ist eine gute Alternative zu Billbee?",
         p: [
-          "Das hängt davon ab, was Sie brauchen. Wer vor allem versendet und einen festen Preis statt einer Abrechnung nach Bestellmenge sucht, findet in NovaDash eine Alternative für 39 € im Monat. Wer Rechnungen, Buchhaltungsexport und viele Schnittstellen braucht, ist bei Billbee besser aufgehoben.",
+          "Das hängt davon ab, was Sie brauchen. Wer vor allem versendet und einen festen Preis statt einer Abrechnung nach Bestellmenge sucht, findet in NovaDash eine Alternative für 39 € im Monat. Wer Lieferscheine, einen DATEV-Export und viele Schnittstellen braucht, ist bei Billbee besser aufgehoben.",
         ],
       },
       {
@@ -459,7 +461,7 @@ export const guides: Record<GuideId, GuideContent> = {
             ["Verkaufskanäle", "eBay, WooCommerce, Ecwid", "Über 150 Schnittstellen, darunter Amazon, eBay, Shopify und WooCommerce"],
             ["Versandlabels", "In Serie über Sendcloud und SendDrop, darüber unter anderem DHL und GLS", "Für DHL, DPD, Hermes und weitere direkt aus Billbee"],
             ["Sendungsnummern zurückmelden", "Ja, automatisch", "Ja, automatisch"],
-            ["Rechnungen", "Nicht im Standardumfang", "Ja, automatisch, mit DATEV-Export"],
+            ["Rechnungen", "Als Erweiterung für 7,99 € pro Monat (Händler mit Sitz in Österreich oder Deutschland), mit Export für die Buchhaltung, ohne DATEV-Export", "Ja, automatisch, mit DATEV-Export"],
             ["Bestände", "Abgleich mit den eBay-Angeboten", "Abgleich über die angebundenen Shops und Marktplätze"],
           ],
         },
@@ -478,8 +480,8 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Erstellt NovaDash Rechnungen wie Billbee?",
         p: [
-          "Nein. NovaDash ist kein Rechnungsprogramm, Rechnungen gehören nicht zum Standardumfang. Billbee erstellt Rechnungen und Lieferscheine automatisch und bereitet die Buchhaltung per DATEV-Export vor.",
-          "Wenn Sie Rechnungen je Bestellung automatisch brauchen, nutzen Sie dafür weiter Ihr Rechnungsprogramm oder bleiben bei Billbee.",
+          "Zum Teil. Mit der Erweiterung „Rechnungen“ für 7,99 € pro Monat erstellt NovaDash Rechnungen zu Ihren Bestellungen, mit Storno, Rechnungskorrektur und Export für die Buchhaltung, für Händler mit Sitz in Österreich oder Deutschland. Billbee erstellt Rechnungen und Lieferscheine automatisch und bereitet die Buchhaltung per DATEV-Export vor.",
+          "Lieferscheine und einen DATEV-Export bietet NovaDash nicht. Wenn Sie beides brauchen, ist Billbee dafür die bessere Wahl.",
         ],
       },
       {
@@ -488,7 +490,7 @@ export const guides: Record<GuideId, GuideContent> = {
           "Billbee ist die bessere Wahl, wenn Sie mehr als den Versand in einem Programm erledigen wollen oder nur wenige Bestellungen im Monat haben.",
         ],
         list: [
-          "Sie brauchen Rechnungen, Lieferscheine und einen Buchhaltungsexport aus einem Programm.",
+          "Sie brauchen Lieferscheine und einen DATEV-Export aus einem Programm.",
           "Sie verkaufen auf Kanälen, die NovaDash heute nicht anbindet, etwa Amazon oder Shopify.",
           "Sie haben wenige Bestellungen im Monat; dann ist die Abrechnung nach Menge günstiger.",
           "Sie wollen Abläufe mit eigenen Wenn-dann-Regeln automatisieren.",
