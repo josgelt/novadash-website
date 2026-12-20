@@ -26,24 +26,29 @@ export const translations = {
       company: "Unternehmen",
       legal: "Rechtliches",
       integrations: "Integrationen",
-      tagline: "Cloud Order-Management für den DACH-Raum."
+      tagline: "NovaDash – Versandsoftware für eBay und den eigenen Shop",
+      guides: "Ratgeber",
+      guideLabels: "Versandetiketten drucken",
+      guideTracking: "Sendungsnummern übertragen",
+      returnsPortal: "Retourenportal",
+      billbee: "Billbee-Alternative"
     },
     seo: {
       home: {
-        title: "Versandlabels für eBay und Online-Shops",
-        description: "NovaDash bündelt Bestellungen aus eBay, WooCommerce und Ecwid, erstellt Versandlabels für DHL, GLS, Sendcloud und SendDrop in Serie und meldet Sendungsnummern automatisch zurück. 14 Tage kostenlos testen."
+        title: "Versandsoftware für eBay und Online-Shops",
+        description: "NovaDash sammelt Bestellungen aus eBay, WooCommerce und Ecwid, druckt Versandlabels in Serie und meldet die Sendungsnummern zurück. Fest 39 € im Monat."
       },
       features: {
-        title: "Funktionen",
-        description: "Aufträge aus eBay und Online-Shops, Versandlabels in Serie, Rückmeldung der Sendungsnummern, Retouren, Bestandsabgleich und Rechnungen – alle Funktionen von NovaDash im Überblick."
+        title: "Funktionen: Aufträge, Labels, Tracking, Retouren",
+        description: "Aufträge aus eBay, WooCommerce und Ecwid, Versandlabels in Serie für DHL und GLS, Druck am Etikettendrucker, Rückmeldung der Sendungsnummern und Retouren."
       },
       pricing: {
-        title: "Preise",
-        description: "NovaDash kostet 39 € pro Monat oder 390 € pro Jahr inklusive Umsatzsteuer – alle Marktplätze und Versanddienste, 14 Tage kostenlos testen. Retourenportal optional."
+        title: "Preise: 39 € im Monat, keine Staffeln",
+        description: "NovaDash kostet 39 € im Monat oder 390 € im Jahr, ohne Staffeln nach Bestellvolumen. Retourenportal für 7,99 € im Monat. 14 Tage kostenlos testen."
       },
       about: {
         title: "Über uns",
-        description: "Warum es NovaDash gibt und wie wir arbeiten: Order-Management aus Salzburg für Händler, die auf mehreren Marktplätzen verkaufen."
+        description: "NovaDash entsteht in Salzburg, aus eigener Erfahrung im Versand über mehrere Marktplätze. Warum es die Software gibt und worauf Sie sich verlassen können."
       },
       contact: {
         title: "Kontakt",
@@ -72,6 +77,22 @@ export const translations = {
       uptime: {
         title: "System-Status",
         description: "Statusseite von NovaDash: aktuelle Verfügbarkeit und Betriebszustand der Dienste."
+      },
+      guideLabels: {
+        title: "Versandetiketten drucken: in Serie für eBay & Shop",
+        description: "So drucken Sie Versandetiketten für viele Bestellungen auf einmal: der Weg über eBay, der Weg über eine Versandsoftware, Formate, Drucker und typische Fehler."
+      },
+      guideTracking: {
+        title: "Sendungsnummern automatisch an eBay übertragen",
+        description: "Wie die Sendungsnummer ohne Handarbeit zu eBay und in den eigenen Shop kommt, bis wann sie dort stehen muss und was bei fehlenden Nummern passiert."
+      },
+      billbee: {
+        title: "Billbee-Alternative mit festem Monatspreis",
+        description: "NovaDash und Billbee im sachlichen Vergleich: Preise, Versandlabels, Tracking, Rechnungen. Mit Quellen, Stand Dezember 2026, und für wen Billbee besser passt."
+      },
+      returnsPortal: {
+        title: "Retourenportal für eBay-Händler und Online-Shops",
+        description: "Mit dem Retourenportal von NovaDash melden Käufer ihre Rücksendung selbst an und erhalten das Retourenlabel direkt. 7,99 € im Monat zusätzlich zu NovaDash."
       },
       notFound: {
         title: "Seite nicht gefunden",
@@ -295,24 +316,29 @@ export const translations = {
       company: "Company",
       legal: "Legal",
       integrations: "Integrations",
-      tagline: "Cloud order management for the DACH region."
+      tagline: "NovaDash – shipping software for eBay and your own shop",
+      guides: "Guides",
+      guideLabels: "Printing shipping labels",
+      guideTracking: "Sending tracking numbers",
+      returnsPortal: "Returns portal",
+      billbee: "Billbee alternative"
     },
     seo: {
       home: {
-        title: "Shipping labels for eBay and online shops",
-        description: "NovaDash brings together orders from eBay, WooCommerce and Ecwid, creates shipping labels for DHL, GLS, Sendcloud and SendDrop in batches and reports tracking numbers back automatically. 14-day free trial."
+        title: "Shipping software for eBay and online shops",
+        description: "NovaDash collects orders from eBay, WooCommerce and Ecwid, prints shipping labels in batches and reports tracking numbers back. A flat €39 per month."
       },
       features: {
-        title: "Features",
-        description: "Orders from eBay and online shops, shipping labels in batches, tracking feedback, returns, stock sync and invoices – all NovaDash features at a glance."
+        title: "Features: orders, labels, tracking, returns",
+        description: "Orders from eBay, WooCommerce and Ecwid, shipping labels in batches for DHL and GLS, printing on your label printer, tracking feedback and returns."
       },
       pricing: {
-        title: "Pricing",
-        description: "NovaDash costs €39 per month or €390 per year including VAT – all marketplaces and carriers, 14-day free trial. Returns portal optional."
+        title: "Pricing: €39 per month, no tiers",
+        description: "NovaDash costs €39 per month or €390 per year, with no tiers by order volume. Returns portal for €7.99 per month. 14-day free trial."
       },
       about: {
         title: "About Us",
-        description: "Why NovaDash exists and how we work: order management from Salzburg for merchants selling on several marketplaces."
+        description: "NovaDash is built in Salzburg, from first-hand experience of shipping across several marketplaces. Why the software exists and what you can rely on."
       },
       contact: {
         title: "Contact",
@@ -341,6 +367,22 @@ export const translations = {
       uptime: {
         title: "System Status",
         description: "NovaDash status page: current availability and operational state of the services."
+      },
+      guideLabels: {
+        title: "Printing shipping labels in batches for eBay and your shop",
+        description: "How to print shipping labels for many orders at once: eBay's own way, the way through shipping software, formats, printers and typical mistakes. (German)"
+      },
+      guideTracking: {
+        title: "Sending tracking numbers to eBay automatically",
+        description: "How the tracking number reaches eBay and your own shop without manual work, by when it has to be there and what happens when it is missing. (German)"
+      },
+      billbee: {
+        title: "Billbee alternative with a flat monthly price",
+        description: "NovaDash and Billbee compared on facts: pricing model, shipping labels, tracking, returns, invoices. With sources, as of December 2026. (German)"
+      },
+      returnsPortal: {
+        title: "Returns portal for eBay sellers and online shops",
+        description: "With the NovaDash returns portal buyers register their return themselves and get the return label straight away. €7.99 per month on top of NovaDash. (German)"
       },
       notFound: {
         title: "Page Not Found",

@@ -40,7 +40,7 @@ export function HeaderClassic() {
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between max-w-7xl">
         <Logo size="md" href="/" />
 
-        <nav className="hidden md:flex items-center gap-10 text-[14px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">
+        <nav className="hidden xl:flex items-center gap-10 text-[14px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">
           {navLinks.map((link) => {
             const active = location === link.href;
             return (
@@ -60,7 +60,8 @@ export function HeaderClassic() {
         </nav>
 
         <div className="flex items-center gap-6">
-          <div className="hidden md:flex items-center gap-3 text-xs font-mono uppercase tracking-widest text-[var(--color-text-muted)] mr-2">
+          {/* Below xl the language buttons live in the menu: the whole row needs about 1,100 px. */}
+          <div className="hidden xl:flex items-center gap-3 text-xs font-mono uppercase tracking-widest text-[var(--color-text-muted)] mr-2">
             <button
               onClick={() => setLang('de')}
               aria-label={t('nav.languageDe')}
@@ -77,20 +78,22 @@ export function HeaderClassic() {
               EN
             </button>
           </div>
-          <Button asChild className="hidden md:inline-flex nd-botanical-btn-primary px-6 py-5 text-sm uppercase tracking-wide font-mono">
+          <Button asChild className="hidden xl:inline-flex nd-botanical-btn-primary px-6 py-5 text-sm uppercase tracking-wide font-mono">
             <a href={SIGNUP_URL}>{t('nav.signup')}</a>
           </Button>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
               <button
-                className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md text-[var(--color-text)] hover:bg-[var(--color-bg-alt)] transition-colors"
+                className="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-md text-[var(--color-text)] hover:bg-[var(--color-bg-alt)] transition-colors"
                 aria-label={mobileOpen ? t('nav.close') : t('nav.menu')}
               >
                 <Menu size={24} />
               </button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[280px] bg-[var(--color-bg)] border-l border-[var(--color-border)] flex flex-col gap-6">
+            {/* The menu renders outside the page wrapper, so it needs nd-botanical for the
+                design's colour tokens; without it the panel was see-through. */}
+            <SheetContent side="right" className="nd-botanical w-[280px] bg-[var(--color-bg)] text-[var(--color-text)] border-l border-[var(--color-border)] flex flex-col gap-6">
               <nav className="flex flex-col gap-1 mt-8 text-sm font-mono uppercase tracking-wider text-[var(--color-text-muted)]">
                 {navLinks.map((link) => {
                   const active = location === link.href;
@@ -123,6 +126,7 @@ export function HeaderClassic() {
                   EN
                 </button>
               </div>
+
 
               <Button asChild className="nd-botanical-btn-primary px-6 py-5 text-sm uppercase tracking-wide font-mono">
                 <a href={SIGNUP_URL} onClick={() => setMobileOpen(false)}>{t('nav.signup')}</a>

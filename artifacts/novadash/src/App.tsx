@@ -14,15 +14,18 @@ import Terms from "./pages/Terms";
 import Avv from "./pages/Avv";
 import Imprint from "./pages/Imprint";
 import Uptime from "./pages/Uptime";
+import { LabelsGuide, TrackingGuide, BillbeeAlternative, ReturnsPortal } from "./pages/Guide";
 import NotFound from "./pages/not-found";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
-function App() {
+// ssrPath: set only by src/entry-server.tsx when pre-rendering at build time.
+// The Router wraps the Layout so header and footer links know the location too.
+function App({ ssrPath }: { ssrPath?: string }) {
   return (
     <I18nProvider>
+      <Router base={base} ssrPath={ssrPath}>
       <Layout>
-        <Router base={base}>
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/funktionen" component={Features} />
@@ -35,10 +38,14 @@ function App() {
           <Route path="/avv" component={Avv} />
           <Route path="/impressum" component={Imprint} />
           <Route path="/status" component={Uptime} />
+          <Route path="/versandetiketten-drucken" component={LabelsGuide} />
+          <Route path="/sendungsnummern-uebertragen" component={TrackingGuide} />
+          <Route path="/billbee-alternative" component={BillbeeAlternative} />
+          <Route path="/retourenportal" component={ReturnsPortal} />
           <Route component={NotFound} />
         </Switch>
-        </Router>
       </Layout>
+      </Router>
     </I18nProvider>
   );
 }

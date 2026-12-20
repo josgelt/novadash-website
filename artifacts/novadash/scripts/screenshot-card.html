@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!--
+  Source of public/images/novadash-auftragsliste.png: the control-room panel of
+  the home page as a still image, for the guides and the "screenshot" field of
+  the structured data. Made-up orders only, the same as on the home page; no
+  customer data. Regenerate after a design change (1200 x 675):
+    msedge --headless=new --disable-gpu --hide-scrollbars --window-size=1200,675
+           --screenshot=public/images/novadash-auftragsliste.png file:///<path>/scripts/screenshot-card.html
+-->
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @font-face { font-family: Inter; font-weight: 400; src: url(../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2); }
+  @font-face { font-family: Inter; font-weight: 600; src: url(../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(../node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2); }
+  @font-face { font-family: Mono; font-weight: 500; src: url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2); }
+  @font-face { font-family: Mono; font-weight: 600; src: url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-600-normal.woff2); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 675px; overflow: hidden; }
+  body { background: #0B0E13; color: #E6E8EB; font-family: Inter, sans-serif; padding: 40px 48px; display: flex; flex-direction: column; gap: 22px; }
+  .mono { font-family: Mono, monospace; }
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 14px; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+  .note { font-size: 13px; letter-spacing: 0.04em; color: #8A94A1; }
+  .panel { flex: 1; border: 1px solid #1F2630; background: #11161D; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .kpi { border: 1px solid #1F2630; background: #0B0E13; border-radius: 10px; padding: 14px 18px; }
+  .kpi .l { font-size: 12px; letter-spacing: 0.06em; color: #8A94A1; }
+  .kpi .v { margin-top: 6px; display: flex; align-items: baseline; gap: 10px; }
+  .kpi .v b { font-family: Mono, monospace; font-size: 34px; font-weight: 600; }
+  .kpi .v span { font-size: 13px; color: #8A94A1; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; border: 1px solid #1F2630; border-radius: 10px; overflow: hidden; }
+  .tbl { flex: 1; border: 1px solid #1F2630; border-radius: 10px; overflow: hidden; }
+  .tbl table { border: 0; }
+  td { padding: 13.5px 18px; border-top: 1px solid #1F2630; }
+  tr:first-child td { border-top: 0; }
+  td.item { color: #A9B1BC; }
+  td.ch { color: #8A94A1; font-size: 14px; }
+  td.car { color: #8A94A1; font-size: 13px; }
+  td.st { text-align: right; }
+  .tag { display: inline-block; border: 1px solid; border-radius: 5px; padding: 3px 9px; font-size: 13px; font-weight: 600; }
+  .open { color: #FDBA74; } .label { color: #7DD3FC; } .print { color: #C4B5FD; } .sent { color: #C6F36B; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="brand">
+      <svg width="40" height="40" viewBox="0 0 56 56" fill="none" aria-hidden="true"><rect width="56" height="56" rx="12" fill="#0F766E"/><g fill="#fff"><rect x="11" y="16" width="3" height="24"/><rect x="17" y="16" width="1.5" height="24"/><rect x="21.5" y="16" width="4" height="24"/><rect x="28.5" y="16" width="1.5" height="24"/><rect x="33" y="16" width="2.5" height="24"/><rect x="38.5" y="16" width="4.5" height="24"/><rect x="45.5" y="16" width="1.5" height="24"/></g></svg>
+      NovaDash
+    </div>
+    <div class="note mono">// BEISPIELANSICHT MIT ERFUNDENEN AUFTRÄGEN</div>
+  </div>
+  <div class="panel">
+    <div class="kpis">
+      <div class="kpi"><div class="l mono">OFFEN</div><div class="v"><b class="open">42</b><span>davon 12 heute</span></div></div>
+      <div class="kpi"><div class="l mono">LABEL BEREIT</div><div class="v"><b class="label">9</b><span>warten auf Druck</span></div></div>
+      <div class="kpi"><div class="l mono">HEUTE VERSENDET</div><div class="v"><b class="sent">118</b><span>bis 14:00</span></div></div>
+      <div class="kpi"><div class="l mono">RETOUREN</div><div class="v"><b>7</b><span>2 erstattet</span></div></div>
+    </div>
+    <div class="tbl">
+      <table>
+        <tr><td class="mono">12-4417</td><td class="item">Kaffeemühle Edelstahl</td><td class="ch">eBay</td><td class="car mono">DHL</td><td class="st"><span class="tag mono open">OFFEN</span></td></tr>
+        <tr><td class="mono">12-4418</td><td class="item">Milchkännchen 350 ml</td><td class="ch">eBay</td><td class="car mono">DHL</td><td class="st"><span class="tag mono open">OFFEN</span></td></tr>
+        <tr><td class="mono">11-0293</td><td class="item">Thermobecher 2er Set</td><td class="ch">eBay</td><td class="car mono">GLS</td><td class="st"><span class="tag mono label">LABEL</span></td></tr>
+        <tr><td class="mono">WC-1084</td><td class="item">Filterhalter Keramik</td><td class="ch">WooCommerce</td><td class="car mono">SENDCLOUD</td><td class="st"><span class="tag mono print">GEDRUCKT</span></td></tr>
+        <tr><td class="mono">WC-1085</td><td class="item">Papierfilter 100 Stück</td><td class="ch">WooCommerce</td><td class="car mono">SENDCLOUD</td><td class="st"><span class="tag mono print">GEDRUCKT</span></td></tr>
+        <tr><td class="mono">EC-552</td><td class="item">Wasserkessel 1,7 l</td><td class="ch">Ecwid</td><td class="car mono">SENDDROP</td><td class="st"><span class="tag mono sent">VERSENDET</span></td></tr>
+        <tr><td class="mono">11-0288</td><td class="item">Espressotassen 4er Set</td><td class="ch">eBay</td><td class="car mono">GLS</td><td class="st"><span class="tag mono sent">VERSENDET</span></td></tr>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

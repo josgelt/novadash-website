@@ -2,6 +2,7 @@ import { useI18n } from "@/i18n";
 import { SIGNUP_URL } from "@/lib/signup";
 import { useSEO } from "@/hooks/use-seo";
 import { pagesB } from "@/i18n/pages-b";
+import { RichText } from "@/components/b/RichText";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, ArrowRight } from "lucide-react";
@@ -41,7 +42,7 @@ export default function FeaturesClassic() {
             <div key={s.n} className="nd-botanical-card p-8">
               <div className="text-xs font-mono font-semibold tracking-widest text-[var(--color-primary)] mb-4">{s.n}</div>
               <h2 className="text-2xl font-serif font-semibold text-[var(--color-text)] mb-3 leading-tight">{s.t}</h2>
-              <p className="text-[var(--color-text-muted)] leading-relaxed mb-6">{s.d}</p>
+              <p className="text-[var(--color-text-muted)] leading-relaxed mb-6"><RichText text={s.d} /></p>
               <ul className="flex flex-wrap gap-2" aria-label={s.t}>
                 {s.tags.map((tag) => (
                   <li key={tag} className="font-mono text-xs px-2 py-1 rounded border border-[var(--color-border)] text-[var(--color-text-muted)]">

@@ -43,8 +43,7 @@ export function buildSignupUrl(search: string): string {
 // the address without reloading this module, so the value stays in memory for
 // this tab — it is never written anywhere.
 //
-// Note for a later pre-rendered (server-side) build: this value is computed in
-// the browser. With hydrateRoot, React keeps the pre-rendered href and does not
-// patch it — the sign-up links would then need to set the parameters after
-// mounting instead.
+// The pre-rendered HTML (scripts/prerender.mjs) carries SIGNUP_BASE_URL, because
+// there is no visitor address at build time. main.tsx puts this value on those
+// links before React takes the page over.
 export const SIGNUP_URL = buildSignupUrl(typeof window === "undefined" ? "" : window.location.search);

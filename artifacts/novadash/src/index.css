@@ -441,3 +441,16 @@
   transition: background-color 0.2s ease;
 }
 .nd-signal-btn:hover { background-color: #F2CE2A; }
+
+/* Kontrollraum (design "b"): Hanken Grotesk for text and headings, chosen by the
+   owner on 2026-12-07; JetBrains Mono stays for figures and labels. Signal and
+   Klassisch keep their own fonts. */
+:root[data-design="b"] {
+  --app-font-sans: 'Hanken Grotesk', system-ui, sans-serif;
+  --app-font-serif: 'Hanken Grotesk', system-ui, sans-serif;
+}
+:root[data-design="b"] .nd-botanical {
+  --font-serif: 'Hanken Grotesk', system-ui, sans-serif;
+  --font-sans: 'Hanken Grotesk', system-ui, sans-serif;
+  --font-display: 'Hanken Grotesk', system-ui, sans-serif;
+}

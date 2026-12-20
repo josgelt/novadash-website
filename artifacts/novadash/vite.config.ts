@@ -26,7 +26,7 @@ if (!basePath) {
   );
 }
 
-export default defineConfig({
+export default defineConfig(async ({ isSsrBuild }) => ({
   base: basePath,
   plugins: [
     react(),
@@ -57,6 +57,8 @@ export default defineConfig({
   build: {
     outDir: path.resolve(import.meta.dirname, "dist/public"),
     emptyOutDir: true,
+    // The SSR build (pre-rendering, scripts/prerender.mjs) needs no copy of public/.
+    copyPublicDir: !isSsrBuild,
   },
   server: {
     port,
@@ -72,4 +74,4 @@ export default defineConfig({
     host: "0.0.0.0",
     allowedHosts: true,
   },
-});
+}));

@@ -3,8 +3,8 @@
 export const homeB = {
   de: {
     eyebrow: "// FÜR EBAY-HÄNDLER UND ONLINE-SHOPS",
-    title1: "Versandlabels für eBay und Ihren Shop.",
-    title2: "In einem Rutsch.",
+    title1: "Versandsoftware für eBay und Ihren Shop.",
+    title2: "Labels in einem Rutsch.",
     subtitle: "NovaDash sammelt Ihre Bestellungen aus eBay, WooCommerce und Ecwid in einer Liste, erstellt Labels für DHL, GLS, Sendcloud und SendDrop in Serie, druckt direkt am Etikettendrucker und meldet die Sendungsnummern automatisch zurück.",
     ctaPrimary: "14 Tage kostenlos testen",
     trust: "14 Tage kostenlos · danach 39 € im Monat inkl. USt. · monatlich kündbar",
@@ -27,8 +27,8 @@ export const homeB = {
   },
   en: {
     eyebrow: "// FOR EBAY SELLERS AND ONLINE SHOPS",
-    title1: "Shipping labels for eBay and your shop.",
-    title2: "All in one go.",
+    title1: "Shipping software for eBay and your shop.",
+    title2: "Labels in one go.",
     subtitle: "NovaDash collects your orders from eBay, WooCommerce and Ecwid in one list, creates labels for DHL, GLS, Sendcloud and SendDrop in batches, prints straight to your label printer and reports the tracking numbers back automatically.",
     ctaPrimary: "Start your 14-day free trial",
     trust: "14 days free · then €39 per month incl. VAT · cancel monthly",

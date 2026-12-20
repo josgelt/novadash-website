@@ -72,7 +72,7 @@ export function Header() {
           })}
         </nav>
 
-        <div className="ml-auto flex items-center gap-3">
+        <div className="ml-auto flex items-center gap-2 sm:gap-3">
           <div className="hidden lg:flex items-center gap-2 text-xs nd-mono">
             {langButton('de', t('nav.languageDe'))}
             <span className="text-[var(--color-border)]" aria-hidden="true">|</span>
@@ -80,11 +80,13 @@ export function Header() {
           </div>
           {/* On phones the toggle moves into the menu, so logo, button and menu fit in one row. */}
           <span className="hidden sm:inline-flex"><ThemeToggle /></span>
-          {/* Always visible: on phones with the short label. Wrapped spans switch the label, because the button class sets display itself and would beat Tailwind hidden/lg: classes. */}
-          <a href={SIGNUP_URL} className="nd-btn-lime px-3.5 py-2.5 text-[14px] lg:px-[18px] lg:py-3 lg:text-[15px] whitespace-nowrap">
-            <span className="lg:hidden">{t('nav.signupShort')}</span>
-            <span className="hidden lg:inline">{t('nav.signup')}</span>
-          </a>
+          {/* On phones with the short label; hidden only below 350px, where it would push the menu button off screen. The wrapper span does the hiding: the button class sets display itself and beats Tailwind hidden classes. */}
+          <span className="hidden min-[350px]:inline-flex">
+            <a href={SIGNUP_URL} className="nd-btn-lime px-2.5 py-2 text-[13px] sm:px-3.5 sm:py-2.5 sm:text-[14px] lg:px-[18px] lg:py-3 lg:text-[15px] whitespace-nowrap">
+              <span className="lg:hidden">{t('nav.signupShort')}</span>
+              <span className="hidden lg:inline">{t('nav.signup')}</span>
+            </a>
+          </span>
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>

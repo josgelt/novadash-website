@@ -5,6 +5,9 @@ import { useSEO } from "@/hooks/use-seo";
 import { useDesign } from "@/theme";
 import { pagesB } from "@/i18n/pages-b";
 import { PageHero } from "@/components/b/PageHero";
+import { RichText } from "@/components/b/RichText";
+import { FaqList } from "@/components/b/Faq";
+import { pricingFaq } from "@/i18n/guides";
 import PricingClassic from "./PricingClassic";
 
 export default function Pricing() {
@@ -33,7 +36,7 @@ function PricingB() {
             {c.plan.includes.map((item) => (
               <li key={item} className="flex gap-2.5 text-[15px]">
                 <span className="mt-[7px] h-2 w-2 shrink-0 rounded-full bg-[var(--st-sent)]" aria-hidden="true"></span>
-                {item}
+                <span><RichText text={item} /></span>
               </li>
             ))}
           </ul>
@@ -44,7 +47,7 @@ function PricingB() {
           <div className="nd-mono text-xs tracking-[0.06em] text-[var(--color-faint)]">{c.addon.name}</div>
           <div className="nd-mono mt-3 text-[28px] font-semibold" style={{ color: "var(--st-label)" }}>{c.addon.price}</div>
           <p className="mt-1 text-sm text-[var(--color-text-muted)]">{c.addon.yearly}</p>
-          <p className="mt-5 text-[15px] leading-relaxed text-[var(--color-text-muted)]">{c.addon.d}</p>
+          <p className="mt-5 text-[15px] leading-relaxed text-[var(--color-text-muted)]"><RichText text={c.addon.d} /></p>
         </div>
       </section>
 
@@ -55,6 +58,18 @@ function PricingB() {
           ))}
         </ul>
       </section>
+
+      {/* Price questions merchants ask before choosing; German only (see Guide.tsx) */}
+      {lang === "de" && (
+        <section className="border-t border-[var(--color-border)]">
+          <div className="mx-auto max-w-[1200px] px-6 py-20">
+            <p className="nd-mono mb-4 text-[13px] tracking-[0.04em] text-[var(--color-primary)]">{pricingFaq.eyebrow}</p>
+            <h2 className="mb-8 max-w-[860px] text-[28px] md:text-[34px] leading-tight tracking-[-0.025em] font-bold">{pricingFaq.title}</h2>
+            <FaqList items={pricingFaq.items} />
+            <p className="mt-5 max-w-[820px] text-[13px] leading-relaxed text-[var(--color-faint)]"><RichText text={pricingFaq.note} /></p>
+          </div>
+        </section>
+      )}
     </>
   );
 }
