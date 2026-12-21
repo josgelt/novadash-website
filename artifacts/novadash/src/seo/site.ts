@@ -335,7 +335,7 @@ export function llmsTxt(): string {
     "- Retourenportal für Käufer: zusätzlich 7,99 € pro Monat oder 79,90 € pro Jahr",
     "- Test: 14 Tage kostenlos, danach monatlich kündbar",
     "- Daten: Server in Helsinki, Finnland (EU); Käuferdaten verschlüsselt (AES-256-GCM), Löschung 30 Tage nach der Zustellung; Zwei-Faktor-Anmeldung",
-    "- Kein Rechnungsprogramm: Rechnungen gehören nicht zum Standardumfang",
+    "- Rechnungen zu den Bestellungen: Erweiterung für zusätzlich 7,99 € pro Monat oder 79,90 € pro Jahr, nur für Händler mit Sitz in Österreich oder Deutschland; keine Buchhaltung, kein DATEV-Export",
     "",
     "## Häufige Fragen",
     "",

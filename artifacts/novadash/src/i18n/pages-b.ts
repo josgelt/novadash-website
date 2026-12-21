@@ -23,7 +23,7 @@ export const pagesB = {
         { n: "[06]", t: "Fulfillment angebunden", d: "Aufträge können an einen Fulfillment-Dienstleister übergeben werden, der Rückmeldungen laufen wieder in NovaDash zusammen.", tags: ["LogoiX"] },
         { n: "[07]", t: "Bestände abgleichen", d: "Mengen aus NovaDash oder aus Ihrem Fulfillment-Lager gehen regelmäßig an Ihre Angebote bei eBay, nach der Freigabe auch bei Amazon. Verkäufe, Stornierungen und Retouren verändern den Bestand automatisch.", tags: ["Automatisch", "Fulfillment-Lager"] },
         { n: "[08]", t: "Salden und Auszahlungen", d: "Auszahlungen und Salden Ihres eBay-Kontos auf einen Blick. Nach der Freigabe durch Amazon sehen Sie auch Ihre Amazon-Auszahlungen und fordern sie direkt aus NovaDash an.", tags: ["Marktplatzkonten"] },
-        { n: "[09]", t: "Rechnungen und Zollerklärungen", d: "NovaDash erstellt Rechnungen und Zollerklärungen zu Ihren Bestellungen in Ihrem Namen. Die Funktion wird auf Anfrage für Ihr Konto freigeschaltet.", tags: ["Auf Anfrage"] },
+        { n: "[09]", t: "Rechnungen zu Ihren Bestellungen", d: "Mit der Erweiterung „Rechnungen“ erstellt NovaDash Rechnungen zu Ihren Bestellungen in Ihrem Namen – mit Umsatzsteuer je Position, Storno und Rechnungskorrektur sowie Export für Ihre Buchhaltung. Für Händler mit Sitz in Österreich oder Deutschland, für 7,99 € im Monat zusätzlich. Zollerklärungen werden auf Anfrage für Ihr Konto freigeschaltet.", tags: ["Erweiterung", "Österreich und Deutschland"] },
       ],
       amazon: {
         eyebrow: "// IHR VERKÄUFERKONTO",
@@ -37,7 +37,7 @@ export const pagesB = {
           { t: "Salden und Auszahlung", d: "Sie sehen Ihre Amazon-Abrechnungszeiträume und Auszahlungen und können eine Auszahlung auf die in Seller Central hinterlegte Auszahlungsmethode anfordern." },
           { t: "Bewertungen anfragen", d: "Auf Wunsch fordert NovaDash über die Funktion, die Amazon zum Anfordern von Bewertungen anbietet, eine Produkt- und Verkäuferbewertung an. Die Nachricht verschickt Amazon selbst; NovaDash verwendet dafür keine Kontaktdaten Ihrer Käufer." },
           { t: "Bestände abgleichen", d: "Ihre Bestände aus NovaDash oder aus Ihrem Fulfillment-Lager werden regelmäßig an Ihre Amazon-Angebote übertragen, damit Sie nicht mehr verkaufen, als auf Lager ist." },
-          { t: "Rechnungen erstellen", d: "NovaDash erstellt Rechnungen und Zollerklärungen zu Amazon-Bestellungen in Ihrem Namen. Diese Funktion wird auf Anfrage für Ihr Konto freigeschaltet." },
+          { t: "Rechnungen erstellen", d: "Mit der Erweiterung „Rechnungen“ erstellt NovaDash Rechnungen zu Amazon-Bestellungen in Ihrem Namen. Zollerklärungen werden auf Anfrage für Ihr Konto freigeschaltet." },
         ],
         data: "Name, Anschrift und Kontaktdaten Ihrer Käufer aus Amazon nutzt NovaDash nur für Versand, Retouren, Rechnungen und Zollerklärungen. Sie werden verschlüsselt gespeichert und 30 Tage nach der Zustellung gelöscht.",
         dataLink: "Details in der Datenschutzerklärung",
@@ -66,12 +66,20 @@ export const pagesB = {
         includes: ["Alle Marktplätze und Versanddienste", "Versandlabels und Retourenlabels", "[Print Client für den Etikettendrucker](/funktionen)", "Tracking-Rückmeldung an die Marktplätze", "Retouren und Erstattungen", "Zwei-Faktor-Anmeldung"],
         cta: "14 Tage kostenlos testen",
       },
-      addon: {
-        name: "RETOURENPORTAL",
-        price: "+ 7,99 € pro Monat",
-        yearly: "oder 79,90 € pro Jahr",
-        d: "Ihre Käufer melden Rücksendungen selbst an und erhalten das Retourenlabel direkt – ohne E-Mail-Pingpong. [So funktioniert das Retourenportal](/retourenportal).",
-      },
+      addons: [
+        {
+          name: "RETOURENPORTAL",
+          price: "+ 7,99 € pro Monat",
+          yearly: "oder 79,90 € pro Jahr",
+          d: "Ihre Käufer melden Rücksendungen selbst an und erhalten das Retourenlabel direkt – ohne E-Mail-Pingpong. [So funktioniert das Retourenportal](/retourenportal).",
+        },
+        {
+          name: "RECHNUNGEN",
+          price: "+ 7,99 € pro Monat",
+          yearly: "oder 79,90 € pro Jahr",
+          d: "Rechnungen zu Ihren Bestellungen in Ihrem Namen – mit Umsatzsteuer je Position, Storno und Rechnungskorrektur sowie Export für Ihre Buchhaltung. Für Händler mit Sitz in Österreich oder Deutschland.",
+        },
+      ],
       notes: [
         "Preise inklusive Umsatzsteuer.",
         "14 Tage kostenlos testen, danach jederzeit zum Ende des laufenden Abrechnungszeitraums (Monat oder Jahr) kündbar.",
@@ -84,7 +92,7 @@ export const pagesB = {
       subtitle: "NovaDash entsteht in Salzburg – aus der eigenen Erfahrung, Bestellungen von mehreren Marktplätzen gleichzeitig zu versenden.",
       blocks: [
         { t: "Warum es NovaDash gibt", d: "Wir haben selbst so angefangen: Verkauf auf Amazon und eBay, ohne Vorwissen. Die Etiketten kamen erst über Sendcloud, später über SendDrop, die Bestellungen standen in Excel-Listen, und jede Sendungsnummer wurde von Hand nachgetragen. Aus den Listen wurde Schritt für Schritt ein Programm, das diese Arbeit selbst erledigt. Die [Versandsoftware NovaDash](/) soll anderen Händlern diesen Umweg ersparen." },
-        { t: "Für wen wir bauen", d: "Für Händler, die mit dem Online-Verkauf anfangen oder wachsen und Ordnung in ihre Bestellungen bringen wollen. NovaDash bleibt deshalb bewusst einfach: Verkaufskanäle verbinden, Bestellungen in einer Liste sehen, Labels drucken. Rechnungen und Buchhaltung bleiben in dem Programm, das Sie dafür schon nutzen." },
+        { t: "Für wen wir bauen", d: "Für Händler, die mit dem Online-Verkauf anfangen oder wachsen und Ordnung in ihre Bestellungen bringen wollen. NovaDash bleibt deshalb bewusst einfach: Verkaufskanäle verbinden, Bestellungen in einer Liste sehen, Labels drucken. Rechnungen zu Ihren Bestellungen gibt es als Erweiterung; Ihre Buchhaltung bleibt in dem Programm, das Sie dafür schon nutzen." },
         { t: "Wie wir arbeiten", d: "Wir bauen zuerst das, was im Versandalltag Zeit kostet, und prüfen jede Funktion mit echten Bestellungen von Pilot-Händlern, bevor sie für alle freigeschaltet wird." },
         { t: "Worauf Sie sich verlassen können", d: "Käuferdaten werden [verschlüsselt gespeichert](/funktionen) und 30 Tage nach der Zustellung gelöscht, die Server stehen in der EU, und jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen." },
       ],
@@ -105,7 +113,7 @@ export const pagesB = {
         { n: "[06]", t: "Fulfilment connected", d: "Orders can be handed to a fulfilment provider; its feedback comes back into NovaDash.", tags: ["LogoiX"] },
         { n: "[07]", t: "Stock in sync", d: "Quantities from NovaDash or your fulfilment warehouse go to your eBay listings regularly, and to Amazon once Amazon has approved the connection. Sales, cancellations and returns change stock automatically.", tags: ["Automatic", "Fulfilment warehouse"] },
         { n: "[08]", t: "Balances and payouts", d: "Payouts and balances of your eBay account at a glance. Once Amazon has approved the connection, you also see your Amazon payouts and request them straight from NovaDash.", tags: ["Marketplace accounts"] },
-        { n: "[09]", t: "Invoices and customs declarations", d: "NovaDash creates invoices and customs declarations for your orders in your name. The feature is activated for your account on request.", tags: ["On request"] },
+        { n: "[09]", t: "Invoices for your orders", d: "With the “Invoices” add-on, NovaDash creates invoices for your orders in your name – with VAT per line, cancellation and invoice correction, and an export for your accounting. For merchants established in Austria or Germany, for an extra €7.99 per month. Customs declarations are activated for your account on request.", tags: ["Add-on", "Austria and Germany"] },
       ],
       amazon: {
         eyebrow: "// YOUR SELLER ACCOUNT",
@@ -119,7 +127,7 @@ export const pagesB = {
           { t: "Balances and payout", d: "You see your Amazon settlement periods and payouts and can request a payout to the deposit method stored in Seller Central." },
           { t: "Request reviews", d: "If you wish, NovaDash requests a product and seller review through the function Amazon provides for requesting reviews. Amazon sends the message itself; NovaDash uses no buyer contact details for it." },
           { t: "Sync stock", d: "Your stock levels from NovaDash or your fulfilment warehouse are sent to your Amazon listings regularly, so you don't sell more than you have." },
-          { t: "Create invoices", d: "NovaDash creates invoices and customs declarations for Amazon orders in your name. This feature is activated for your account on request." },
+          { t: "Create invoices", d: "With the “Invoices” add-on, NovaDash creates invoices for Amazon orders in your name. Customs declarations are activated for your account on request." },
         ],
         data: "NovaDash uses your buyers' name, address and contact details from Amazon only for shipping, returns, invoices and customs declarations. They are stored encrypted and deleted 30 days after delivery.",
         dataLink: "Details in the privacy policy",
@@ -148,12 +156,20 @@ export const pagesB = {
         includes: ["All marketplaces and carriers", "Shipping and return labels", "Print Client for your label printer", "Tracking feedback to the marketplaces", "Returns and refunds", "Two-factor sign-in"],
         cta: "Start your 14-day free trial",
       },
-      addon: {
-        name: "RETURNS PORTAL",
-        price: "+ €7.99 per month",
-        yearly: "or €79.90 per year",
-        d: "Your buyers register returns themselves and get the return label straight away – no email ping-pong.",
-      },
+      addons: [
+        {
+          name: "RETURNS PORTAL",
+          price: "+ €7.99 per month",
+          yearly: "or €79.90 per year",
+          d: "Your buyers register returns themselves and get the return label straight away – no email ping-pong.",
+        },
+        {
+          name: "INVOICES",
+          price: "+ €7.99 per month",
+          yearly: "or €79.90 per year",
+          d: "Invoices for your orders in your name – with VAT per line, cancellation and invoice correction, and an export for your accounting. For merchants established in Austria or Germany.",
+        },
+      ],
       notes: [
         "Prices include VAT.",
         "Try free for 14 days, then cancel at any time to the end of the current billing period (month or year).",
