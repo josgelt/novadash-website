@@ -44,7 +44,7 @@ export const translations = {
       },
       pricing: {
         title: "Preise: 39 € netto im Monat, keine Staffeln",
-        description: "NovaDash kostet 39 € im Monat oder 390 € im Jahr, netto und ohne Staffeln nach Bestellvolumen. Retourenportal für 7,99 €. 14 Tage kostenlos testen."
+        description: "NovaDash kostet 39 € im Monat oder 390 € im Jahr, netto und ohne Staffeln nach Bestellvolumen. Retourenportal für 7,99 € im Monat. 14 Tage kostenlos testen."
       },
       about: {
         title: "Über uns",
