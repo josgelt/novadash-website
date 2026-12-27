@@ -119,7 +119,7 @@ const WEBSITE = {
 };
 
 // Prices as on the pricing page (Stripe billing plan): 39 €/month or 390 €/year
-// incl. VAT, 14 days free; the trial is the first, free price component.
+// net of VAT, businesses only, 14 days free; the trial is the first, free price component.
 function trialThen(price: number, unitCode: "MON" | "ANN", label: string) {
   return {
     "@type": "Offer",
@@ -141,7 +141,7 @@ function trialThen(price: number, unitCode: "MON" | "ANN", label: string) {
         price: price.toFixed(2),
         priceCurrency: "EUR",
         unitCode,
-        valueAddedTaxIncluded: true,
+        valueAddedTaxIncluded: false,
       },
     ],
   };
@@ -331,8 +331,8 @@ export function llmsTxt(): string {
     "- Angebunden: eBay, WooCommerce, Ecwid; die Anbindung an Amazon ist in Vorbereitung",
     "- Versanddienste: DHL, GLS, Sendcloud, SendDrop; Fulfillment: LogoiX",
     "- Druck: NovaDash Print Client für Windows und macOS, direkt am Etikettendrucker",
-    "- Preis: 39 € pro Monat oder 390 € pro Jahr inklusive Umsatzsteuer, fest, ohne Staffeln nach Bestellvolumen und ohne Aufpreis je Marktplatz",
-    "- Retourenportal für Käufer: zusätzlich 7,99 € pro Monat oder 79,90 € pro Jahr",
+    "- Preis: 39 € pro Monat oder 390 € pro Jahr, netto zuzüglich Umsatzsteuer, nur für Unternehmen, fest, ohne Staffeln nach Bestellvolumen und ohne Aufpreis je Marktplatz",
+    "- Retourenportal für Käufer: zusätzlich 7,99 € pro Monat oder 79,90 € pro Jahr, netto",
     "- Test: 14 Tage kostenlos, danach monatlich kündbar",
     "- Daten: Server in Helsinki, Finnland (EU); Käuferdaten verschlüsselt (AES-256-GCM), Löschung 30 Tage nach der Zustellung; Zwei-Faktor-Anmeldung",
     "- Kein Rechnungsprogramm: Rechnungen gehören nicht zum Standardumfang",

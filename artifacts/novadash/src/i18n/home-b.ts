@@ -7,7 +7,7 @@ export const homeB = {
     title2: "Labels in einem Rutsch.",
     subtitle: "NovaDash sammelt Ihre Bestellungen aus eBay, WooCommerce und Ecwid in einer Liste, erstellt Labels für DHL, GLS, Sendcloud und SendDrop in Serie, druckt direkt am Etikettendrucker und meldet die Sendungsnummern automatisch zurück.",
     ctaPrimary: "14 Tage kostenlos testen",
-    trust: "14 Tage kostenlos · danach 39 € im Monat inkl. USt. · monatlich kündbar",
+    trust: "14 Tage kostenlos · danach 39 € netto im Monat, zzgl. USt. · monatlich kündbar · nur für Unternehmen",
     ctaSecondary: "Funktionen ansehen",
     sampleNote: "Beispielansicht mit erfundenen Aufträgen",
     kpis: [
@@ -23,7 +23,7 @@ export const homeB = {
       { n: "[03] ABSCHLIESSEN", t: "Tracking und Retouren zurück", d: "Sendungsnummern gehen an den Marktplatz, Retouren werden erkannt und abgeschlossen." },
     ],
     ctaTitle: "Weniger Tabs. Mehr Pakete.",
-    ctaText: "14 Tage kostenlos testen, danach 39 € im Monat inklusive Umsatzsteuer. Monatlich kündbar.",
+    ctaText: "14 Tage kostenlos testen, danach 39 € netto im Monat, zuzüglich Umsatzsteuer. Nur für Unternehmen, monatlich kündbar.",
   },
   en: {
     eyebrow: "// FOR EBAY SELLERS AND ONLINE SHOPS",
@@ -31,7 +31,7 @@ export const homeB = {
     title2: "Labels in one go.",
     subtitle: "NovaDash collects your orders from eBay, WooCommerce and Ecwid in one list, creates labels for DHL, GLS, Sendcloud and SendDrop in batches, prints straight to your label printer and reports the tracking numbers back automatically.",
     ctaPrimary: "Start your 14-day free trial",
-    trust: "14 days free · then €39 per month incl. VAT · cancel monthly",
+    trust: "14 days free · then €39 net per month, plus VAT · cancel monthly · businesses only",
     ctaSecondary: "See features",
     sampleNote: "Sample view with made-up orders",
     kpis: [
@@ -47,6 +47,6 @@ export const homeB = {
       { n: "[03] COMPLETE", t: "Tracking and returns flow back", d: "Tracking numbers go to the marketplace, returns are recognised and completed." },
     ],
     ctaTitle: "Fewer tabs. More parcels.",
-    ctaText: "Try free for 14 days, then €39 per month including VAT. Cancel monthly.",
+    ctaText: "Try free for 14 days, then €39 net per month, plus VAT. Businesses only, cancel monthly.",
   },
 };

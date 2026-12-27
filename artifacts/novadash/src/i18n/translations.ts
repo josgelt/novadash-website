@@ -36,15 +36,15 @@ export const translations = {
     seo: {
       home: {
         title: "Versandsoftware für eBay und Online-Shops",
-        description: "NovaDash sammelt Bestellungen aus eBay, WooCommerce und Ecwid, druckt Versandlabels in Serie und meldet die Sendungsnummern zurück. Fest 39 € im Monat."
+        description: "NovaDash sammelt Bestellungen aus eBay, WooCommerce und Ecwid, druckt Versandlabels in Serie und meldet die Sendungsnummern zurück. Fest 39 € netto im Monat."
       },
       features: {
         title: "Funktionen: Aufträge, Labels, Tracking, Retouren",
         description: "Aufträge aus eBay, WooCommerce und Ecwid, Versandlabels in Serie für DHL und GLS, Druck am Etikettendrucker, Rückmeldung der Sendungsnummern und Retouren."
       },
       pricing: {
-        title: "Preise: 39 € im Monat, keine Staffeln",
-        description: "NovaDash kostet 39 € im Monat oder 390 € im Jahr, ohne Staffeln nach Bestellvolumen. Retourenportal für 7,99 € im Monat. 14 Tage kostenlos testen."
+        title: "Preise: 39 € netto im Monat, keine Staffeln",
+        description: "NovaDash kostet 39 € im Monat oder 390 € im Jahr, netto und ohne Staffeln nach Bestellvolumen. Retourenportal für 7,99 €. 14 Tage kostenlos testen."
       },
       about: {
         title: "Über uns",
@@ -92,7 +92,7 @@ export const translations = {
       },
       returnsPortal: {
         title: "Retourenportal für eBay-Händler und Online-Shops",
-        description: "Mit dem Retourenportal von NovaDash melden Käufer ihre Rücksendung selbst an und erhalten das Retourenlabel direkt. 7,99 € im Monat zusätzlich zu NovaDash."
+        description: "Mit dem Retourenportal von NovaDash melden Käufer ihre Rücksendung selbst an und erhalten das Retourenlabel direkt. 7,99 € netto im Monat zusätzlich."
       },
       notFound: {
         title: "Seite nicht gefunden",
@@ -152,17 +152,17 @@ export const translations = {
       },
       pricingTeaser: {
         title: "Ein Preis. Alles drin.",
-        subtitle: "Alle Marktplätze und Versanddienste, 14 Tage kostenlos testen. Preise inklusive Umsatzsteuer.",
+        subtitle: "Alle Marktplätze und Versanddienste, 14 Tage kostenlos testen. Preis netto, zuzüglich Umsatzsteuer, nur für Unternehmen.",
         badge: "NovaDash",
         price: "39 €",
-        perMonth: "/ Monat",
+        perMonth: "netto / Monat",
         cta: "Preise ansehen"
       },
       cta: {
         title: "Bereit für effizientes Order-Management?",
         title1: "Bereit für effizientes",
         title2: "Order-Management?",
-        subtitle: "14 Tage kostenlos testen, danach 39 € im Monat inklusive Umsatzsteuer. Monatlich kündbar.",
+        subtitle: "14 Tage kostenlos testen, danach 39 € netto im Monat, zuzüglich Umsatzsteuer. Nur für Unternehmen, monatlich kündbar.",
         button: "14 Tage kostenlos testen"
       }
     },
@@ -170,11 +170,11 @@ export const translations = {
       eyebrow: "Preise",
       title: "Preise",
       subtitle: "Ein Preis für jedes Bestellvolumen",
-      earlyAccess: "Preise inklusive Umsatzsteuer. 14 Tage kostenlos testen, monatlich kündbar.",
+      earlyAccess: "Alle Preise netto, zuzüglich Umsatzsteuer, nur für Unternehmen. 14 Tage kostenlos testen, monatlich kündbar.",
       shippingNote: "Versandkosten rechnen Sie wie bisher direkt mit Ihrem Versanddienstleister ab.",
       tiers: [
-        { name: "NovaDash", price: "39 € / Monat", features: ["Oder 390 € pro Jahr", "Alle Marktplätze und Versanddienste", "Versand- und Retourenlabels", "Print Client, Tracking, Retouren", "14 Tage kostenlos testen"] },
-        { name: "Retourenportal", price: "+ 7,99 € / Monat", features: ["Oder 79,90 € pro Jahr", "Käufer melden Rücksendungen selbst an", "Retourenlabel direkt für den Käufer"] }
+        { name: "NovaDash", price: "39 € netto / Monat", features: ["Oder 390 € netto pro Jahr", "Alle Marktplätze und Versanddienste", "Versand- und Retourenlabels", "Print Client, Tracking, Retouren", "14 Tage kostenlos testen"] },
+        { name: "Retourenportal", price: "+ 7,99 € netto / Monat", features: ["Oder 79,90 € netto pro Jahr", "Käufer melden Rücksendungen selbst an", "Retourenlabel direkt für den Käufer"] }
       ]
     },
     about: {
@@ -326,15 +326,15 @@ export const translations = {
     seo: {
       home: {
         title: "Shipping software for eBay and online shops",
-        description: "NovaDash collects orders from eBay, WooCommerce and Ecwid, prints shipping labels in batches and reports tracking numbers back. A flat €39 per month."
+        description: "NovaDash collects orders from eBay, WooCommerce and Ecwid, prints shipping labels in batches and reports tracking numbers back. A flat €39 net per month."
       },
       features: {
         title: "Features: orders, labels, tracking, returns",
         description: "Orders from eBay, WooCommerce and Ecwid, shipping labels in batches for DHL and GLS, printing on your label printer, tracking feedback and returns."
       },
       pricing: {
-        title: "Pricing: €39 per month, no tiers",
-        description: "NovaDash costs €39 per month or €390 per year, with no tiers by order volume. Returns portal for €7.99 per month. 14-day free trial."
+        title: "Pricing: €39 net per month, no tiers",
+        description: "NovaDash costs €39 per month or €390 per year, net, with no tiers by order volume. Returns portal for €7.99 per month. 14-day free trial."
       },
       about: {
         title: "About Us",
@@ -382,7 +382,7 @@ export const translations = {
       },
       returnsPortal: {
         title: "Returns portal for eBay sellers and online shops",
-        description: "With the NovaDash returns portal buyers register their return themselves and get the return label straight away. €7.99 per month on top of NovaDash. (German)"
+        description: "With the NovaDash returns portal buyers register their return themselves and get the return label straight away. €7.99 net per month on top of NovaDash. (German)"
       },
       notFound: {
         title: "Page Not Found",
@@ -442,17 +442,17 @@ export const translations = {
       },
       pricingTeaser: {
         title: "One price. Everything included.",
-        subtitle: "All marketplaces and carriers, 14-day free trial. Prices include VAT.",
+        subtitle: "All marketplaces and carriers, 14-day free trial. Price net, plus VAT, businesses only.",
         badge: "NovaDash",
         price: "€39",
-        perMonth: "/ month",
+        perMonth: "net / month",
         cta: "See pricing"
       },
       cta: {
         title: "Ready for efficient order management?",
         title1: "Ready for efficient",
         title2: "order management?",
-        subtitle: "Try free for 14 days, then €39 per month including VAT. Cancel monthly.",
+        subtitle: "Try free for 14 days, then €39 net per month, plus VAT. Businesses only, cancel monthly.",
         button: "Start free trial"
       }
     },
@@ -460,11 +460,11 @@ export const translations = {
       eyebrow: "Pricing",
       title: "Pricing",
       subtitle: "One price for every order volume",
-      earlyAccess: "Prices include VAT. 14-day free trial, cancel monthly.",
+      earlyAccess: "All prices net, plus VAT, businesses only. 14-day free trial, cancel monthly.",
       shippingNote: "Shipping costs are billed directly by your carrier, as before.",
       tiers: [
-        { name: "NovaDash", price: "€39 / month", features: ["Or €390 per year", "All marketplaces and carriers", "Shipping and return labels", "Print Client, tracking, returns", "Try free for 14 days"] },
-        { name: "Returns portal", price: "+ €7.99 / month", features: ["Or €79.90 per year", "Buyers register returns themselves", "Return label straight to the buyer"] }
+        { name: "NovaDash", price: "€39 net / month", features: ["Or €390 net per year", "All marketplaces and carriers", "Shipping and return labels", "Print Client, tracking, returns", "Try free for 14 days"] },
+        { name: "Returns portal", price: "+ €7.99 net / month", features: ["Or €79.90 net per year", "Buyers register returns themselves", "Return label straight to the buyer"] }
       ]
     },
     about: {

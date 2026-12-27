@@ -343,7 +343,7 @@ const privacyEn: LegalDoc = {
 };
 
 const termsDe: LegalDoc = {
-  updated: "20. Dezember 2026",
+  updated: "28. Dezember 2026",
   sections: [
     {
       title: "Geltungsbereich",
@@ -394,7 +394,7 @@ const termsDe: LegalDoc = {
     {
       title: "Preise und Zahlung",
       body: [
-        "Es gelten die Preise, die in NovaDash vor dem Abschluss angezeigt werden. Sie enthalten die gesetzliche Umsatzsteuer. Bei Unternehmen mit gültiger UID-Nummer kann die Steuerschuld auf den Kunden übergehen (Reverse Charge); der Betrag bleibt dann gleich und enthält keine Umsatzsteuer.",
+        "Es gelten die Preise, die in NovaDash vor dem Abschluss angezeigt werden. Es sind Nettopreise, die gesetzliche Umsatzsteuer kommt hinzu. Wie hoch sie ist, richtet sich nach dem Sitz des Kunden; die Bezahlseite weist sie vor dem Abschluss aus. Bei Kunden mit gültiger UID-Nummer kann die Steuerschuld auf den Kunden übergehen (Reverse Charge); abgebucht wird dann der Nettobetrag ohne Umsatzsteuer.",
         "Bezahlt wird über Stripe Managed Payments. Bezahlvorgang, Rechnung und Umsatzsteuer übernimmt Link (Sold through Link, LLC), ein Unternehmen der Stripe-Gruppe; die Rechnung stellt Link im eigenen Namen aus. Für den Bezahlvorgang gelten ergänzend die Bedingungen von Link für Käufe „Verkauft über Link“ (link.com/terms).",
         "Abgebucht wird im Voraus für den gewählten Abrechnungszeitraum (Monat oder Jahr) vom Zahlungsmittel, das der Kunde auf der Bezahlseite hinterlegt, erstmals bei Abschluss bzw. am Ende des Testzeitraums. Wird eine Erweiterung während eines laufenden Zeitraums dazugebucht, wird sie für den Rest dieses Zeitraums anteilig sofort berechnet.",
         "Neue Kunden können NovaDash einmalig 14 Tage ab der Registrierung kostenlos testen, im Umfang des Grundpakets einschließlich des Retourenportals. Ein Zahlungsmittel ist dafür nicht nötig, und der Testzeitraum geht nicht automatisch in ein kostenpflichtiges Abo über. Schließt der Kunde das Abo schon während des Testzeitraums ab, erfolgt die erste Abbuchung nicht vor dessen Ende. Besteht nach Ablauf des Testzeitraums kein Abo, wechselt das Konto in den Lesemodus: Daten ansehen und exportieren bleibt möglich, Abgleiche, Etiketten und automatische Abläufe ruhen, bis ein Abo besteht.",
@@ -405,7 +405,7 @@ const termsDe: LegalDoc = {
     {
       title: "Laufzeit und Kündigung",
       body: [
-        "Ein Abo läuft für den gewählten Abrechnungszeitraum (Monat oder Jahr) und verlängert sich automatisch um denselben Zeitraum zum selben Preis, wenn es nicht vor dessen Ende gekündigt wird.",
+        "Ein Abo läuft für den gewählten Abrechnungszeitraum (Monat oder Jahr) und verlängert sich automatisch um denselben Zeitraum zum selben Nettopreis, wenn es nicht vor dessen Ende gekündigt wird.",
         "Der Kunde kann jederzeit zum Ende des laufenden Zeitraums kündigen: in NovaDash unter Einstellungen → Abrechnung → „Abo verwalten“, über sein Link-Konto oder per E-Mail an info@novadash.eu. Bis zum Ende des bezahlten Zeitraums bleibt der gebuchte Umfang freigeschaltet. Erweiterungen wie das Retourenportal kann der Kunde in NovaDash einzeln abbestellen; sie laufen bis zum Ende des bezahlten Zeitraums weiter.",
         "Der Anbieter kann ein Abo mit einer Frist von vier Wochen zum Ende eines Abrechnungszeitraums kündigen. Das Recht beider Seiten zur außerordentlichen Kündigung aus wichtigem Grund bleibt unberührt.",
         "Endet das Abo, bleibt das Konto im Lesemodus bestehen. Das Konto insgesamt kann der Kunde jederzeit per E-Mail auflösen; danach werden seine Daten gelöscht, soweit keine gesetzlichen Aufbewahrungspflichten bestehen. Der Kunde ist dafür verantwortlich, benötigte Daten vorher zu exportieren.",
@@ -442,7 +442,7 @@ const termsDe: LegalDoc = {
 };
 
 const termsEn: LegalDoc = {
-  updated: "20 December 2026",
+  updated: "28 December 2026",
   intro: "This English version is provided for convenience. In case of any discrepancy, the German version prevails.",
   sections: [
     {
@@ -494,7 +494,7 @@ const termsEn: LegalDoc = {
     {
       title: "Prices and payment",
       body: [
-        "The prices shown in NovaDash before the purchase apply. They include statutory VAT. For businesses with a valid VAT ID, the reverse-charge mechanism may apply; the amount then stays the same and contains no VAT.",
+        "The prices shown in NovaDash before the purchase apply. They are net prices; statutory VAT is added. The amount of VAT depends on where the customer is established and is shown on the checkout page before the purchase. For customers with a valid VAT ID, the reverse-charge mechanism may apply; the net amount is then charged without VAT.",
         "Payment is processed through Stripe Managed Payments. Link (Sold through Link, LLC), a Stripe group company, handles the payment, the invoice and VAT and issues the invoice in its own name. Link’s terms for purchases “Sold through Link” (link.com/terms) additionally apply to the payment process.",
         "Fees are charged in advance for the chosen billing period (month or year) to the payment method the customer provides on the checkout page, first at purchase or at the end of the trial. An add-on booked during a running period is charged immediately and pro rata for the rest of that period.",
         "New customers can test NovaDash free of charge once, for 14 days from registration, with the base package including the returns portal. No payment method is required, and the trial does not convert into a paid subscription automatically. If the customer takes out the subscription during the trial, the first charge does not take place before the trial ends. If no subscription exists when the trial ends, the account switches to read-only mode: viewing and exporting data remain possible, while syncs, labels and automated processes pause until a subscription exists.",
@@ -505,7 +505,7 @@ const termsEn: LegalDoc = {
     {
       title: "Term and termination",
       body: [
-        "A subscription runs for the chosen billing period (month or year) and renews automatically for the same period at the same price unless cancelled before the period ends.",
+        "A subscription runs for the chosen billing period (month or year) and renews automatically for the same period at the same net price unless cancelled before the period ends.",
         "The customer may cancel at any time with effect from the end of the current period: in NovaDash under Settings → Billing → “Manage subscription”, via its Link account or by email to info@novadash.eu. The booked scope stays available until the end of the paid period. Add-ons such as the returns portal can be removed individually in NovaDash and remain active until the end of the paid period.",
         "The Provider may cancel a subscription with four weeks’ notice to the end of a billing period. The right of both parties to terminate for good cause remains unaffected.",
         "When the subscription ends, the account remains in read-only mode. The customer may close the account as a whole at any time by email; its data is then deleted unless statutory retention obligations apply. The customer is responsible for exporting any data it needs beforehand.",

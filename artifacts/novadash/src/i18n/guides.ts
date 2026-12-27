@@ -70,12 +70,12 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
       q: "Wie laufen Retouren, und gibt es ein Retourenportal?",
       a: "Rücksendungen und Erstattungen aus allen Kanälen stehen in NovaDash an einem Ort. Auf Wunsch kommt ein eigenes Retourenportal dazu: Ihre Käufer melden die Rücksendung selbst an und erhalten das Retourenlabel direkt.",
       more: [
-        "Das [Retourenportal](/retourenportal) kostet 7,99 € pro Monat oder 79,90 € pro Jahr zusätzlich.",
+        "Das [Retourenportal](/retourenportal) kostet 7,99 € netto pro Monat oder 79,90 € netto pro Jahr zusätzlich.",
       ],
     },
     {
       q: "Was kostet NovaDash, und steigt der Preis mit der Bestellmenge?",
-      a: "NovaDash kostet 39 € pro Monat oder 390 € pro Jahr, inklusive Umsatzsteuer. Der Preis ist fest: keine Staffeln nach Bestellvolumen und keine Aufpreise pro Marktplatz.",
+      a: "NovaDash kostet 39 € pro Monat oder 390 € pro Jahr, netto zuzüglich Umsatzsteuer und nur für Unternehmen. Der Preis ist fest: keine Staffeln nach Bestellvolumen und keine Aufpreise pro Marktplatz.",
       more: [
         "Enthalten sind alle angebundenen Marktplätze und Versanddienste, Versandlabels und Retourenlabels, der Print Client, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen. Alle Angaben stehen auf der Seite [Preise](/preise).",
       ],
@@ -89,7 +89,7 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
     },
     {
       q: "Wie starte ich mit NovaDash?",
-      a: "Sie registrieren sich direkt und testen NovaDash 14 Tage kostenlos. Danach kostet es 39 € im Monat inklusive Umsatzsteuer und ist monatlich kündbar.",
+      a: "Sie registrieren sich direkt und testen NovaDash 14 Tage kostenlos. Danach kostet es 39 € netto im Monat, zuzüglich Umsatzsteuer, und ist monatlich kündbar.",
       more: [
         "Wer lieber zuerst persönlich spricht, schreibt uns über das [Kontaktformular](/kontakt).",
       ],
@@ -106,7 +106,7 @@ export const pricingFaq: { eyebrow: string; title: string; items: FaqItem[]; not
   items: [
     {
       q: "Was kostet eine Versandsoftware mit festem Monatspreis?",
-      a: "NovaDash kostet fest 39 € pro Monat oder 390 € pro Jahr, inklusive Umsatzsteuer. Der Preis hängt nicht von der Zahl Ihrer Bestellungen ab: Ob 50 oder 2.000 Pakete im Monat, der Betrag bleibt gleich.",
+      a: "NovaDash kostet fest 39 € pro Monat oder 390 € pro Jahr, netto zuzüglich Umsatzsteuer und nur für Unternehmen. Der Preis hängt nicht von der Zahl Ihrer Bestellungen ab: Ob 50 oder 2.000 Pakete im Monat, der Betrag bleibt gleich.",
       more: [
         `Viele Versand- und Multichannel-Programme rechnen dagegen nach Bestellmenge ab. Ein Beispiel ist Billbee: Laut Preisrechner auf billbee.io kostet es 48 € netto im Monat bei 100 Bestellungen, 125 € bei 500 und 171 € bei 1.000 (Stand ${STAND}). Den sachlichen Vergleich finden Sie unter [Billbee-Alternative](/billbee-alternative).`,
       ],
@@ -122,7 +122,7 @@ export const pricingFaq: { eyebrow: string; title: string; items: FaqItem[]; not
       q: "Was ist im Preis enthalten, und was nicht?",
       a: "Enthalten sind alle angebundenen Marktplätze, Shops und Versanddienste, Versand- und Retourenlabels in Serie, der Print Client für den Etikettendrucker, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen.",
       more: [
-        "Nicht enthalten ist das [Retourenportal für Käufer](/retourenportal): Es kostet 7,99 € pro Monat oder 79,90 € pro Jahr zusätzlich. NovaDash ist außerdem kein Rechnungsprogramm; Rechnungen gehören nicht zum Standardumfang.",
+        "Nicht enthalten ist das [Retourenportal für Käufer](/retourenportal): Es kostet 7,99 € netto pro Monat oder 79,90 € netto pro Jahr zusätzlich. NovaDash ist außerdem kein Rechnungsprogramm; Rechnungen gehören nicht zum Standardumfang.",
       ],
     },
     {
@@ -131,7 +131,7 @@ export const pricingFaq: { eyebrow: string; title: string; items: FaqItem[]; not
     },
     {
       q: "Ab wie vielen Bestellungen lohnt sich ein fester Preis?",
-      a: `Ein fester Preis lohnt sich, sobald ein mengenabhängiger Tarif darüber liegt. Gegenüber Billbee ist das laut dessen Preisrechner bei 100 Bestellungen im Monat der Fall: 48 € netto dort, 39 € inklusive Umsatzsteuer hier (Stand ${STAND}).`,
+      a: `Ein fester Preis lohnt sich, sobald ein mengenabhängiger Tarif darüber liegt. Gegenüber Billbee ist das laut dessen Preisrechner bei 100 Bestellungen im Monat der Fall: 48 € netto dort, 39 € netto hier (Stand ${STAND}).`,
       more: [
         "Bei sehr wenigen Bestellungen ist ein mengenabhängiger Tarif günstiger: Billbee nennt eine Mindestgebühr von 9 € netto und 33 € netto bei 50 Bestellungen. Rechnen Sie mit Ihrer eigenen Bestellzahl.",
       ],
@@ -175,7 +175,7 @@ export interface GuideContent {
 
 const CTA = {
   title: "Weniger Tabs. Mehr Pakete.",
-  text: "14 Tage kostenlos testen, danach 39 € im Monat inklusive Umsatzsteuer. Monatlich kündbar.",
+  text: "14 Tage kostenlos testen, danach 39 € netto im Monat, zuzüglich Umsatzsteuer. Nur für Unternehmen, monatlich kündbar.",
   button: "14 Tage kostenlos testen",
 };
 
@@ -190,9 +190,9 @@ const SAMPLE_IMAGE = {
 const LINK = {
   labels: { href: "/versandetiketten-drucken", label: "Versandetiketten in Serie drucken", hint: "Der Ablauf vom Auftrag bis zum gedruckten Etikett." },
   tracking: { href: "/sendungsnummern-uebertragen", label: "Sendungsnummern automatisch übertragen", hint: "Wie die Nummer ohne Handarbeit zu eBay und in den Shop kommt." },
-  returns: { href: "/retourenportal", label: "Retourenportal für Käufer", hint: "Rücksendung anmelden, Label sofort, 7,99 € im Monat." },
+  returns: { href: "/retourenportal", label: "Retourenportal für Käufer", hint: "Rücksendung anmelden, Label sofort, 7,99 € netto im Monat." },
   billbee: { href: "/billbee-alternative", label: "Billbee-Alternative", hint: "Sachlicher Vergleich mit Quellen." },
-  pricing: { href: "/preise", label: "Preise", hint: "39 € im Monat, keine Staffeln." },
+  pricing: { href: "/preise", label: "Preise", hint: "39 € netto im Monat, keine Staffeln." },
   features: { href: "/funktionen", label: "Alle Funktionen", hint: "Aufträge, Labels, Druck, Tracking, Retouren." },
 };
 
@@ -207,7 +207,7 @@ export const guides: Record<GuideId, GuideContent> = {
     lead: "Wer täglich mehr als eine Handvoll Pakete verschickt, verliert die meiste Zeit am Etikett: Bestellung öffnen, Adresse prüfen, Label kaufen, PDF öffnen, drucken. So drucken Sie Versandetiketten für viele Bestellungen in einem Durchgang.",
     updated: `Stand: ${STAND}`,
     published: "2026-12-13",
-    modified: "2026-12-13",
+    modified: "2026-12-28",
     image: SAMPLE_IMAGE,
     sections: [
       {
@@ -268,7 +268,7 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Was kostet der Seriendruck?",
         p: [
-          "NovaDash kostet fest 39 € pro Monat inklusive Umsatzsteuer, unabhängig von der Zahl der Etiketten. Die Versandkosten selbst rechnen Sie wie bisher mit Ihrem Versanddienst ab.",
+          "NovaDash kostet fest 39 € netto pro Monat, unabhängig von der Zahl der Etiketten. Die Versandkosten selbst rechnen Sie wie bisher mit Ihrem Versanddienst ab.",
           "Alle Angaben stehen auf der Seite [Preise](/preise).",
         ],
       },
@@ -365,7 +365,7 @@ export const guides: Record<GuideId, GuideContent> = {
     lead: "Mit dem Retourenportal melden Ihre Käufer eine Rücksendung selbst an und erhalten das Retourenlabel sofort. Sie beantworten keine Retouren-Mails mehr einzeln.",
     updated: `Stand: ${STAND}`,
     published: "2026-12-13",
-    modified: "2026-12-13",
+    modified: "2026-12-28",
     sections: [
       {
         h: "Was ist ein Retourenportal?",
@@ -396,7 +396,7 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Was kostet das Retourenportal?",
         p: [
-          "Das Retourenportal kostet 7,99 € pro Monat oder 79,90 € pro Jahr, zusätzlich zu NovaDash für 39 € pro Monat. Alle Preise verstehen sich inklusive Umsatzsteuer.",
+          "Das Retourenportal kostet 7,99 € pro Monat oder 79,90 € pro Jahr, zusätzlich zu NovaDash für 39 € pro Monat. Alle Preise verstehen sich netto zuzüglich Umsatzsteuer und gelten nur für Unternehmen.",
           "Die Kosten für das Retourenlabel selbst trägt der Händler; sie laufen über Ihr Sendcloud-Konto. Alle Angaben stehen auf der Seite [Preise](/preise).",
         ],
       },
@@ -434,12 +434,12 @@ export const guides: Record<GuideId, GuideContent> = {
     lead: "NovaDash und Billbee lösen ähnliche Aufgaben mit unterschiedlichem Zuschnitt. Dieser Vergleich nennt Preise und Funktionen beider Seiten mit Quelle und sagt offen, für wen Billbee die bessere Wahl ist.",
     updated: `Stand: ${STAND}`,
     published: "2026-12-13",
-    modified: "2026-12-13",
+    modified: "2026-12-28",
     sections: [
       {
         h: "Was ist eine gute Alternative zu Billbee?",
         p: [
-          "Das hängt davon ab, was Sie brauchen. Wer vor allem versendet und einen festen Preis statt einer Abrechnung nach Bestellmenge sucht, findet in NovaDash eine Alternative für 39 € im Monat. Wer Rechnungen, Buchhaltungsexport und viele Schnittstellen braucht, ist bei Billbee besser aufgehoben.",
+          "Das hängt davon ab, was Sie brauchen. Wer vor allem versendet und einen festen Preis statt einer Abrechnung nach Bestellmenge sucht, findet in NovaDash eine Alternative für 39 € netto im Monat. Wer Rechnungen, Buchhaltungsexport und viele Schnittstellen braucht, ist bei Billbee besser aufgehoben.",
         ],
       },
       {
@@ -450,10 +450,10 @@ export const guides: Record<GuideId, GuideContent> = {
         table: {
           head: ["Merkmal", "NovaDash", "Billbee"],
           rows: [
-            ["Preismodell", "Fest: 39 € pro Monat oder 390 € pro Jahr, inklusive Umsatzsteuer", "Nach Bestellmenge, Mindestgebühr 9 € pro Monat, netto"],
-            ["Bei 100 Bestellungen im Monat", "39 €", "48 € netto"],
-            ["Bei 500 Bestellungen im Monat", "39 €", "125 € netto"],
-            ["Bei 1.000 Bestellungen im Monat", "39 €", "171 € netto"],
+            ["Preismodell", "Fest: 39 € pro Monat oder 390 € pro Jahr, netto", "Nach Bestellmenge, Mindestgebühr 9 € pro Monat, netto"],
+            ["Bei 100 Bestellungen im Monat", "39 € netto", "48 € netto"],
+            ["Bei 500 Bestellungen im Monat", "39 € netto", "125 € netto"],
+            ["Bei 1.000 Bestellungen im Monat", "39 € netto", "171 € netto"],
             ["Kostenlos testen", "14 Tage", "30 Tage"],
             ["Mindestlaufzeit", "Keine, monatlich kündbar", "Keine"],
             ["Verkaufskanäle", "eBay, WooCommerce, Ecwid", "Über 150 Schnittstellen, darunter Amazon, eBay, Shopify und WooCommerce"],
@@ -470,9 +470,9 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Was kostet Billbee im Vergleich zu NovaDash?",
         p: [
-          "Billbee rechnet nach der Zahl der Bestellungen ab, NovaDash kostet immer gleich viel. Laut Preisrechner auf billbee.io zahlen Sie dort 48 € netto im Monat bei 100 Bestellungen, 125 € bei 500 und 229 € bei 2.000; NovaDash kostet in allen drei Fällen 39 € inklusive Umsatzsteuer.",
+          "Billbee rechnet nach der Zahl der Bestellungen ab, NovaDash kostet immer gleich viel. Laut Preisrechner auf billbee.io zahlen Sie dort 48 € netto im Monat bei 100 Bestellungen, 125 € bei 500 und 229 € bei 2.000; NovaDash kostet in allen drei Fällen 39 € netto.",
           "Bei wenigen Bestellungen dreht sich das Bild: Billbee nennt eine Mindestgebühr von 9 € netto und 33 € netto bei 50 Bestellungen. Als Bestellung zählt Billbee auch Erstattungen und Rechnungskorrekturen.",
-          `Alle Billbee-Preise: Stand ${STAND}, netto zuzüglich Mehrwertsteuer. Was NovaDash enthält, steht auf der Seite [Preise](/preise).`,
+          `Alle Preise netto zuzüglich Umsatzsteuer, Billbee-Preise mit Stand ${STAND}. Was NovaDash enthält, steht auf der Seite [Preise](/preise).`,
         ],
       },
       {
