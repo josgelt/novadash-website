@@ -68,8 +68,8 @@ export const pagesB = {
       },
       addon: {
         name: "RETOURENPORTAL",
-        price: "+ 7,99 € netto pro Monat",
-        yearly: "oder 79,90 € netto pro Jahr",
+        price: "+ 7,99 € pro Monat",
+        yearly: "netto, oder 79,90 € netto pro Jahr",
         d: "Ihre Käufer melden Rücksendungen selbst an und erhalten das Retourenlabel direkt – ohne E-Mail-Pingpong. [So funktioniert das Retourenportal](/retourenportal).",
       },
       notes: [
@@ -150,8 +150,8 @@ export const pagesB = {
       },
       addon: {
         name: "RETURNS PORTAL",
-        price: "+ €7.99 net per month",
-        yearly: "or €79.90 net per year",
+        price: "+ €7.99 per month",
+        yearly: "net, or €79.90 net per year",
         d: "Your buyers register returns themselves and get the return label straight away – no email ping-pong.",
       },
       notes: [
