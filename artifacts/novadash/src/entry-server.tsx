@@ -11,6 +11,7 @@ export {
   PAGES,
   NOT_FOUND_PAGE,
   headTags,
+  htmlLang,
   robotsTxt,
   sitemapXml,
   llmsTxt,

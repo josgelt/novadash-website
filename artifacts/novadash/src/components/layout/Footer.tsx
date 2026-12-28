@@ -1,10 +1,11 @@
 import { useI18n } from '@/i18n';
+import { localizedPath } from '@/i18n/english-paths';
 import { Link } from 'wouter';
 
 // Design B: a row of guide links (the pages people search for), then one
 // hairline row with the brand line left and the site links right.
 export function Footer() {
-  const { t } = useI18n();
+  const { lang, t } = useI18n();
   const guides = [
     { href: "/versandetiketten-drucken", label: t('footer.guideLabels') },
     { href: "/sendungsnummern-uebertragen", label: t('footer.guideTracking') },
@@ -18,9 +19,9 @@ export function Footer() {
     { href: "/kontakt", label: t('nav.contact') },
     { href: "/status", label: t('footer.status') },
     { href: "/impressum", label: t('footer.imprint') },
-    { href: "/datenschutz", label: t('footer.privacy') },
+    { href: localizedPath("/datenschutz", lang), label: t('footer.privacy') },
     { href: "/agb", label: t('footer.terms') },
-    { href: "/avv", label: t('footer.avv') },
+    { href: localizedPath("/avv", lang), label: t('footer.avv') },
   ];
   const linkClass = "hover:text-[var(--color-text)] transition-colors";
 

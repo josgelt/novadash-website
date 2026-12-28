@@ -1,5 +1,6 @@
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { useI18n } from "@/i18n";
+import { englishPathOf, germanPathOf, localizedPath } from "@/i18n/english-paths";
 import type { LegalDoc } from "@/i18n/legal-content";
 import { legalContent } from "@/i18n/legal-content";
 
@@ -12,7 +13,8 @@ const TOKEN_HREF = {
 type Token = keyof typeof TOKEN_HREF;
 
 // Renders "{imprint}", "{privacy}", "{terms}" and "{avv}" as links to the
-// matching legal page; everything else stays plain text.
+// matching legal page; everything else stays plain text. In English the links
+// go to the English address where a page has one.
 function RichText({ text }: { text: string }) {
   const { lang } = useI18n();
   const labels = legalContent[lang].labels;
@@ -21,7 +23,7 @@ function RichText({ text }: { text: string }) {
     <>
       {parts.map((part, i) =>
         i % 2 === 1 ? (
-          <Link key={i} href={TOKEN_HREF[part as Token]} className="text-[var(--color-primary)] underline underline-offset-2">
+          <Link key={i} href={localizedPath(TOKEN_HREF[part as Token], lang)} className="text-[var(--color-primary)] underline underline-offset-2">
             {labels[part as Token]}
           </Link>
         ) : (
@@ -33,7 +35,12 @@ function RichText({ text }: { text: string }) {
 }
 
 export function LegalDocument({ title, doc }: { title: string; doc: LegalDoc }) {
-  const { t } = useI18n();
+  const { t, setLang } = useI18n();
+  const [location] = useLocation();
+  // Set on a German address that has an English twin, and the other way round.
+  const englishPath = englishPathOf(location);
+  const germanPath = germanPathOf(location);
+  const otherLanguageClass = "mt-5 inline-block text-sm text-[var(--color-primary)] underline underline-offset-2";
 
   return (
     <>
@@ -52,6 +59,24 @@ export function LegalDocument({ title, doc }: { title: string; doc: LegalDoc }) 
           <p className="text-sm font-mono uppercase tracking-wider text-[var(--color-text-muted)]">
             {t('legal.dateLabel')} {doc.updated}
           </p>
+          {englishPath && (
+            <Link href={englishPath} hrefLang="en" lang="en" className={otherLanguageClass}>
+              {t('legal.englishLink')}
+            </Link>
+          )}
+          {germanPath && (
+            // "DE" on an English address leads to the German address (setLang);
+            // the href keeps it a real link without JavaScript.
+            <Link
+              href={germanPath}
+              hrefLang="de"
+              lang="de"
+              className={otherLanguageClass}
+              onClick={(event) => { event.preventDefault(); setLang('de'); }}
+            >
+              {t('legal.germanLink')}
+            </Link>
+          )}
         </div>
       </section>
 

@@ -20,6 +20,10 @@ const template = await fs.readFile(path.join(publicDir, "index.html"), "utf8");
 if (!template.includes('<div id="root"></div>') || !/<title>[^<]*<\/title>/.test(template)) {
   throw new Error("prerender: index.html no longer has <title> and an empty #root");
 }
+// English addresses (src/i18n/english-paths.ts) get <html lang="en">.
+if (!template.includes('<html lang="de">')) {
+  throw new Error('prerender: index.html no longer starts with <html lang="de">');
+}
 
 // The not-found page renders this heading; a route that shows it is broken.
 const notFoundMarker = ssr.render("/__prerender-probe__");
@@ -30,6 +34,7 @@ function pageHtml(page) {
     throw new Error(`prerender: route ${page.path} renders the not-found page`);
   }
   return template
+    .replace('<html lang="de">', `<html lang="${ssr.htmlLang(page)}">`)
     .replace(/<title>[^<]*<\/title>/, ssr.headTags(page))
     .replace(
       '<div id="root"></div>',

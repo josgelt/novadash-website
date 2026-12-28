@@ -113,7 +113,7 @@ export const translations = {
         statusValue: "SYNCED"
       },
       integration: "Anbindungen",
-      integrationText: "Für Händler, die bei eBay oder im eigenen Shop mit WooCommerce oder Ecwid verkaufen – Versand mit DHL, GLS, Sendcloud oder SendDrop. Amazon folgt.",
+      integrationText: "Für Händler, die bei eBay oder im eigenen Shop mit WooCommerce oder Ecwid verkaufen – Versand mit DHL, GLS, Sendcloud oder SendDrop. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon.",
       problems: {
         eyebrow: "Skalierbarkeit",
         title: "Wachsen Sie nicht aus Ihren Prozessen heraus.",
@@ -134,7 +134,7 @@ export const translations = {
         title2: "Weniger Handarbeit.",
         subtitle: "Aufträge, Labels, Tracking und Retouren aus allen Kanälen in einer Oberfläche.",
         items: [
-          { title: "Eine Auftragsliste", desc: "Bestellungen von eBay, WooCommerce und Ecwid laufen automatisch in einer Liste zusammen. Amazon folgt." },
+          { title: "Eine Auftragsliste", desc: "Bestellungen von eBay, WooCommerce und Ecwid laufen automatisch in einer Liste zusammen. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon." },
           { title: "Labels in Serie", desc: "Aufträge markieren, Versanddienst wählen und alle Labels auf einmal erzeugen – mit DHL, GLS, Sendcloud oder SendDrop." },
           { title: "Sendungsverfolgung", desc: "Sendungsnummern gehen automatisch an die Marktplätze zurück, hängende Sendungen fallen auf." }
         ]
@@ -257,6 +257,8 @@ export const translations = {
     legal: {
       eyebrow: "Rechtliches",
       dateLabel: "Stand:",
+      englishLink: "English version",
+      germanLink: "Deutsche Fassung",
       privacyTitle: "Datenschutzerklärung",
       termsTitle: "Allgemeine Geschäftsbedingungen",
       avvTitle: "Auftragsverarbeitungsvertrag",
@@ -403,7 +405,7 @@ export const translations = {
         statusValue: "SYNCED"
       },
       integration: "Connections",
-      integrationText: "For businesses that sell on eBay or in their own WooCommerce or Ecwid shop – shipping with DHL, GLS, Sendcloud or SendDrop. Amazon is coming.",
+      integrationText: "For businesses that sell on eBay or in their own WooCommerce or Ecwid shop – shipping with DHL, GLS, Sendcloud or SendDrop. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection.",
       problems: {
         eyebrow: "Scalability",
         title: "Don't outgrow your processes.",
@@ -424,7 +426,7 @@ export const translations = {
         title2: "Less manual work.",
         subtitle: "Orders, labels, tracking and returns from every channel in one interface.",
         items: [
-          { title: "One order list", desc: "Orders from eBay, WooCommerce and Ecwid flow into one list automatically. Amazon is coming." },
+          { title: "One order list", desc: "Orders from eBay, WooCommerce and Ecwid flow into one list automatically. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection." },
           { title: "Labels in batches", desc: "Select orders, pick a carrier and create all labels at once – with DHL, GLS, Sendcloud or SendDrop." },
           { title: "Shipment tracking", desc: "Tracking numbers go back to the marketplaces automatically, stuck shipments are flagged." }
         ]
@@ -547,6 +549,8 @@ export const translations = {
     legal: {
       eyebrow: "Legal",
       dateLabel: "As of:",
+      englishLink: "Direct link to the English version",
+      germanLink: "Deutsche Fassung",
       privacyTitle: "Privacy Policy",
       termsTitle: "Terms & Conditions",
       avvTitle: "Data Processing Agreement",

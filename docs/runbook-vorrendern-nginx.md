@@ -82,3 +82,23 @@ Die vorab gerenderten Dateien stören die alte Regel nicht: Die App erkennt, das
 ## Danach (Bauplan Stufe 3)
 
 Die Property `https://www.novadash.eu/` ist in der Google Search Console seit 2026-12-13 angelegt, aber noch unbestätigt. Der Besitznachweis ist die Datei `artifacts/novadash/public/googled6692eef5c6005ac.html`; sie geht mit dem Website-Deploy live und darf danach nicht gelöscht werden. Nach dem Deploy: in der Search Console „Bestätigen“ klicken, dann die Sitemap `https://www.novadash.eu/sitemap.xml` einreichen. Bing Webmaster Tools: Übernahme aus der Search Console.
+
+## Englische Adressen der Rechtstexte (seit 2026-12-28)
+
+Die Datenschutzerklärung und der Auftragsverarbeitungsvertrag haben zusätzlich je eine eigene englische Adresse: `/en/privacy` und `/en/dpa` (Zuordnung in `artifacts/novadash/src/i18n/english-paths.ts`). Anlass: Im Antrag bei Amazon steht die Datenschutzerklärung als Nachweis; ein Prüfer soll den englischen Text mit einem Link öffnen können, ohne erst den Sprachumschalter zu finden. `/datenschutz` und `/avv` bleiben unverändert, samt Umschalter DE/EN in der Kopfzeile.
+
+**Am Server ist dafür nichts zu ändern.** Der Build schreibt `en/privacy/index.html` und `en/dpa/index.html`; die allgemeine Regel `location / { try_files $uri $uri/index.html =404; }` liefert sie aus. Beide Seiten tragen `noindex` im Seitenkopf (`<meta name="robots">`) und stehen nicht in der Sitemap.
+
+Den zusätzlichen Antwortkopf `X-Robots-Tag: noindex` bekommen nur die deutschen Rechtstext-Adressen (Regel oben). Für die englischen ist er nicht nötig: Sie enthalten keinen Personennamen, und das Kennzeichen im Seitenkopf reicht Suchmaschinen. Das Impressum hat deshalb bewusst keine englische Adresse.
+
+Prüfung nach einem Deploy:
+
+```bash
+for p in /en/privacy /en/privacy/ /en/dpa /datenschutz /avv /en; do
+  printf '%-14s ' "$p"
+  curl -s -o /tmp/p -w '%{http_code} ' "https://www.novadash.eu$p"
+  grep -o '<html lang="[a-z]*">\|<title>[^<]*' /tmp/p | tr '\n' ' '; echo
+done
+```
+
+Soll: `/en/privacy` und `/en/dpa` `200` mit `<html lang="en">` und englischem Titel, `/datenschutz` und `/avv` `200` mit `<html lang="de">`, `/en` `404`.

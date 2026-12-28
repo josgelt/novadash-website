@@ -18,7 +18,7 @@ export const homeB = {
     ],
     status: { open: "OFFEN", label: "LABEL", print: "GEDRUCKT", sent: "VERSENDET" },
     features: [
-      { n: "[01] SAMMELN", t: "Ein Eingang für alle Kanäle", d: "Bestellungen aus eBay, WooCommerce und Ecwid laufen automatisch in eine Liste. Amazon folgt." },
+      { n: "[01] SAMMELN", t: "Ein Eingang für alle Kanäle", d: "Bestellungen aus eBay, WooCommerce und Ecwid laufen automatisch in eine Liste. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon." },
       { n: "[02] VERSENDEN", t: "Labels in Serie, Druck ohne Umweg", d: "Aufträge markieren, Labels erzeugen – der Print Client druckt direkt am Etikettendrucker." },
       { n: "[03] ABSCHLIESSEN", t: "Tracking und Retouren zurück", d: "Sendungsnummern gehen an den Marktplatz, Retouren werden erkannt und abgeschlossen." },
     ],
@@ -42,7 +42,7 @@ export const homeB = {
     ],
     status: { open: "OPEN", label: "LABEL", print: "PRINTED", sent: "SHIPPED" },
     features: [
-      { n: "[01] COLLECT", t: "One inbox for every channel", d: "Orders from eBay, WooCommerce and Ecwid flow into one list automatically. Amazon is coming." },
+      { n: "[01] COLLECT", t: "One inbox for every channel", d: "Orders from eBay, WooCommerce and Ecwid flow into one list automatically. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection." },
       { n: "[02] SHIP", t: "Labels in batches, printing without detours", d: "Select orders, create labels – the Print Client prints straight to the label printer." },
       { n: "[03] COMPLETE", t: "Tracking and returns flow back", d: "Tracking numbers go to the marketplace, returns are recognised and completed." },
     ],
