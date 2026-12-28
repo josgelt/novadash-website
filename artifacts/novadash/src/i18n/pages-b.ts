@@ -105,7 +105,7 @@ export const pagesB = {
       blocks: [
         { t: "Warum es NovaDash gibt", d: "Wir haben selbst so angefangen: Verkauf auf Amazon und eBay, ohne Vorwissen. Die Etiketten kamen erst über Sendcloud, später über SendDrop, die Bestellungen standen in Excel-Listen, und jede Sendungsnummer wurde von Hand nachgetragen. Aus den Listen wurde Schritt für Schritt ein Programm, das diese Arbeit selbst erledigt. Die [Versandsoftware NovaDash](/) soll anderen Händlern diesen Umweg ersparen." },
         { t: "Für wen wir bauen", d: "Für Händler, die mit dem Online-Verkauf anfangen oder wachsen und Ordnung in ihre Bestellungen bringen wollen. NovaDash bleibt deshalb bewusst einfach: Verkaufskanäle verbinden, Bestellungen in einer Liste sehen, Labels drucken. Rechnungen und Buchhaltung bleiben in dem Programm, das Sie dafür schon nutzen." },
-        { t: "Wie wir arbeiten", d: "Wir bauen zuerst das, was im Versandalltag Zeit kostet, und nutzen NovaDash täglich für unseren eigenen Versand." },
+        { t: "Wie wir arbeiten", d: "Wir bauen zuerst das, was im Versandalltag Zeit kostet, und nutzen NovaDash für unseren eigenen Versand." },
         { t: "Worauf Sie sich verlassen können", d: "Käuferdaten werden [verschlüsselt gespeichert](/funktionen) und 30 Tage nach der Zustellung gelöscht, die Server stehen in der EU, und jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen." },
       ],
       cta: "Kontakt aufnehmen",
@@ -200,7 +200,7 @@ export const pagesB = {
       subtitle: "NovaDash is built in Salzburg – from first-hand experience of shipping orders from several marketplaces at once.",
       blocks: [
         { t: "Why NovaDash exists", d: "Selling on eBay, Amazon and your own shop means three back offices, printing from three portals and copying tracking numbers by hand. NovaDash brings that work into one place." },
-        { t: "How we work", d: "We build what costs time in daily shipping first, and use NovaDash every day for our own shipping." },
+        { t: "How we work", d: "We build what costs time in daily shipping first, and use NovaDash for our own shipping." },
         { t: "What you can rely on", d: "Buyer data is stored encrypted and deleted 30 days after delivery, the servers are in the EU, and every connection uses the interfaces the marketplaces provide for this." },
       ],
       cta: "Get in touch",
