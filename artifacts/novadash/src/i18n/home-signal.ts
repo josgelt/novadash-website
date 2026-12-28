@@ -26,8 +26,8 @@ export const homeSignal = {
     stepsTitle2: "Nur vier Schritte.",
     stepsText: "Vier Dinge, in dieser Reihenfolge. Der Auftrag bleibt vom Eingang bis zur Retoure verbunden.",
     rows: [
-      { t: "Zuerst sammelt es die Aufträge.", d: "eBay, WooCommerce und Ecwid laufen automatisch in eine Liste – ohne Doppelte, mit sichtbaren Stornierungswünschen. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon.", card: "Aufträge" },
-      { t: "Dann erzeugt es die Labels.", d: "Alle markierten Aufträge auf einmal, mit DHL, GLS, Sendcloud oder SendDrop – Retourenlabels inklusive.", card: "Labels" },
+      { t: "Zuerst sammelt es die Aufträge.", d: "eBay und WooCommerce laufen automatisch in eine Liste – ohne Doppelte, mit sichtbaren Stornierungswünschen. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon.", card: "Aufträge" },
+      { t: "Dann erzeugt es die Labels.", d: "Alle markierten Aufträge auf einmal, für DHL, GLS und weitere über Ihr SendDrop- oder Sendcloud-Konto. Retourenlabels gibt es über Sendcloud.", card: "Labels" },
       { t: "Dann druckt es direkt.", d: "Der NovaDash Print Client schickt jedes Label an Ihren Etikettendrucker. Kein Herunterladen, kein Druckdialog.", card: "Druck" },
       { t: "Zum Schluss meldet es zurück.", d: "Sendungsnummern gehen an den Marktplatz, hängende Sendungen fallen auf, Retouren werden abgeschlossen.", card: "Rückmeldung" },
     ],
@@ -64,8 +64,8 @@ export const homeSignal = {
     stepsTitle2: "Just four steps.",
     stepsText: "Four things, in order. The order stays connected from arrival to return.",
     rows: [
-      { t: "First, it collects the orders.", d: "eBay, WooCommerce and Ecwid flow into one list automatically – without duplicates, with buyer cancellation requests visible. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection.", card: "Orders" },
-      { t: "Then it creates the labels.", d: "All selected orders at once, with DHL, GLS, Sendcloud or SendDrop – return labels included.", card: "Labels" },
+      { t: "First, it collects the orders.", d: "eBay and WooCommerce flow into one list automatically – without duplicates, with buyer cancellation requests visible. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection.", card: "Orders" },
+      { t: "Then it creates the labels.", d: "All selected orders at once, for DHL, GLS and others through your SendDrop or Sendcloud account. Return labels are available through Sendcloud.", card: "Labels" },
       { t: "Then it prints directly.", d: "The NovaDash Print Client sends every label to your label printer. No downloading, no print dialog.", card: "Print" },
       { t: "Finally, it reports back.", d: "Tracking numbers go to the marketplace, stuck shipments are flagged, returns are completed.", card: "Feedback" },
     ],

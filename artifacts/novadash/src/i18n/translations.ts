@@ -36,11 +36,11 @@ export const translations = {
     seo: {
       home: {
         title: "Versandsoftware für eBay und Online-Shops",
-        description: "NovaDash sammelt Bestellungen aus eBay, WooCommerce und Ecwid, druckt Versandlabels in Serie und meldet die Sendungsnummern zurück. Fest 39 € netto im Monat."
+        description: "NovaDash sammelt Bestellungen aus eBay und WooCommerce, druckt Versandlabels in Serie und meldet die Sendungsnummern zurück. Fest 39 € netto im Monat."
       },
       features: {
         title: "Funktionen: Aufträge, Labels, Tracking, Retouren",
-        description: "Aufträge aus eBay, WooCommerce und Ecwid, Versandlabels in Serie für DHL und GLS, Druck am Etikettendrucker, Rückmeldung der Sendungsnummern und Retouren."
+        description: "Aufträge aus eBay und WooCommerce, Versandlabels in Serie über SendDrop und Sendcloud, Druck am Etikettendrucker, Rückmeldung der Sendungsnummern und Retouren."
       },
       pricing: {
         title: "Preise: 39 € netto im Monat, keine Staffeln",
@@ -91,8 +91,8 @@ export const translations = {
         description: "NovaDash und Billbee im sachlichen Vergleich: Preise, Versandlabels, Tracking, Rechnungen. Mit Quellen, Stand Dezember 2026, und für wen Billbee besser passt."
       },
       returnsPortal: {
-        title: "Retourenportal für eBay-Händler und Online-Shops",
-        description: "Mit dem Retourenportal von NovaDash melden Käufer ihre Rücksendung selbst an und erhalten das Retourenlabel direkt. 7,99 € netto im Monat zusätzlich."
+        title: "Retourenportal für Ihren eigenen Online-Shop",
+        description: "Mit dem Retourenportal von NovaDash melden Käufer Ihres Shops ihre Rücksendung selbst an und erhalten das Retourenlabel direkt. 7,99 € netto im Monat zusätzlich."
       },
       notFound: {
         title: "Seite nicht gefunden",
@@ -113,7 +113,7 @@ export const translations = {
         statusValue: "SYNCED"
       },
       integration: "Anbindungen",
-      integrationText: "Für Händler, die bei eBay oder im eigenen Shop mit WooCommerce oder Ecwid verkaufen – Versand mit DHL, GLS, Sendcloud oder SendDrop. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon.",
+      integrationText: "Für Händler, die bei eBay oder im eigenen Shop mit WooCommerce verkaufen – Versand mit DHL, GLS und weiteren über SendDrop oder Sendcloud. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon.",
       problems: {
         eyebrow: "Skalierbarkeit",
         title: "Wachsen Sie nicht aus Ihren Prozessen heraus.",
@@ -134,8 +134,8 @@ export const translations = {
         title2: "Weniger Handarbeit.",
         subtitle: "Aufträge, Labels, Tracking und Retouren aus allen Kanälen in einer Oberfläche.",
         items: [
-          { title: "Eine Auftragsliste", desc: "Bestellungen von eBay, WooCommerce und Ecwid laufen automatisch in einer Liste zusammen. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon." },
-          { title: "Labels in Serie", desc: "Aufträge markieren, Versanddienst wählen und alle Labels auf einmal erzeugen – mit DHL, GLS, Sendcloud oder SendDrop." },
+          { title: "Eine Auftragsliste", desc: "Bestellungen von eBay und WooCommerce laufen automatisch in einer Liste zusammen. Amazon ist mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler nach der Freigabe durch Amazon." },
+          { title: "Labels in Serie", desc: "Aufträge markieren, Versanddienst wählen und alle Labels auf einmal erzeugen – DHL, GLS und weitere über Ihr SendDrop- oder Sendcloud-Konto." },
           { title: "Sendungsverfolgung", desc: "Sendungsnummern gehen automatisch an die Marktplätze zurück, hängende Sendungen fallen auf." }
         ]
       },
@@ -173,8 +173,8 @@ export const translations = {
       earlyAccess: "Alle Preise netto, zuzüglich Umsatzsteuer, nur für Unternehmen. 14 Tage kostenlos testen, monatlich kündbar.",
       shippingNote: "Versandkosten rechnen Sie wie bisher direkt mit Ihrem Versanddienstleister ab.",
       tiers: [
-        { name: "NovaDash", price: "39 € netto / Monat", features: ["Oder 390 € netto pro Jahr", "Alle Marktplätze und Versanddienste", "Versand- und Retourenlabels", "Print Client, Tracking, Retouren", "14 Tage kostenlos testen"] },
-        { name: "Retourenportal", price: "+ 7,99 € netto / Monat", features: ["Oder 79,90 € netto pro Jahr", "Käufer melden Rücksendungen selbst an", "Retourenlabel direkt für den Käufer"] }
+        { name: "NovaDash", price: "39 € netto / Monat", features: ["Oder 390 € netto pro Jahr", "Alle Marktplätze und Versanddienste", "Versandlabels, Retourenlabels über Sendcloud", "Print Client, Tracking, Retouren", "14 Tage kostenlos testen"] },
+        { name: "Retourenportal", price: "+ 7,99 € netto / Monat", features: ["Oder 79,90 € netto pro Jahr", "Käufer Ihres Shops melden Rücksendungen selbst an", "Retourenlabel direkt für den Käufer"] }
       ]
     },
     about: {
@@ -243,7 +243,7 @@ export const translations = {
           name: "Max Mustermann",
           email: "max@unternehmen.de",
           company: "Unternehmen GmbH",
-          marketplaces: "z. B. eBay, WooCommerce, Ecwid",
+          marketplaces: "z. B. eBay, WooCommerce",
           message: "Besondere Anforderungen oder Fragen?"
         },
         validation: {
@@ -328,11 +328,11 @@ export const translations = {
     seo: {
       home: {
         title: "Shipping software for eBay and online shops",
-        description: "NovaDash collects orders from eBay, WooCommerce and Ecwid, prints shipping labels in batches and reports tracking numbers back. A flat €39 net per month."
+        description: "NovaDash collects orders from eBay and WooCommerce, prints shipping labels in batches and reports tracking numbers back. A flat €39 net per month."
       },
       features: {
         title: "Features: orders, labels, tracking, returns",
-        description: "Orders from eBay, WooCommerce and Ecwid, shipping labels in batches for DHL and GLS, printing on your label printer, tracking feedback and returns."
+        description: "Orders from eBay and WooCommerce, shipping labels in batches through SendDrop and Sendcloud, printing on your label printer, tracking feedback and returns."
       },
       pricing: {
         title: "Pricing: €39 net per month, no tiers",
@@ -383,8 +383,8 @@ export const translations = {
         description: "NovaDash and Billbee compared on facts: pricing model, shipping labels, tracking, returns, invoices. With sources, as of December 2026. (German)"
       },
       returnsPortal: {
-        title: "Returns portal for eBay sellers and online shops",
-        description: "With the NovaDash returns portal buyers register their return themselves and get the return label straight away. €7.99 net per month on top of NovaDash. (German)"
+        title: "Returns portal for your own online shop",
+        description: "With the NovaDash returns portal the buyers of your shop register their return themselves and get the return label straight away. €7.99 net per month on top of NovaDash. (German)"
       },
       notFound: {
         title: "Page Not Found",
@@ -405,7 +405,7 @@ export const translations = {
         statusValue: "SYNCED"
       },
       integration: "Connections",
-      integrationText: "For businesses that sell on eBay or in their own WooCommerce or Ecwid shop – shipping with DHL, GLS, Sendcloud or SendDrop. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection.",
+      integrationText: "For businesses that sell on eBay or in their own WooCommerce shop – shipping with DHL, GLS and others through SendDrop or Sendcloud. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection.",
       problems: {
         eyebrow: "Scalability",
         title: "Don't outgrow your processes.",
@@ -426,8 +426,8 @@ export const translations = {
         title2: "Less manual work.",
         subtitle: "Orders, labels, tracking and returns from every channel in one interface.",
         items: [
-          { title: "One order list", desc: "Orders from eBay, WooCommerce and Ecwid flow into one list automatically. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection." },
-          { title: "Labels in batches", desc: "Select orders, pick a carrier and create all labels at once – with DHL, GLS, Sendcloud or SendDrop." },
+          { title: "One order list", desc: "Orders from eBay and WooCommerce flow into one list automatically. Amazon is in operation with our own seller account; for other sellers once Amazon has approved the connection." },
+          { title: "Labels in batches", desc: "Select orders, pick a carrier and create all labels at once – DHL, GLS and others through your SendDrop or Sendcloud account." },
           { title: "Shipment tracking", desc: "Tracking numbers go back to the marketplaces automatically, stuck shipments are flagged." }
         ]
       },
@@ -465,8 +465,8 @@ export const translations = {
       earlyAccess: "All prices net, plus VAT, businesses only. 14-day free trial, cancel monthly.",
       shippingNote: "Shipping costs are billed directly by your carrier, as before.",
       tiers: [
-        { name: "NovaDash", price: "€39 net / month", features: ["Or €390 net per year", "All marketplaces and carriers", "Shipping and return labels", "Print Client, tracking, returns", "Try free for 14 days"] },
-        { name: "Returns portal", price: "+ €7.99 net / month", features: ["Or €79.90 net per year", "Buyers register returns themselves", "Return label straight to the buyer"] }
+        { name: "NovaDash", price: "€39 net / month", features: ["Or €390 net per year", "All marketplaces and carriers", "Shipping labels, return labels through Sendcloud", "Print Client, tracking, returns", "Try free for 14 days"] },
+        { name: "Returns portal", price: "+ €7.99 net / month", features: ["Or €79.90 net per year", "Buyers of your shop register returns themselves", "Return label straight to the buyer"] }
       ]
     },
     about: {
@@ -535,7 +535,7 @@ export const translations = {
           name: "John Doe",
           email: "john@company.com",
           company: "Company Inc.",
-          marketplaces: "e.g. eBay, WooCommerce, Ecwid",
+          marketplaces: "e.g. eBay, WooCommerce",
           message: "Special requirements or questions?"
         },
         validation: {

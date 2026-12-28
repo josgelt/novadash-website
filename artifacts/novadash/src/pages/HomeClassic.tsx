@@ -20,7 +20,7 @@ const SAMPLE_ROWS = [
   { id: "12-4417", item: "Kaffeemühle Edelstahl", channel: "eBay", state: "open" },
   { id: "11-0293", item: "Thermobecher 2er Set", channel: "eBay", state: "label" },
   { id: "WC-1084", item: "Filterhalter Keramik", channel: "WooCommerce", state: "print" },
-  { id: "EC-552", item: "Wasserkessel 1,7 l", channel: "Ecwid", state: "sent" },
+  { id: "WC-1091", item: "Wasserkessel 1,7 l", channel: "WooCommerce", state: "sent" },
 ] as const;
 
 export default function HomeClassic() {

@@ -14,7 +14,7 @@ const SAMPLE_ROWS = [
   { id: "12-4417", item: "Kaffeemühle Edelstahl", channel: "eBay", carrier: "DHL", state: "open" },
   { id: "11-0293", item: "Thermobecher 2er Set", channel: "eBay", carrier: "GLS", state: "label" },
   { id: "WC-1084", item: "Filterhalter Keramik", channel: "WooCommerce", carrier: "SENDCLOUD", state: "print" },
-  { id: "EC-552", item: "Wasserkessel 1,7 l", channel: "Ecwid", carrier: "SENDDROP", state: "sent" },
+  { id: "WC-1091", item: "Wasserkessel 1,7 l", channel: "WooCommerce", carrier: "SENDDROP", state: "sent" },
 ] as const;
 
 const TONE_VAR: Record<string, string> = {

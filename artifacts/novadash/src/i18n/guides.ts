@@ -40,15 +40,15 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
     },
     {
       q: "Welche Marktplätze, Shops und Versanddienste sind angebunden?",
-      a: "Angebunden sind eBay, WooCommerce und Ecwid sowie die Versanddienste DHL, GLS, Sendcloud und SendDrop. Aufträge lassen sich außerdem an den Fulfillment-Dienstleister LogoiX übergeben.",
+      a: "Angebunden sind eBay und WooCommerce sowie die Versandplattformen SendDrop und Sendcloud, darüber unter anderem DHL und GLS. Aufträge lassen sich außerdem an den Fulfillment-Dienstleister LogoiX übergeben.",
       more: [
         "Die Anbindung an Amazon ist heute mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler wird sie geöffnet, sobald Amazon sie freigegeben hat. Jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen; die Einzelheiten stehen unter [alle Funktionen von NovaDash](/funktionen).",
       ],
       table: {
         head: ["Bereich", "Angebunden"],
         rows: [
-          ["Marktplätze und Shops", "eBay, WooCommerce, Ecwid"],
-          ["Versanddienste", "DHL, GLS, Sendcloud, SendDrop"],
+          ["Marktplätze und Shops", "eBay, WooCommerce"],
+          ["Versanddienste", "SendDrop und Sendcloud, darüber unter anderem DHL und GLS"],
           ["Druck", "NovaDash Print Client für Windows und macOS"],
           ["Fulfillment", "LogoiX"],
         ],
@@ -56,7 +56,7 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
     },
     {
       q: "Wie drucke ich Versandetiketten für mehrere Kanäle in einem Durchgang?",
-      a: "Sie markieren die Aufträge, wählen den Versanddienst und erzeugen alle Versandlabels auf einmal, auch Retourenlabels. Der NovaDash Print Client schickt die Labels direkt an Ihren Etikettendrucker: kein Herunterladen, kein Öffnen, kein Druckdialog.",
+      a: "Sie markieren die Aufträge, wählen den Versanddienst und erzeugen alle Versandlabels auf einmal. Retourenlabels gibt es über Sendcloud. Der NovaDash Print Client schickt die Labels direkt an Ihren Etikettendrucker: kein Herunterladen, kein Öffnen, kein Druckdialog.",
       more: [
         "Ein Sammellauf fasst bis zu 200 Bestellungen. Den ganzen Ablauf zeigt der Ratgeber [Versandetiketten in Serie drucken](/versandetiketten-drucken).",
       ],
@@ -70,7 +70,7 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
     },
     {
       q: "Wie laufen Retouren, und gibt es ein Retourenportal?",
-      a: "Rücksendungen und Erstattungen aus allen Kanälen stehen in NovaDash an einem Ort. Auf Wunsch kommt ein eigenes Retourenportal dazu: Ihre Käufer melden die Rücksendung selbst an und erhalten das Retourenlabel direkt.",
+      a: "Rücksendungen und Erstattungen aus allen Kanälen stehen in NovaDash an einem Ort. Auf Wunsch kommt ein Retourenportal für Ihren eigenen Shop dazu: Ihre Käufer melden die Rücksendung selbst an und erhalten das Retourenlabel direkt.",
       more: [
         "Das [Retourenportal](/retourenportal) kostet 7,99 € netto pro Monat oder 79,90 € netto pro Jahr zusätzlich.",
       ],
@@ -79,7 +79,7 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
       q: "Was kostet NovaDash, und steigt der Preis mit der Bestellmenge?",
       a: "NovaDash kostet 39 € pro Monat oder 390 € pro Jahr, netto zuzüglich Umsatzsteuer und nur für Unternehmen. Der Preis ist fest: keine Staffeln nach Bestellvolumen und keine Aufpreise pro Marktplatz.",
       more: [
-        "Enthalten sind alle angebundenen Marktplätze und Versanddienste, Versandlabels und Retourenlabels, der Print Client, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen. Alle Angaben stehen auf der Seite [Preise](/preise).",
+        "Enthalten sind alle angebundenen Marktplätze und Versanddienste, Versandlabels, Retourenlabels über Sendcloud, der Print Client, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen. Alle Angaben stehen auf der Seite [Preise](/preise).",
       ],
     },
     {
@@ -122,7 +122,7 @@ export const pricingFaq: { eyebrow: string; title: string; items: FaqItem[]; not
     },
     {
       q: "Was ist im Preis enthalten, und was nicht?",
-      a: "Enthalten sind alle angebundenen Marktplätze, Shops und Versanddienste, Versand- und Retourenlabels in Serie, der Print Client für den Etikettendrucker, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen.",
+      a: "Enthalten sind alle angebundenen Marktplätze, Shops und Versanddienste, Versandlabels in Serie, Retourenlabels über Sendcloud, der Print Client für den Etikettendrucker, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen.",
       more: [
         "Nicht enthalten ist das [Retourenportal für Käufer](/retourenportal): Es kostet 7,99 € netto pro Monat oder 79,90 € netto pro Jahr zusätzlich. NovaDash ist außerdem kein Rechnungsprogramm; Rechnungen gehören nicht zum Standardumfang.",
       ],
@@ -183,7 +183,7 @@ const CTA = {
 
 const SAMPLE_IMAGE = {
   src: "/images/novadash-auftragsliste.png",
-  alt: "Auftragsliste in NovaDash mit Bestellungen aus eBay, WooCommerce und Ecwid und den Status Offen, Label, Gedruckt und Versendet",
+  alt: "Auftragsliste in NovaDash mit Bestellungen aus eBay und WooCommerce und den Status Offen, Label, Gedruckt und Versendet",
   caption: "Beispielansicht mit erfundenen Aufträgen: alle Kanäle in einer Liste, jeder Auftrag mit Versanddienst und Status.",
   width: 1200,
   height: 675,
@@ -335,7 +335,7 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Geht das auch für den eigenen Online-Shop?",
         p: [
-          "Ja. Für Ecwid setzt NovaDash die Bestellung auf „versendet“ und überträgt Sendungsnummer und Versanddienst. Für WooCommerce geht die Sendungsnummer an den Shop, sobald die Rückmeldung für Ihren Shop eingeschaltet ist.",
+          "Ja. Für WooCommerce geht die Sendungsnummer an den Shop, sobald die Rückmeldung für Ihren Shop eingeschaltet ist.",
           "Bei Amazon bestätigt NovaDash den Versand auf dieselbe Weise – heute mit unserem eigenen Verkäuferkonto, für weitere Händler, sobald Amazon die Anbindung freigegeben hat.",
         ],
       },
@@ -352,7 +352,7 @@ export const guides: Record<GuideId, GuideContent> = {
         { label: `eBay-Hilfe „Sendungsverfolgung für verschickte Artikel hinzufügen“, abgerufen am ${STAND}`, url: "https://www.ebay.de/help/selling/shipping-items/sendungsverfolgung-fr-verschickte-artikel-hinzufgen?id=4088" },
         { label: `eBay-Hilfe „Versandetiketten drucken oder stornieren“, abgerufen am ${STAND}`, url: "https://www.ebay.de/help/default/default/versandetiketten-bei-ebay-kaufen-und-drucken?id=4157" },
       ],
-      note: "eBay, WooCommerce und Ecwid sind Marken ihrer jeweiligen Inhaber. Amazon und alle zugehörigen Marken sind Marken von Amazon.com, Inc. oder deren verbundenen Unternehmen; NovaDash wird von Amazon weder betrieben noch empfohlen.",
+      note: "eBay und WooCommerce sind Marken ihrer jeweiligen Inhaber. Amazon und alle zugehörigen Marken sind Marken von Amazon.com, Inc. oder deren verbundenen Unternehmen; NovaDash wird von Amazon weder betrieben noch empfohlen.",
     },
     relatedTitle: "Weiterlesen",
     related: [LINK.labels, LINK.returns, LINK.pricing],
@@ -363,8 +363,8 @@ export const guides: Record<GuideId, GuideContent> = {
   returnsPortal: {
     seo: "returnsPortal",
     eyebrow: "// RETOURENPORTAL",
-    title: "Retourenportal für eBay-Händler und Online-Shops.",
-    lead: "Mit dem Retourenportal melden Ihre Käufer eine Rücksendung selbst an und erhalten das Retourenlabel sofort. Sie beantworten keine Retouren-Mails mehr einzeln.",
+    title: "Retourenportal für Ihren eigenen Online-Shop.",
+    lead: "Mit dem Retourenportal melden die Käufer Ihres Shops eine Rücksendung selbst an und erhalten das Retourenlabel sofort. Sie beantworten keine Retouren-Mails mehr einzeln.",
     updated: `Stand: ${STAND}`,
     published: "2026-12-13",
     modified: "2026-12-28",
@@ -391,7 +391,8 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Für welche Bestellungen gilt das Portal?",
         p: [
-          "Das Portal gilt für alle Bestellungen, die in NovaDash liegen, unabhängig vom Verkaufskanal: eBay, WooCommerce und Ecwid. Voraussetzung ist, dass die Bestellung als versendet markiert ist.",
+          "Das Portal ist für Bestellungen aus Ihrem eigenen Shop mit WooCommerce gedacht. Voraussetzung ist, dass die Bestellung als versendet markiert ist.",
+          "Käufer auf eBay melden ihre Rückgabe bei eBay an, denn dort laufen Käuferschutz und Erstattung. In NovaDash sehen Sie diese Retouren in derselben Liste.",
           "Für Aufträge, die über den Fulfillment-Dienstleister LogoiX laufen, erhält der Käufer statt des Labels den Link zur LogoiX-Retoure.",
         ],
       },
@@ -421,7 +422,7 @@ export const guides: Record<GuideId, GuideContent> = {
     sources: {
       title: "Hinweis",
       items: [],
-      note: "eBay, WooCommerce, Ecwid, Sendcloud und LogoiX sind Marken ihrer jeweiligen Inhaber.",
+      note: "eBay, WooCommerce, Sendcloud und LogoiX sind Marken ihrer jeweiligen Inhaber.",
     },
     relatedTitle: "Weiterlesen",
     related: [LINK.pricing, LINK.labels, LINK.tracking],
@@ -458,7 +459,7 @@ export const guides: Record<GuideId, GuideContent> = {
             ["Bei 1.000 Bestellungen im Monat", "39 € netto", "171 € netto"],
             ["Kostenlos testen", "14 Tage", "30 Tage"],
             ["Mindestlaufzeit", "Keine, monatlich kündbar", "Keine"],
-            ["Verkaufskanäle", "eBay, WooCommerce, Ecwid", "Über 150 Schnittstellen, darunter Amazon, eBay, Shopify und WooCommerce"],
+            ["Verkaufskanäle", "eBay, WooCommerce", "Über 150 Schnittstellen, darunter Amazon, eBay, Shopify und WooCommerce"],
             ["Versandlabels", "In Serie über Sendcloud und SendDrop, darüber unter anderem DHL und GLS", "Für DHL, DPD, Hermes und weitere direkt aus Billbee"],
             ["Sendungsnummern zurückmelden", "Ja, automatisch", "Ja, automatisch"],
             ["Rechnungen", "Nicht im Standardumfang", "Ja, automatisch, mit DATEV-Export"],
@@ -502,11 +503,11 @@ export const guides: Record<GuideId, GuideContent> = {
           "NovaDash passt besser, wenn Ihr Engpass der Versand ist, Sie ein überschaubares Programm ohne lange Einarbeitung suchen und Ihre Kosten nicht mit jeder Bestellung steigen sollen.",
         ],
         list: [
-          "Sie verkaufen auf eBay und im eigenen Shop mit WooCommerce oder Ecwid.",
+          "Sie verkaufen auf eBay und im eigenen Shop mit WooCommerce.",
           "Sie fangen mit dem Online-Verkauf an oder arbeiten bisher mit Excel-Listen und wollen nur das, was es von der Bestellung bis zum Label braucht.",
           "Sie wollen einen Preis, der mit wachsender Bestellzahl nicht steigt.",
           "Sie wollen [Etiketten in Serie](/versandetiketten-drucken) erzeugen und direkt am Etikettendrucker drucken.",
-          "Sie wollen Ihren Käufern ein [Retourenportal](/retourenportal) anbieten.",
+          "Sie wollen den Käufern Ihres Shops ein [Retourenportal](/retourenportal) anbieten.",
           "Sie legen Wert auf Server in der EU, verschlüsselt gespeicherte Käuferdaten und deren Löschung 30 Tage nach der Zustellung.",
         ],
       },
