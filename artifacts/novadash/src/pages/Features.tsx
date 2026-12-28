@@ -6,6 +6,7 @@ import { pagesB } from "@/i18n/pages-b";
 import { homeB } from "@/i18n/home-b";
 import { PageHero, CtaRow } from "@/components/b/PageHero";
 import { RichText } from "@/components/b/RichText";
+import { localizedPath } from "@/i18n/english-paths";
 import FeaturesClassic from "./FeaturesClassic";
 
 export default function Features() {
@@ -49,17 +50,27 @@ function FeaturesB() {
           <p className="nd-mono mb-4 text-[13px] tracking-[0.04em] text-[var(--color-primary)]">{a.eyebrow}</p>
           <h2 className="mb-4 max-w-[860px] text-[28px] md:text-[34px] leading-tight tracking-[-0.025em] font-bold">{a.title}</h2>
           <p className="mb-10 max-w-[760px] text-[17px] leading-relaxed text-[var(--color-text-muted)]">{a.intro}</p>
-          <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-px bg-[var(--color-border)] border border-[var(--color-border)] rounded-xl overflow-hidden">
-            {a.items.map((item) => (
-              <article key={item.t} className="bg-[var(--color-surface)] px-6 pt-7 pb-8">
-                <h3 className="mb-2 text-[18px] tracking-[-0.01em] font-semibold">{item.t}</h3>
-                <p className="text-[15px] leading-relaxed text-[var(--color-text-muted)]">{item.d}</p>
-              </article>
-            ))}
-          </div>
+          {/* Two groups: what runs today, and what is applied for but not built yet */}
+          {[
+            { title: a.liveTitle, note: a.liveNote, cards: a.items },
+            { title: a.plannedTitle, note: a.plannedNote, cards: a.planned },
+          ].map((group, i) => (
+            <div key={group.title} className={i > 0 ? "mt-14" : undefined}>
+              <h3 className="mb-2 text-[22px] tracking-[-0.015em] font-semibold">{group.title}</h3>
+              <p className="mb-6 max-w-[760px] text-[15px] leading-relaxed text-[var(--color-text-muted)]">{group.note}</p>
+              <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-px bg-[var(--color-border)] border border-[var(--color-border)] rounded-xl overflow-hidden">
+                {group.cards.map((item) => (
+                  <article key={item.t} className="bg-[var(--color-surface)] px-6 pt-7 pb-8">
+                    <h4 className="mb-2 text-[18px] tracking-[-0.01em] font-semibold">{item.t}</h4>
+                    <p className="text-[15px] leading-relaxed text-[var(--color-text-muted)]">{item.d}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          ))}
           <p className="mt-8 max-w-[760px] text-[15px] leading-relaxed text-[var(--color-text-muted)]">
             {a.data}{" "}
-            <Link href="/datenschutz" className="text-[var(--color-primary)] underline underline-offset-2">{a.dataLink}</Link>
+            <Link href={localizedPath("/datenschutz", lang)} className="text-[var(--color-primary)] underline underline-offset-2">{a.dataLink}</Link>
           </p>
           <p className="mt-4 max-w-[760px] text-[13px] leading-relaxed text-[var(--color-faint)]">{a.trademark}</p>
         </div>

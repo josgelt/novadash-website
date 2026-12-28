@@ -8,8 +8,10 @@
 //    with order number + last name, labels through the merchant's Sendcloud
 //    account) and facts read on the named source pages on the date given.
 //  - Amazon only descriptively in running text, never in a heading, and never
-//    as an available connection (Solution Provider Portal Agreement §12.2; the
-//    connection is not released yet).
+//    as a connection merchants can use today (Solution Provider Portal
+//    Agreement §12.2; not released yet). Status wording as in the application
+//    filed with Amazon on 2026-12-27: in operation with our own seller account,
+//    open to other sellers once Amazon has approved it.
 //  - NovaDash does not write invoices as a standard feature (Josef, 2026-12-13):
 //    never advertise it; say so plainly where a reader would expect it.
 //  - No Österreichische Post as an integration (not planned, Josef 2026-12-13).
@@ -40,7 +42,7 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
       q: "Welche Marktplätze, Shops und Versanddienste sind angebunden?",
       a: "Angebunden sind eBay, WooCommerce und Ecwid sowie die Versanddienste DHL, GLS, Sendcloud und SendDrop. Aufträge lassen sich außerdem an den Fulfillment-Dienstleister LogoiX übergeben.",
       more: [
-        "Die Anbindung an Amazon ist in Vorbereitung und wird freigeschaltet, sobald Amazon sie genehmigt hat. Jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen; die Einzelheiten stehen unter [alle Funktionen von NovaDash](/funktionen).",
+        "Die Anbindung an Amazon ist heute mit unserem eigenen Verkäuferkonto in Betrieb; für weitere Händler wird sie geöffnet, sobald Amazon sie freigegeben hat. Jede Anbindung läuft über die Schnittstellen, die die Marktplätze dafür bereitstellen; die Einzelheiten stehen unter [alle Funktionen von NovaDash](/funktionen).",
       ],
       table: {
         head: ["Bereich", "Angebunden"],
@@ -293,7 +295,7 @@ export const guides: Record<GuideId, GuideContent> = {
     lead: "Jede Sendungsnummer, die Sie von Hand eintragen, kostet Zeit und ist eine Fehlerquelle. So kommt die Nummer ohne Handarbeit zu eBay und in Ihren Shop.",
     updated: `Stand: ${STAND}`,
     published: "2026-12-13",
-    modified: "2026-12-13",
+    modified: "2026-12-28",
     sections: [
       {
         h: "Wie kommt die Sendungsnummer automatisch zu eBay?",
@@ -334,7 +336,7 @@ export const guides: Record<GuideId, GuideContent> = {
         h: "Geht das auch für den eigenen Online-Shop?",
         p: [
           "Ja. Für Ecwid setzt NovaDash die Bestellung auf „versendet“ und überträgt Sendungsnummer und Versanddienst. Für WooCommerce geht die Sendungsnummer an den Shop, sobald die Rückmeldung für Ihren Shop eingeschaltet ist.",
-          "Die Anbindung an Amazon ist in Vorbereitung; nach der Freigabe bestätigt NovaDash den Versand dort auf dieselbe Weise.",
+          "Bei Amazon bestätigt NovaDash den Versand auf dieselbe Weise – heute mit unserem eigenen Verkäuferkonto, für weitere Händler, sobald Amazon die Anbindung freigegeben hat.",
         ],
       },
       {
@@ -350,7 +352,7 @@ export const guides: Record<GuideId, GuideContent> = {
         { label: `eBay-Hilfe „Sendungsverfolgung für verschickte Artikel hinzufügen“, abgerufen am ${STAND}`, url: "https://www.ebay.de/help/selling/shipping-items/sendungsverfolgung-fr-verschickte-artikel-hinzufgen?id=4088" },
         { label: `eBay-Hilfe „Versandetiketten drucken oder stornieren“, abgerufen am ${STAND}`, url: "https://www.ebay.de/help/default/default/versandetiketten-bei-ebay-kaufen-und-drucken?id=4157" },
       ],
-      note: "eBay, WooCommerce und Ecwid sind Marken ihrer jeweiligen Inhaber. Amazon ist eine Marke der Amazon.com, Inc. oder ihrer verbundenen Unternehmen; NovaDash wird von Amazon weder betrieben noch empfohlen.",
+      note: "eBay, WooCommerce und Ecwid sind Marken ihrer jeweiligen Inhaber. Amazon und alle zugehörigen Marken sind Marken von Amazon.com, Inc. oder deren verbundenen Unternehmen; NovaDash wird von Amazon weder betrieben noch empfohlen.",
     },
     relatedTitle: "Weiterlesen",
     related: [LINK.labels, LINK.returns, LINK.pricing],
@@ -434,7 +436,7 @@ export const guides: Record<GuideId, GuideContent> = {
     lead: "NovaDash und Billbee lösen ähnliche Aufgaben mit unterschiedlichem Zuschnitt. Dieser Vergleich nennt Preise und Funktionen beider Seiten mit Quelle und sagt offen, für wen Billbee die bessere Wahl ist.",
     updated: `Stand: ${STAND}`,
     published: "2026-12-13",
-    modified: "2026-12-13",
+    modified: "2026-12-28",
     sections: [
       {
         h: "Was ist eine gute Alternative zu Billbee?",
@@ -464,7 +466,7 @@ export const guides: Record<GuideId, GuideContent> = {
           ],
         },
         after: [
-          "Die Anbindung von NovaDash an Amazon ist in Vorbereitung und noch nicht verfügbar.",
+          "Die Anbindung von NovaDash an Amazon läuft heute nur mit unserem eigenen Verkäuferkonto; für weitere Händler ist sie verfügbar, sobald Amazon sie freigegeben hat.",
         ],
       },
       {
@@ -489,7 +491,7 @@ export const guides: Record<GuideId, GuideContent> = {
         ],
         list: [
           "Sie brauchen Rechnungen, Lieferscheine und einen Buchhaltungsexport aus einem Programm.",
-          "Sie verkaufen auf Kanälen, die NovaDash heute nicht anbindet, etwa Amazon oder Shopify.",
+          "Sie verkaufen auf Kanälen, die NovaDash heute noch nicht für alle Händler geöffnet hat, etwa Amazon oder Shopify.",
           "Sie haben wenige Bestellungen im Monat; dann ist die Abrechnung nach Menge günstiger.",
           "Sie wollen Abläufe mit eigenen Wenn-dann-Regeln automatisieren.",
         ],

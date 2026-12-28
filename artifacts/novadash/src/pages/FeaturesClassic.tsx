@@ -3,6 +3,7 @@ import { SIGNUP_URL } from "@/lib/signup";
 import { useSEO } from "@/hooks/use-seo";
 import { pagesB } from "@/i18n/pages-b";
 import { RichText } from "@/components/b/RichText";
+import { localizedPath } from "@/i18n/english-paths";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, ArrowRight } from "lucide-react";
@@ -64,22 +65,37 @@ export default function FeaturesClassic() {
             <div className="w-12 h-1 rounded bg-[var(--color-text)] mb-6"></div>
             <p className="text-lg text-[var(--color-text-muted)] leading-relaxed">{a.intro}</p>
           </div>
-          <div className="grid md:grid-cols-2 gap-6">
-            {a.items.map((item) => (
-              <div key={item.t} className="flex gap-4 p-6 rounded-lg bg-white border border-[var(--color-border)]">
-                <div className="w-5 h-5 rounded-full bg-[var(--color-primary)]/10 flex items-center justify-center shrink-0 mt-1">
-                  <CheckCircle2 className="text-[var(--color-primary)]" size={14} />
-                </div>
-                <div>
-                  <h3 className="text-xl font-serif font-semibold text-[var(--color-text)] mb-2">{item.t}</h3>
-                  <p className="text-[var(--color-text-muted)] leading-relaxed text-sm">{item.d}</p>
-                </div>
+          {/* Two groups: what runs today (check mark), and what is applied for
+              but not built yet (hollow dot, so it does not read as available) */}
+          {[
+            { title: a.liveTitle, note: a.liveNote, cards: a.items, live: true },
+            { title: a.plannedTitle, note: a.plannedNote, cards: a.planned, live: false },
+          ].map((group, i) => (
+            <div key={group.title} className={i > 0 ? "mt-16" : undefined}>
+              <h3 className="text-2xl font-serif font-semibold text-[var(--color-text)] mb-2">{group.title}</h3>
+              <p className="max-w-3xl text-[var(--color-text-muted)] leading-relaxed mb-6">{group.note}</p>
+              <div className="grid md:grid-cols-2 gap-6">
+                {group.cards.map((item) => (
+                  <div key={item.t} className="flex gap-4 p-6 rounded-lg bg-white border border-[var(--color-border)]">
+                    {group.live ? (
+                      <div className="w-5 h-5 rounded-full bg-[var(--color-primary)]/10 flex items-center justify-center shrink-0 mt-1">
+                        <CheckCircle2 className="text-[var(--color-primary)]" size={14} />
+                      </div>
+                    ) : (
+                      <div className="w-5 h-5 rounded-full border-2 border-[var(--color-border)] shrink-0 mt-1" aria-hidden="true"></div>
+                    )}
+                    <div>
+                      <h4 className="text-xl font-serif font-semibold text-[var(--color-text)] mb-2">{item.t}</h4>
+                      <p className="text-[var(--color-text-muted)] leading-relaxed text-sm">{item.d}</p>
+                    </div>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
+            </div>
+          ))}
           <p className="mt-10 max-w-3xl text-[var(--color-text-muted)] leading-relaxed">
             {a.data}{" "}
-            <Link href="/datenschutz" className="text-[var(--color-primary)] underline underline-offset-2">{a.dataLink}</Link>
+            <Link href={localizedPath("/datenschutz", lang)} className="text-[var(--color-primary)] underline underline-offset-2">{a.dataLink}</Link>
           </p>
           <p className="mt-4 max-w-3xl text-sm text-[var(--color-text-muted)] leading-relaxed">{a.trademark}</p>
         </div>

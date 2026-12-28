@@ -1,4 +1,5 @@
 import { useI18n } from '@/i18n';
+import { localizedPath } from '@/i18n/english-paths';
 import { SIGNUP_URL } from "@/lib/signup";
 import { Link } from 'wouter';
 import { Logo } from '@/components/brand/LogoClassic';
@@ -57,9 +58,9 @@ export function FooterClassic() {
             <h5 className="font-mono text-xs font-semibold tracking-widest uppercase text-[var(--color-text)] mb-6">{t('footer.legal')}</h5>
             <ul className="space-y-4 text-sm text-[var(--color-text-muted)]">
               <li><Link href="/impressum" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.imprint')}</Link></li>
-              <li><Link href="/datenschutz" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.privacy')}</Link></li>
+              <li><Link href={localizedPath("/datenschutz", lang)} className="hover:text-[var(--color-primary)] transition-colors">{t('footer.privacy')}</Link></li>
               <li><Link href="/agb" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.terms')}</Link></li>
-              <li><Link href="/avv" className="hover:text-[var(--color-primary)] transition-colors">{t('footer.avv')}</Link></li>
+              <li><Link href={localizedPath("/avv", lang)} className="hover:text-[var(--color-primary)] transition-colors">{t('footer.avv')}</Link></li>
             </ul>
           </div>
         </div>

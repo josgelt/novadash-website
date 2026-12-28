@@ -37,6 +37,8 @@ export interface PageMeta {
   product?: boolean;
   /** Guide, comparison and returns-portal pages (text in src/i18n/guides.ts). */
   guide?: GuideId;
+  /** English address of a page (src/i18n/english-paths.ts): pre-rendered in English. */
+  lang?: "en";
 }
 
 // Every route of src/App.tsx. scripts/prerender.mjs fails the build if a route
@@ -60,6 +62,11 @@ export const PAGES: PageMeta[] = [
   { path: "/agb", seo: "terms", noindex: true },
   { path: "/avv", seo: "avv", noindex: true },
   { path: "/impressum", seo: "imprint", noindex: true },
+  // English addresses of the privacy policy and the data processing agreement
+  // (src/i18n/english-paths.ts). They carry no personal name; noindex like
+  // their German twins.
+  { path: "/en/privacy", seo: "privacy", noindex: true, lang: "en" },
+  { path: "/en/dpa", seo: "avv", noindex: true, lang: "en" },
 ];
 
 /** Written to 404.html; nginx serves it for unknown paths (see docs). */
@@ -85,7 +92,12 @@ export function fullTitle(title: string): string {
 }
 
 function seoText(page: PageMeta) {
-  return translations.de.seo[page.seo];
+  return translations[page.lang ?? "de"].seo[page.seo];
+}
+
+/** Value for <html lang> of the pre-rendered file (scripts/prerender.mjs). */
+export function htmlLang(page: PageMeta): string {
+  return page.lang ?? "de";
 }
 
 // ---------------------------------------------------------------------------
@@ -268,7 +280,7 @@ export function headTags(page: PageMeta): string {
       `<link rel="canonical" href="${url}" />`,
       `<meta property="og:type" content="website" />`,
       `<meta property="og:site_name" content="NovaDash" />`,
-      `<meta property="og:locale" content="de_AT" />`,
+      `<meta property="og:locale" content="${page.lang === "en" ? "en_GB" : "de_AT"}" />`,
       `<meta property="og:url" content="${url}" />`,
       `<meta property="og:title" content="${esc(t)}" />`,
       `<meta property="og:description" content="${esc(description)}" />`,
@@ -328,7 +340,7 @@ export function llmsTxt(): string {
     "## Fakten (Stand Dezember 2026)",
     "",
     "- Art: Versandsoftware für kleine und mittlere Händler, die mit dem Online-Verkauf anfangen oder wachsen; bewusst einfach gehalten, von der Bestellung bis zum Versandlabel",
-    "- Angebunden: eBay, WooCommerce, Ecwid; die Anbindung an Amazon ist in Vorbereitung",
+    "- Angebunden: eBay, WooCommerce, Ecwid; Amazon ist mit dem eigenen Verkäuferkonto des Betreibers in Betrieb und wird für weitere Händler geöffnet, sobald Amazon die Anbindung freigegeben hat",
     "- Versanddienste: DHL, GLS, Sendcloud, SendDrop; Fulfillment: LogoiX",
     "- Druck: NovaDash Print Client für Windows und macOS, direkt am Etikettendrucker",
     "- Preis: 39 € pro Monat oder 390 € pro Jahr inklusive Umsatzsteuer, fest, ohne Staffeln nach Bestellvolumen und ohne Aufpreis je Marktplatz",

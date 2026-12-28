@@ -1,10 +1,11 @@
 import { useI18n } from '@/i18n';
+import { localizedPath } from '@/i18n/english-paths';
 import { Link } from 'wouter';
 import { SignalWordmark } from './HeaderSignal';
 
 // "Signal" design footer: warm-black strip, wordmark left, links right.
 export function FooterSignal() {
-  const { t } = useI18n();
+  const { lang, t } = useI18n();
   const links = [
     { href: "/funktionen", label: t('nav.features') },
     { href: "/preise", label: t('nav.pricing') },
@@ -12,9 +13,9 @@ export function FooterSignal() {
     { href: "/kontakt", label: t('nav.contact') },
     { href: "/status", label: t('footer.status') },
     { href: "/impressum", label: t('footer.imprint') },
-    { href: "/datenschutz", label: t('footer.privacy') },
+    { href: localizedPath("/datenschutz", lang), label: t('footer.privacy') },
     { href: "/agb", label: t('footer.terms') },
-    { href: "/avv", label: t('footer.avv') },
+    { href: localizedPath("/avv", lang), label: t('footer.avv') },
   ];
   return (
     <footer className="bg-[var(--sig-black)] text-[#BDB8AC]">

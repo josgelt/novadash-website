@@ -20,11 +20,12 @@ import NotFound from "./pages/not-found";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
 // ssrPath: set only by src/entry-server.tsx when pre-rendering at build time.
-// The Router wraps the Layout so header and footer links know the location too.
+// The Router wraps the Layout so header and footer links know the location too,
+// and the I18nProvider, because the English addresses decide the language.
 function App({ ssrPath }: { ssrPath?: string }) {
   return (
-    <I18nProvider>
-      <Router base={base} ssrPath={ssrPath}>
+    <Router base={base} ssrPath={ssrPath}>
+      <I18nProvider>
       <Layout>
         <Switch>
           <Route path="/" component={Home} />
@@ -36,6 +37,9 @@ function App({ ssrPath }: { ssrPath?: string }) {
           <Route path="/datenschutz" component={Privacy} />
           <Route path="/agb" component={Terms} />
           <Route path="/avv" component={Avv} />
+          {/* English addresses of the same two pages (src/i18n/english-paths.ts) */}
+          <Route path="/en/privacy" component={Privacy} />
+          <Route path="/en/dpa" component={Avv} />
           <Route path="/impressum" component={Imprint} />
           <Route path="/status" component={Uptime} />
           <Route path="/versandetiketten-drucken" component={LabelsGuide} />
@@ -45,8 +49,8 @@ function App({ ssrPath }: { ssrPath?: string }) {
           <Route component={NotFound} />
         </Switch>
       </Layout>
-      </Router>
-    </I18nProvider>
+      </I18nProvider>
+    </Router>
   );
 }
 

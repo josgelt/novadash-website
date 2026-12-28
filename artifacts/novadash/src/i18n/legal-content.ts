@@ -17,7 +17,7 @@ export type LegalSection = { title: string; body: (string | string[])[] };
 export type LegalDoc = { updated: string; intro?: string; sections: LegalSection[] };
 
 const privacyDe: LegalDoc = {
-  updated: "20. Dezember 2026",
+  updated: "28. Dezember 2026",
   intro:
     "Diese Datenschutzerklärung beschreibt, welche personenbezogenen Daten beim Besuch dieser Website und bei der Nutzung von NovaDash verarbeitet werden und wie sie erhoben, verwendet, gespeichert, geschützt, weitergegeben und gelöscht werden.",
   sections: [
@@ -101,7 +101,7 @@ const privacyDe: LegalDoc = {
           "Bestellungen an ein Fulfillment-Lager übergeben, sofern der Händler das nutzt",
           "Rechnungen und Zollerklärungen im Namen des Händlers erstellen und gesetzliche Pflichten erfüllen",
         ],
-        "Die Daten werden nicht verkauft, nicht für Werbung oder Profilbildung genutzt und weder mit Daten anderer Händler zusammengeführt noch händlerübergreifend ausgewertet. E-Mails an Käufer verschickt NovaDash nur für die Abwicklung, etwa das Retourenlabel aus dem Retourenportal. Bewertungsanfragen bei Amazon laufen ausschließlich über die Funktion, die Amazon dafür anbietet: Amazon verschickt sie selbst, NovaDash verwendet dafür keine Kontaktdaten der Käufer.",
+        "Die Daten werden nicht verkauft, nicht für Werbung oder Profilbildung genutzt und weder mit Daten anderer Händler zusammengeführt noch händlerübergreifend ausgewertet. E-Mails an Käufer verschickt NovaDash nur für die Abwicklung, etwa das Retourenlabel aus dem Retourenportal. Käufer von Amazon-Bestellungen erhalten von NovaDash keine E-Mails, und ihre Daten werden nicht per E-Mail verschickt. Bewertungsanfragen bei Amazon laufen ausschließlich über die Funktion, die Amazon dafür anbietet: Amazon verschickt sie selbst, NovaDash verwendet dafür keine Kontaktdaten der Käufer.",
         "Rechtsgrundlage ist der Auftrag des Händlers (Art. 28 DSGVO). Der Händler selbst stützt sich in der Regel auf die Erfüllung des Kaufvertrags (Art. 6 Abs. 1 lit. b DSGVO) und bei Rechnungen auf seine gesetzlichen Pflichten (Art. 6 Abs. 1 lit. c DSGVO).",
       ],
     },
@@ -115,7 +115,7 @@ const privacyDe: LegalDoc = {
           "Die Anmeldung erfordert für alle Konten einen zweiten Faktor (Zwei-Faktor-Anmeldung).",
           "Jeder Händler sieht nur seine eigenen Daten; innerhalb eines Händlerkontos gibt es Rollen mit abgestuften Rechten.",
           "Jeder Zugriff auf Käuferdaten wird protokolliert. In Betriebsprotokollen werden Namen, Anschriften, E-Mail-Adressen und Passwörter vor dem Schreiben unkenntlich gemacht.",
-          "Datensicherungen werden täglich erstellt, verschlüsselt auf einem getrennten Speicher in der EU abgelegt und nach 14 Tagen gelöscht.",
+          "Datensicherungen werden täglich erstellt, verschlüsselt auf einem getrennten Speicher in der EU abgelegt und dort 9 Tage aufbewahrt; dazu kommen zwei tägliche Schnappschüsse dieses Speichers und Abbilder der Server, die 7 Tage aufbewahrt werden.",
         ],
       ],
     },
@@ -124,8 +124,8 @@ const privacyDe: LegalDoc = {
       body: [
         [
           "Name, Anschrift und Kontaktdaten der Käufer werden 30 Tage nach der Zustellung automatisch gelöscht (ohne Zustellmeldung 30 Tage nach dem letzten Versand bzw. dem Kauf), Versandlabels ebenso.",
-          "Trennt ein Händler die Verbindung zu einem Marktplatz oder endet der Vertrag, werden die betroffenen Käuferdaten spätestens nach 30 Tagen gelöscht.",
-          "Aus den Datensicherungen verschwinden gelöschte Daten mit deren Ablauf nach 14 Tagen.",
+          "Trennt ein Händler die Verbindung zu einem Marktplatz oder entzieht er dort die Freigabe, ist nach spätestens 30 Tagen keine Kopie der betroffenen Käuferdaten mehr vorhanden, auch nicht in den Datensicherungen; dasselbe gilt, wenn Amazon die Löschung verlangt. Endet der Vertrag, werden die Käuferdaten spätestens nach 30 Tagen gelöscht.",
+          "Im Übrigen verschwinden gelöschte Daten aus den Datensicherungen, sobald diese nach den oben genannten Fristen ablaufen.",
           "Rechnungen, die NovaDash im Namen eines Händlers erstellt hat, bleiben so lange gespeichert, wie der Händler sie gesetzlich aufbewahren muss (Österreich 7, Deutschland 8, sonst 10 Jahre ab Ende des Ausstellungsjahres), und werden danach gelöscht.",
           "Auf Verlangen des Händlers oder des Marktplatzes werden Daten vorzeitig gelöscht. Löschaufforderungen, die Shopify im Auftrag von Kunden oder Händlern übermittelt, setzt NovaDash innerhalb von 30 Tagen um.",
         ],
@@ -139,7 +139,7 @@ const privacyDe: LegalDoc = {
           "Hosting-Dienstleister (Finnland, EU): Server, Datenbank und Datensicherungen",
           "Versanddienstleister und Versandplattformen, die der Händler verbindet (Deutschland, Niederlande; EU): Empfängerdaten für das Etikett",
           "Fulfillment-Lager (Deutschland, EU), nur wenn der Händler das Fulfillment nutzt: Name, Anschrift und bestellte Artikel",
-          "E-Mail-Dienstleister (Österreich, EU): E-Mails der Anwendung, etwa Retourenlabels an Käufer",
+          "E-Mail-Dienstleister (Österreich, EU): E-Mails der Anwendung, etwa Retourenlabels an Käufer; keine Daten von Käufern aus Amazon-Bestellungen",
           "Dienst zur Sendungsverfolgung (Server in den USA): nur Sendungsnummer, Versanddienst und eine interne Bezugsnummer, keine Namen oder Anschriften",
           "Dienstleister für Betriebsprotokolle und Fehlererkennung (Datenhaltung in der EU): ohne Namen, Anschriften und Kontaktdaten der Käufer",
           "Messenger-Dienst, nur wenn der Händler Lagerbenachrichtigungen einschaltet: Artikelnummern, Bestände und bei Fehlern die Bestellnummer und die Fehlermeldung des Lagers",
@@ -180,7 +180,7 @@ const privacyDe: LegalDoc = {
 };
 
 const privacyEn: LegalDoc = {
-  updated: "20 December 2026",
+  updated: "28 December 2026",
   intro:
     "This privacy policy describes which personal data is processed when you visit this website and when NovaDash is used, and how it is collected, used, stored, protected, shared and deleted.",
   sections: [
@@ -264,7 +264,7 @@ const privacyEn: LegalDoc = {
           "Handing orders to a fulfilment warehouse if the merchant uses one",
           "Creating invoices and customs declarations in the merchant’s name and meeting legal obligations",
         ],
-        "The data is not sold, not used for advertising or profiling, and neither combined with other merchants’ data nor analysed across merchants. NovaDash only emails buyers for order handling, for example the return label from the returns portal. Review requests on Amazon run exclusively through the function Amazon provides for this: Amazon sends them itself, and NovaDash uses no buyer contact details for them.",
+        "The data is not sold, not used for advertising or profiling, and neither combined with other merchants’ data nor analysed across merchants. NovaDash only emails buyers for order handling, for example the return label from the returns portal. Buyers of Amazon orders receive no emails from NovaDash, and their data is not sent by email. Review requests on Amazon run exclusively through the function Amazon provides for this: Amazon sends them itself, and NovaDash uses no buyer contact details for them.",
         "The legal basis is the merchant’s instruction (Art. 28 GDPR). The merchant usually relies on the performance of the sales contract (Art. 6(1)(b) GDPR) and, for invoices, on its legal obligations (Art. 6(1)(c) GDPR).",
       ],
     },
@@ -278,7 +278,7 @@ const privacyEn: LegalDoc = {
           "Sign-in requires a second factor for all accounts (two-factor authentication).",
           "Each merchant sees only its own data; within a merchant account there are roles with graded permissions.",
           "Every access to buyer data is logged. Names, addresses, email addresses and passwords are masked in operational logs before they are written.",
-          "Backups are made daily, stored encrypted on separate storage in the EU and deleted after 14 days.",
+          "Backups are made daily, stored encrypted on separate storage in the EU and kept there for 9 days; in addition there are two daily snapshots of that storage and server images that are kept for 7 days.",
         ],
       ],
     },
@@ -287,8 +287,8 @@ const privacyEn: LegalDoc = {
       body: [
         [
           "Buyers’ name, address and contact details are deleted automatically 30 days after delivery (without a delivery event, 30 days after the last shipment or the purchase), and so are shipping labels.",
-          "If a merchant disconnects a marketplace or the contract ends, the affected buyer data is deleted within 30 days at the latest.",
-          "Deleted data disappears from backups when they expire after 14 days.",
+          "If a merchant disconnects a marketplace or withdraws the authorisation there, no copy of the affected buyer data remains after 30 days at the latest, not even in backups; the same applies when Amazon requests deletion. If the contract ends, the buyer data is deleted within 30 days at the latest.",
+          "Otherwise, deleted data disappears from backups as soon as these expire after the periods stated above.",
           "Invoices that NovaDash created in a merchant’s name are kept for as long as the merchant is legally required to keep them (Austria 7, Germany 8, otherwise 10 years from the end of the year of issue) and are deleted afterwards.",
           "Data is deleted earlier at the request of the merchant or the marketplace. Deletion requests that Shopify sends on behalf of customers or merchants are carried out by NovaDash within 30 days.",
         ],
@@ -302,7 +302,7 @@ const privacyEn: LegalDoc = {
           "Hosting provider (Finland, EU): servers, database and backups",
           "Carriers and shipping platforms the merchant connects (Germany, Netherlands; EU): recipient data for the label",
           "Fulfilment warehouse (Germany, EU), only if the merchant uses fulfilment: name, address and ordered items",
-          "Email provider (Austria, EU): emails sent by the application, for example return labels to buyers",
+          "Email provider (Austria, EU): emails sent by the application, for example return labels to buyers; no data of buyers from Amazon orders",
           "Shipment tracking service (servers in the USA): only tracking number, carrier and an internal reference, no names or addresses",
           "Providers for operational logs and error monitoring (data storage in the EU): without buyers' names, addresses and contact details",
           "Messenger service, only if the merchant turns on warehouse notifications: item numbers, stock levels and, on errors, the order number and the warehouse’s error message",
@@ -545,7 +545,7 @@ const termsEn: LegalDoc = {
 // Sub-processors as in docs/policies/sub-processor-liste.md (josgelt/nova),
 // as of 2026-12-02. Keep the annex in step with that list.
 const avvDe: LegalDoc = {
-  updated: "20. Dezember 2026",
+  updated: "28. Dezember 2026",
   intro:
     "Vertrag über die Auftragsverarbeitung nach Art. 28 DSGVO („AVV“), Fassung vom 2. Dezember 2026. Er ist Bestandteil der {terms} zwischen dem Kunden und dem im {imprint} genannten Betreiber.",
   sections: [
@@ -622,7 +622,7 @@ const avvDe: LegalDoc = {
           "Pflicht zur Zwei-Faktor-Anmeldung für alle Konten; Passwörter nur als nicht umkehrbarer Hashwert",
           "strikte Trennung der Kunden: Jeder Kunde sieht nur seine eigenen Daten; Rollen mit abgestuften Rechten innerhalb eines Kundenkontos",
           "Protokollierung jedes Zugriffs auf Käuferdaten; Namen, Anschriften, E-Mail-Adressen und Passwörter werden in Betriebsprotokollen vor dem Schreiben unkenntlich gemacht",
-          "tägliche, verschlüsselte Datensicherung auf einem getrennten Speicher in der EU, Aufbewahrung 14 Tage",
+          "tägliche, verschlüsselte Datensicherung auf einem getrennten Speicher in der EU, Aufbewahrung 9 Tage, dazu zwei tägliche Schnappschüsse dieses Speichers; Abbilder der Server 7 Tage",
           "automatische Löschung von Name, Anschrift und Kontaktdaten der Käufer 30 Tage nach der Zustellung",
         ],
         "Der Anbieter darf die Maßnahmen an den Stand der Technik anpassen, sofern das Schutzniveau nicht unterschritten wird.",
@@ -656,7 +656,7 @@ const avvDe: LegalDoc = {
     {
       title: "Löschung und Rückgabe",
       body: [
-        "Während der Vertragslaufzeit, auch im Lesemodus nach Ende eines Abos, kann der Kunde seine Daten jederzeit exportieren. Nach Ende des Vertrags löscht der Anbieter alle im Auftrag verarbeiteten personenbezogenen Daten innerhalb von 30 Tagen; dasselbe gilt für die Daten eines Marktplatzes, dessen Verbindung der Kunde trennt. Aus den Datensicherungen verschwinden sie mit deren Ablauf nach 14 Tagen.",
+        "Während der Vertragslaufzeit, auch im Lesemodus nach Ende eines Abos, kann der Kunde seine Daten jederzeit exportieren. Nach Ende des Vertrags löscht der Anbieter alle im Auftrag verarbeiteten personenbezogenen Daten innerhalb von 30 Tagen. Trennt der Kunde die Verbindung zu einem Marktplatz oder entzieht er dort die Freigabe, ist nach spätestens 30 Tagen keine Kopie der personenbezogenen Daten dieses Marktplatzes mehr vorhanden, auch nicht in den Datensicherungen. Im Übrigen verschwinden gelöschte Daten aus den Datensicherungen, sobald diese nach den Fristen der technischen und organisatorischen Maßnahmen ablaufen.",
         "Rechnungen, die NovaDash im Namen des Kunden erstellt hat, bewahrt der Anbieter auf Weisung des Kunden bis zum Ende der für den Kunden geltenden gesetzlichen Aufbewahrungsfrist auf (Österreich 7, Deutschland 8, sonst 10 Jahre ab Ende des Ausstellungsjahres) und löscht sie danach. Verlangt der Kunde nach dem Export ihre vorzeitige Löschung, löscht der Anbieter sie innerhalb von 30 Tagen. Im Übrigen ist eine weitere Speicherung nur zulässig, soweit Unionsrecht oder österreichisches Recht sie vorschreibt.",
         "Auf Verlangen bestätigt der Anbieter die Löschung in Textform.",
       ],
@@ -689,7 +689,7 @@ const avvDe: LegalDoc = {
           "Vastar Singapore Technology Pte. Ltd. (17TRACK) – Sendungsverfolgung; nur Sendungsnummer, Versanddienst und eine interne Bezugsnummer, keine Namen oder Anschriften – Sitz Singapur, Verarbeitung auf Servern in den USA; Grundlage: EU-Standardvertragsklauseln",
           "Functional Software, Inc. (Sentry) – Fehlerüberwachung; technische Fehlerdaten ohne Käuferdaten, Namen, Anschriften und E-Mail-Adressen werden vor dem Senden unkenntlich gemacht – Sitz USA, Datenhaltung in der EU-Region",
           "Better Stack – Verfügbarkeitsüberwachung und Betriebsprotokolle; Anwendungsprotokolle ohne Namen, Anschriften und E-Mail-Adressen, Server-Protokolle mit IP-Adressen – EU",
-          "helloly GmbH – Versand der E-Mails der Anwendung und Postfächer; Inhalt der E-Mails, etwa Retourenlabels mit Name und Anschrift an Käufer – Österreich (EU)",
+          "helloly GmbH – Versand der E-Mails der Anwendung und Postfächer; Inhalt der E-Mails, etwa Retourenlabels mit Name und Anschrift an Käufer, keine Daten von Käufern aus Amazon-Bestellungen – Österreich (EU)",
           "Telegram Messenger Inc. – Lagerbenachrichtigungen an den Telegram-Chat des Kunden, nur wenn der Kunde sie einschaltet; Artikelnummern, Bestände, bei Fehlern Bestellnummer und Fehlermeldung des Lagers – Sitz Britische Jungferninseln; Daten von Nutzern aus dem EWR in Rechenzentren in den Niederlanden",
         ],
         "Marktplätze und Shopsysteme (Amazon, eBay, Etsy, Shopify, Shopware, WooCommerce, Ecwid) sind keine Unterauftragsverarbeiter: Sie sind die Quelle der Daten und erhalten Rückmeldungen zu Versand, Retouren und Bestand in eigener Verantwortung.",
@@ -705,7 +705,7 @@ const avvDe: LegalDoc = {
 };
 
 const avvEn: LegalDoc = {
-  updated: "20 December 2026",
+  updated: "28 December 2026",
   intro:
     "Data processing agreement pursuant to Art. 28 GDPR (“DPA”), version of 2 December 2026. It forms part of the {terms} between the customer and the operator named in the {imprint}. This English version is provided for convenience. In case of any discrepancy, the German version prevails.",
   sections: [
@@ -782,7 +782,7 @@ const avvEn: LegalDoc = {
           "Mandatory two-factor authentication for all accounts; passwords only as a non-reversible hash",
           "Strict separation of customers: each customer sees only its own data; roles with graded permissions within a customer account",
           "Logging of every access to buyer data; names, addresses, email addresses and passwords are masked in operational logs before they are written",
-          "Daily encrypted backups on separate storage in the EU, retained for 14 days",
+          "Daily encrypted backups on separate storage in the EU, retained for 9 days, plus two daily snapshots of that storage; server images 7 days",
           "Automatic deletion of buyers’ name, address and contact details 30 days after delivery",
         ],
         "The Provider may adapt the measures to the state of the art provided the level of protection is not reduced.",
@@ -816,7 +816,7 @@ const avvEn: LegalDoc = {
     {
       title: "Deletion and return",
       body: [
-        "During the term of the contract, including read-only mode after a subscription ends, the Customer can export its data at any time. After the contract ends, the Provider deletes all personal data processed on the Customer’s behalf within 30 days; the same applies to the data of a marketplace the Customer disconnects. The data disappears from backups when they expire after 14 days.",
+        "During the term of the contract, including read-only mode after a subscription ends, the Customer can export its data at any time. After the contract ends, the Provider deletes all personal data processed on the Customer’s behalf within 30 days. If the Customer disconnects a marketplace or withdraws the authorisation there, no copy of that marketplace’s personal data remains after 30 days at the latest, not even in backups. Otherwise, deleted data disappears from backups as soon as these expire after the periods stated in the technical and organisational measures.",
         "Invoices that NovaDash created in the Customer’s name are kept by the Provider on the Customer’s instruction until the end of the statutory retention period applicable to the Customer (Austria 7, Germany 8, otherwise 10 years from the end of the year of issue) and deleted afterwards. If the Customer requests their earlier deletion after exporting them, the Provider deletes them within 30 days. Any further storage is only permitted where Union law or Austrian law requires it.",
         "On request the Provider confirms the deletion in text form.",
       ],
@@ -849,7 +849,7 @@ const avvEn: LegalDoc = {
           "Vastar Singapore Technology Pte. Ltd. (17TRACK) – shipment tracking; only tracking number, carrier and an internal reference, no names or addresses – seat Singapore, processing on servers in the USA; basis: EU Standard Contractual Clauses",
           "Functional Software, Inc. (Sentry) – error monitoring; technical error data without buyer data, names, addresses and email addresses are masked before sending – seat USA, data storage in the EU region",
           "Better Stack – availability monitoring and operational logs; application logs without names, addresses and email addresses, server logs with IP addresses – EU",
-          "helloly GmbH – sending the application’s emails and mailboxes; content of the emails, for example return labels with name and address to buyers – Austria (EU)",
+          "helloly GmbH – sending the application’s emails and mailboxes; content of the emails, for example return labels with name and address to buyers, no data of buyers from Amazon orders – Austria (EU)",
           "Telegram Messenger Inc. – warehouse notifications to the Customer’s Telegram chat, only if the Customer turns them on; item numbers, stock levels, on errors order number and the warehouse’s error message – seat British Virgin Islands; data of EEA users in data centres in the Netherlands",
         ],
         "Marketplaces and shop systems (Amazon, eBay, Etsy, Shopify, Shopware, WooCommerce, Ecwid) are not sub-processors: they are the source of the data and receive feedback on shipping, returns and stock under their own responsibility.",
