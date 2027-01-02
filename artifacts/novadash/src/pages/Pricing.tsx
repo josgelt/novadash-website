@@ -27,11 +27,15 @@ function PricingB() {
       <section className="mx-auto max-w-[1200px] px-6 pb-20 flex flex-wrap gap-5 items-start">
         <div className="flex-[2_1_520px] rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-8">
           <div className="nd-mono text-xs tracking-[0.06em] text-[var(--color-faint)]">{c.plan.name}</div>
-          <div className="mt-3 flex flex-wrap items-baseline gap-3">
-            <span className="nd-mono text-[56px] font-semibold leading-none">{c.plan.monthly}</span>
-            <span className="text-[var(--color-text-muted)]">{c.plan.monthlyUnit}</span>
-          </div>
-          <p className="mt-2 text-sm text-[var(--color-text-muted)]">{c.plan.yearly}</p>
+          <ul className="mt-4 grid gap-x-6 gap-y-5 sm:grid-cols-3">
+            {c.plan.monthly.map((p) => (
+              <li key={p.price}>
+                <span className="nd-mono block text-[38px] font-semibold leading-none tracking-[-0.04em]">{p.price}</span>
+                <span className="mt-2 block text-sm text-[var(--color-text-muted)]">{p.note}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-sm text-[var(--color-text-muted)]">{c.plan.yearly}</p>
           <ul className="mt-7 grid gap-2.5 sm:grid-cols-2">
             {c.plan.includes.map((item) => (
               <li key={item} className="flex gap-2.5 text-[15px]">
@@ -45,8 +49,15 @@ function PricingB() {
 
         <div className="flex-[1_1_300px] rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-8">
           <div className="nd-mono text-xs tracking-[0.06em] text-[var(--color-faint)]">{c.addon.name}</div>
-          <div className="nd-mono mt-3 text-[28px] font-semibold" style={{ color: "var(--st-label)" }}>{c.addon.price}</div>
-          <p className="mt-1 text-sm text-[var(--color-text-muted)]">{c.addon.yearly}</p>
+          <ul className="mt-4 grid gap-y-2">
+            {c.addon.monthly.map((p) => (
+              <li key={p.price} className="flex flex-wrap items-baseline gap-x-2">
+                <span className="nd-mono text-2xl font-semibold leading-none tracking-[-0.04em]" style={{ color: "var(--st-label)" }}>{p.price}</span>
+                <span className="text-sm text-[var(--color-text-muted)]">{p.note}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm text-[var(--color-text-muted)]">{c.addon.yearly}</p>
           <p className="mt-5 text-[15px] leading-relaxed text-[var(--color-text-muted)]"><RichText text={c.addon.d} /></p>
         </div>
       </section>

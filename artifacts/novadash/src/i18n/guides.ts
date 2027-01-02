@@ -72,13 +72,14 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
       q: "Wie laufen Retouren, und gibt es ein Retourenportal?",
       a: "Rücksendungen und Erstattungen aus allen Kanälen stehen in NovaDash an einem Ort. Auf Wunsch kommt ein Retourenportal für Ihren eigenen Shop dazu: Ihre Käufer melden die Rücksendung selbst an und erhalten das Retourenlabel direkt.",
       more: [
-        "Das [Retourenportal](/retourenportal) kostet 7,99 € netto pro Monat oder 79,90 € netto pro Jahr zusätzlich.",
+        "Das [Retourenportal](/retourenportal) kostet zusätzlich 7,99 € netto pro Monat oder 79,90 € netto pro Jahr. Inklusive Umsatzsteuer sind das im Monat 9,59 € in Österreich und 9,51 € in Deutschland.",
       ],
     },
     {
       q: "Was kostet NovaDash, und steigt der Preis mit der Bestellmenge?",
-      a: "NovaDash kostet 39 € pro Monat oder 390 € pro Jahr, netto zuzüglich Umsatzsteuer und nur für Unternehmen. Der Preis ist fest: keine Staffeln nach Bestellvolumen und keine Aufpreise pro Marktplatz.",
+      a: "NovaDash kostet 39 € netto pro Monat, inklusive Umsatzsteuer 46,80 € in Österreich und 46,41 € in Deutschland. Der Preis ist fest: keine Staffeln nach Bestellvolumen und keine Aufpreise pro Marktplatz.",
       more: [
+        "Im Jahr sind es 390 € netto, inklusive Umsatzsteuer 468,00 € in Österreich und 464,10 € in Deutschland. Eine UID-Nummer brauchen Sie nicht: NovaDash ist auch für Kleinunternehmer und Einsteiger da.",
         "Enthalten sind alle angebundenen Marktplätze und Versanddienste, Versandlabels, Retourenlabels über Sendcloud, der Print Client, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen. Alle Angaben stehen auf der Seite [Preise](/preise).",
       ],
     },
@@ -91,7 +92,7 @@ export const homeFaq: { eyebrow: string; title: string; items: FaqItem[] } = {
     },
     {
       q: "Wie starte ich mit NovaDash?",
-      a: "Sie registrieren sich direkt und testen NovaDash 14 Tage kostenlos. Danach kostet es 39 € netto im Monat, zuzüglich Umsatzsteuer, und ist monatlich kündbar.",
+      a: "Sie registrieren sich direkt und testen NovaDash 14 Tage kostenlos. Danach kostet es 39 € netto im Monat (inklusive Umsatzsteuer 46,80 € in Österreich, 46,41 € in Deutschland) und ist monatlich kündbar.",
       more: [
         "Wer lieber zuerst persönlich spricht, schreibt uns über das [Kontaktformular](/kontakt).",
       ],
@@ -108,9 +109,17 @@ export const pricingFaq: { eyebrow: string; title: string; items: FaqItem[]; not
   items: [
     {
       q: "Was kostet eine Versandsoftware mit festem Monatspreis?",
-      a: "NovaDash kostet fest 39 € pro Monat oder 390 € pro Jahr, netto zuzüglich Umsatzsteuer und nur für Unternehmen. Der Preis hängt nicht von der Zahl Ihrer Bestellungen ab: Ob 50 oder 2.000 Pakete im Monat, der Betrag bleibt gleich.",
+      a: "NovaDash kostet fest 39 € netto pro Monat, inklusive Umsatzsteuer 46,80 € in Österreich und 46,41 € in Deutschland. Der Preis hängt nicht von der Zahl Ihrer Bestellungen ab: Ob 50 oder 2.000 Pakete im Monat, der Betrag bleibt gleich.",
       more: [
         `Viele Versand- und Multichannel-Programme rechnen dagegen nach Bestellmenge ab. Ein Beispiel ist Billbee: Laut Preisrechner auf billbee.io kostet es 48 € netto im Monat bei 100 Bestellungen, 125 € bei 500 und 171 € bei 1.000 (Stand ${STAND}). Den sachlichen Vergleich finden Sie unter [Billbee-Alternative](/billbee-alternative).`,
+      ],
+    },
+    {
+      q: "Kann ich NovaDash als Kleinunternehmer ohne UID-Nummer nutzen?",
+      a: "Ja. NovaDash ist für alle, die gewerblich verkaufen, auch für Kleinunternehmer, im Nebengewerbe und für Einsteiger. Eine UID-Nummer brauchen Sie nicht, und ohne Firmennamen genügt Ihr eigener Name.",
+      more: [
+        "Ohne UID-Nummer zahlen Sie den Preis inklusive Umsatzsteuer: 46,80 € im Monat in Österreich, 46,41 € in Deutschland. Das Feld für die Steuer-ID lassen Sie beim Bezahlen einfach frei.",
+        "Mit UID-Nummer werden 39 € abgebucht. Die Umsatzsteuer darauf schulden Sie dann Ihrem Finanzamt selbst (Reverse Charge). Regelbesteuerte Händler ziehen sie in der Regel gleich wieder als Vorsteuer ab, Kleinunternehmer nicht.",
       ],
     },
     {
@@ -124,7 +133,7 @@ export const pricingFaq: { eyebrow: string; title: string; items: FaqItem[]; not
       q: "Was ist im Preis enthalten, und was nicht?",
       a: "Enthalten sind alle angebundenen Marktplätze, Shops und Versanddienste, Versandlabels in Serie, Retourenlabels über Sendcloud, der Print Client für den Etikettendrucker, die Rückmeldung der Sendungsnummern sowie Retouren und Erstattungen.",
       more: [
-        "Nicht enthalten ist das [Retourenportal für Käufer](/retourenportal): Es kostet 7,99 € netto pro Monat oder 79,90 € netto pro Jahr zusätzlich. NovaDash ist außerdem kein Rechnungsprogramm; Rechnungen gehören nicht zum Standardumfang.",
+        "Nicht enthalten ist das [Retourenportal für Käufer](/retourenportal): Es kostet zusätzlich 7,99 € netto pro Monat (inkl. USt. 9,59 € in Österreich, 9,51 € in Deutschland) oder 79,90 € netto pro Jahr. NovaDash ist außerdem kein Rechnungsprogramm; Rechnungen gehören nicht zum Standardumfang.",
       ],
     },
     {
@@ -177,7 +186,7 @@ export interface GuideContent {
 
 const CTA = {
   title: "Weniger Tabs. Mehr Pakete.",
-  text: "14 Tage kostenlos testen, danach 39 € netto im Monat, zuzüglich Umsatzsteuer. Nur für Unternehmen, monatlich kündbar.",
+  text: "14 Tage kostenlos testen, danach 39 € netto im Monat (inkl. USt. 46,80 € in Österreich, 46,41 € in Deutschland), monatlich kündbar. Für alle, die gewerblich verkaufen, auch Kleinunternehmer und Einsteiger ohne UID-Nummer.",
   button: "14 Tage kostenlos testen",
 };
 
@@ -192,9 +201,9 @@ const SAMPLE_IMAGE = {
 const LINK = {
   labels: { href: "/versandetiketten-drucken", label: "Versandetiketten in Serie drucken", hint: "Der Ablauf vom Auftrag bis zum gedruckten Etikett." },
   tracking: { href: "/sendungsnummern-uebertragen", label: "Sendungsnummern automatisch übertragen", hint: "Wie die Nummer ohne Handarbeit zu eBay und in den Shop kommt." },
-  returns: { href: "/retourenportal", label: "Retourenportal für Käufer", hint: "Rücksendung anmelden, Label sofort, 7,99 € netto im Monat." },
+  returns: { href: "/retourenportal", label: "Retourenportal für Käufer", hint: "Rücksendung anmelden, Label sofort, 7,99 € netto im Monat (inkl. USt. AT 9,59 €, DE 9,51 €)." },
   billbee: { href: "/billbee-alternative", label: "Billbee-Alternative", hint: "Sachlicher Vergleich mit Quellen." },
-  pricing: { href: "/preise", label: "Preise", hint: "39 € netto im Monat, keine Staffeln." },
+  pricing: { href: "/preise", label: "Preise", hint: "39 € netto im Monat (inkl. USt. AT 46,80 €, DE 46,41 €), keine Staffeln." },
   features: { href: "/funktionen", label: "Alle Funktionen", hint: "Aufträge, Labels, Druck, Tracking, Retouren." },
 };
 
@@ -270,7 +279,7 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Was kostet der Seriendruck?",
         p: [
-          "NovaDash kostet fest 39 € netto pro Monat, unabhängig von der Zahl der Etiketten. Die Versandkosten selbst rechnen Sie wie bisher mit Ihrem Versanddienst ab.",
+          "NovaDash kostet fest 39 € netto pro Monat (inkl. USt. 46,80 € in Österreich, 46,41 € in Deutschland), unabhängig von der Zahl der Etiketten. Die Versandkosten selbst rechnen Sie wie bisher mit Ihrem Versanddienst ab.",
           "Alle Angaben stehen auf der Seite [Preise](/preise).",
         ],
       },
@@ -399,7 +408,7 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Was kostet das Retourenportal?",
         p: [
-          "Das Retourenportal kostet 7,99 € pro Monat oder 79,90 € pro Jahr, zusätzlich zu NovaDash für 39 € pro Monat. Alle Preise verstehen sich netto zuzüglich Umsatzsteuer und gelten nur für Unternehmen.",
+          "Das Retourenportal kostet 7,99 € netto pro Monat oder 79,90 € netto pro Jahr, zusätzlich zu NovaDash für 39 € netto pro Monat. Inklusive Umsatzsteuer sind das im Monat 9,59 € und 46,80 € in Österreich, 9,51 € und 46,41 € in Deutschland.",
           "Die Kosten für das Retourenlabel selbst trägt der Händler; sie laufen über Ihr Sendcloud-Konto. Alle Angaben stehen auf der Seite [Preise](/preise).",
         ],
       },
@@ -442,7 +451,7 @@ export const guides: Record<GuideId, GuideContent> = {
       {
         h: "Was ist eine gute Alternative zu Billbee?",
         p: [
-          "Das hängt davon ab, was Sie brauchen. Wer vor allem versendet und einen festen Preis statt einer Abrechnung nach Bestellmenge sucht, findet in NovaDash eine Alternative für 39 € netto im Monat. Wer Rechnungen, Buchhaltungsexport und viele Schnittstellen braucht, ist bei Billbee besser aufgehoben.",
+          "Das hängt davon ab, was Sie brauchen. Wer vor allem versendet und einen festen Preis statt einer Abrechnung nach Bestellmenge sucht, findet in NovaDash eine Alternative für 39 € netto im Monat (inkl. USt. 46,80 € in Österreich, 46,41 € in Deutschland). Wer Rechnungen, Buchhaltungsexport und viele Schnittstellen braucht, ist bei Billbee besser aufgehoben.",
         ],
       },
       {

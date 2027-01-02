@@ -131,7 +131,8 @@ const WEBSITE = {
 };
 
 // Prices as on the pricing page (Stripe billing plan): 39 €/month or 390 €/year
-// net of VAT, businesses only, 14 days free; the trial is the first, free price component.
+// net of VAT, 14 days free; the trial is the first, free price component. The gross
+// amounts differ by country (20 % AT, 19 % DE), so they are stated in the text only.
 function trialThen(price: number, unitCode: "MON" | "ANN", label: string) {
   return {
     "@type": "Offer",
@@ -337,14 +338,15 @@ export function llmsTxt(): string {
     "",
     "NovaDash ist eine Web-Software (SaaS) für Händler in Österreich, Deutschland und der Schweiz. Sitz: Salzburg, Österreich. Server in der EU. Oberfläche auf Deutsch.",
     "",
-    "## Fakten (Stand Dezember 2026)",
+    "## Fakten (Stand Januar 2027)",
     "",
     "- Art: Versandsoftware für kleine und mittlere Händler, die mit dem Online-Verkauf anfangen oder wachsen; bewusst einfach gehalten, von der Bestellung bis zum Versandlabel",
     "- Angebunden: eBay, WooCommerce; Amazon ist mit dem eigenen Verkäuferkonto des Betreibers in Betrieb und wird für weitere Händler geöffnet, sobald Amazon die Anbindung freigegeben hat",
     "- Versanddienste: SendDrop und Sendcloud, darüber unter anderem DHL und GLS; Fulfillment: LogoiX",
     "- Druck: NovaDash Print Client für Windows und macOS, direkt am Etikettendrucker",
-    "- Preis: 39 € pro Monat oder 390 € pro Jahr, netto zuzüglich Umsatzsteuer, nur für Unternehmen, fest, ohne Staffeln nach Bestellvolumen und ohne Aufpreis je Marktplatz",
-    "- Retourenportal für den eigenen Shop: zusätzlich 7,99 € pro Monat oder 79,90 € pro Jahr, netto",
+    "- Preis: 39 € netto pro Monat (inkl. USt. 46,80 € in Österreich, 46,41 € in Deutschland) oder 390 € netto pro Jahr (468,00 € bzw. 464,10 €), fest, ohne Staffeln nach Bestellvolumen und ohne Aufpreis je Marktplatz",
+    "- Für wen: alle, die gewerblich verkaufen, auch Kleinunternehmer, Nebengewerbe und Einsteiger; eine UID-Nummer ist nicht nötig; nicht für Verbraucher",
+    "- Retourenportal für den eigenen Shop: zusätzlich 7,99 € netto pro Monat (inkl. USt. 9,59 € in Österreich, 9,51 € in Deutschland) oder 79,90 € netto pro Jahr",
     "- Test: 14 Tage kostenlos, danach monatlich kündbar",
     "- Daten: Server in Helsinki, Finnland (EU); Käuferdaten verschlüsselt (AES-256-GCM), Löschung 30 Tage nach der Zustellung; Zwei-Faktor-Anmeldung",
     "- Kein Rechnungsprogramm: Rechnungen gehören nicht zum Standardumfang",
