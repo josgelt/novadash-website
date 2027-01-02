@@ -343,13 +343,13 @@ const privacyEn: LegalDoc = {
 };
 
 const termsDe: LegalDoc = {
-  updated: "28. Dezember 2026",
+  updated: "2. Januar 2027",
   sections: [
     {
       title: "Geltungsbereich",
       body: [
         "Diese Allgemeinen Geschäftsbedingungen gelten für alle Verträge über die Nutzung der Software-Plattform NovaDash zwischen dem im {imprint} genannten Betreiber (nachfolgend „Anbieter“) und seinen Kunden.",
-        "NovaDash richtet sich ausschließlich an Unternehmer im Sinne des § 1 KSchG. Verträge mit Verbrauchern werden nicht geschlossen.",
+        "NovaDash richtet sich ausschließlich an Unternehmer im Sinne des § 1 KSchG. Dazu gehören auch Kleinunternehmer und Personen, die im Nebengewerbe verkaufen; eine UID-Nummer ist nicht erforderlich. Verträge mit Verbrauchern werden nicht geschlossen.",
         "Abweichende Bedingungen des Kunden gelten nur, wenn der Anbieter ihnen ausdrücklich schriftlich zustimmt.",
       ],
     },
@@ -394,7 +394,7 @@ const termsDe: LegalDoc = {
     {
       title: "Preise und Zahlung",
       body: [
-        "Es gelten die Preise, die in NovaDash vor dem Abschluss angezeigt werden. Es sind Nettopreise, die gesetzliche Umsatzsteuer kommt hinzu. Wie hoch sie ist, richtet sich nach dem Sitz des Kunden; die Bezahlseite weist sie vor dem Abschluss aus. Bei Kunden mit gültiger UID-Nummer kann die Steuerschuld auf den Kunden übergehen (Reverse Charge); abgebucht wird dann der Nettobetrag ohne Umsatzsteuer.",
+        "Es gelten die Preise, die in NovaDash vor dem Abschluss angezeigt werden. Es sind Nettopreise, die gesetzliche Umsatzsteuer kommt hinzu; für Länder der EU zeigt NovaDash zusätzlich den Preis inklusive Umsatzsteuer. Wie hoch sie ist, richtet sich nach dem Sitz des Kunden; maßgeblich ist der Betrag, den die Bezahlseite vor dem Abschluss ausweist. Kunden ohne UID-Nummer zahlen den Preis inklusive Umsatzsteuer. Bei Kunden mit gültiger UID-Nummer kann die Steuerschuld auf den Kunden übergehen (Reverse Charge); abgebucht wird dann der Nettobetrag ohne Umsatzsteuer.",
         "Bezahlt wird über Stripe Managed Payments. Bezahlvorgang, Rechnung und Umsatzsteuer übernimmt Link (Sold through Link, LLC), ein Unternehmen der Stripe-Gruppe; die Rechnung stellt Link im eigenen Namen aus. Für den Bezahlvorgang gelten ergänzend die Bedingungen von Link für Käufe „Verkauft über Link“ (link.com/terms).",
         "Abgebucht wird im Voraus für den gewählten Abrechnungszeitraum (Monat oder Jahr) vom Zahlungsmittel, das der Kunde auf der Bezahlseite hinterlegt, erstmals bei Abschluss bzw. am Ende des Testzeitraums. Wird eine Erweiterung während eines laufenden Zeitraums dazugebucht, wird sie für den Rest dieses Zeitraums anteilig sofort berechnet.",
         "Neue Kunden können NovaDash einmalig 14 Tage ab der Registrierung kostenlos testen, im Umfang des Grundpakets einschließlich des Retourenportals. Ein Zahlungsmittel ist dafür nicht nötig, und der Testzeitraum geht nicht automatisch in ein kostenpflichtiges Abo über. Schließt der Kunde das Abo schon während des Testzeitraums ab, erfolgt die erste Abbuchung nicht vor dessen Ende. Besteht nach Ablauf des Testzeitraums kein Abo, wechselt das Konto in den Lesemodus: Daten ansehen und exportieren bleibt möglich, Abgleiche, Etiketten und automatische Abläufe ruhen, bis ein Abo besteht.",
@@ -442,14 +442,14 @@ const termsDe: LegalDoc = {
 };
 
 const termsEn: LegalDoc = {
-  updated: "28 December 2026",
+  updated: "2 January 2027",
   intro: "This English version is provided for convenience. In case of any discrepancy, the German version prevails.",
   sections: [
     {
       title: "Scope",
       body: [
         "These General Terms and Conditions apply to all contracts for the use of the NovaDash software platform between the operator named in the {imprint} (the “Provider”) and its customers.",
-        "NovaDash is offered exclusively to businesses within the meaning of § 1 of the Austrian Consumer Protection Act (KSchG). No contracts are concluded with consumers.",
+        "NovaDash is offered exclusively to businesses within the meaning of § 1 of the Austrian Consumer Protection Act (KSchG). This includes small businesses exempt from VAT (Kleinunternehmer) and people who sell as a side business; a VAT ID is not required. No contracts are concluded with consumers.",
         "Deviating terms of the customer apply only if the Provider expressly agrees to them in writing.",
       ],
     },
@@ -494,7 +494,7 @@ const termsEn: LegalDoc = {
     {
       title: "Prices and payment",
       body: [
-        "The prices shown in NovaDash before the purchase apply. They are net prices; statutory VAT is added. The amount of VAT depends on where the customer is established and is shown on the checkout page before the purchase. For customers with a valid VAT ID, the reverse-charge mechanism may apply; the net amount is then charged without VAT.",
+        "The prices shown in NovaDash before the purchase apply. They are net prices; statutory VAT is added; for EU countries NovaDash also shows the price including VAT. The amount of VAT depends on where the customer is established; the amount shown on the checkout page before the purchase is decisive. Customers without a VAT ID pay the price including VAT. For customers with a valid VAT ID, the reverse-charge mechanism may apply; the net amount is then charged without VAT.",
         "Payment is processed through Stripe Managed Payments. Link (Sold through Link, LLC), a Stripe group company, handles the payment, the invoice and VAT and issues the invoice in its own name. Link’s terms for purchases “Sold through Link” (link.com/terms) additionally apply to the payment process.",
         "Fees are charged in advance for the chosen billing period (month or year) to the payment method the customer provides on the checkout page, first at purchase or at the end of the trial. An add-on booked during a running period is charged immediately and pro rata for the rest of that period.",
         "New customers can test NovaDash free of charge once, for 14 days from registration, with the base package including the returns portal. No payment method is required, and the trial does not convert into a paid subscription automatically. If the customer takes out the subscription during the trial, the first charge does not take place before the trial ends. If no subscription exists when the trial ends, the account switches to read-only mode: viewing and exporting data remain possible, while syncs, labels and automated processes pause until a subscription exists.",

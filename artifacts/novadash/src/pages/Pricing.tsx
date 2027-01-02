@@ -31,7 +31,15 @@ function PricingB() {
             <span className="nd-mono text-[56px] font-semibold leading-none">{c.plan.monthly}</span>
             <span className="text-[var(--color-text-muted)]">{c.plan.monthlyUnit}</span>
           </div>
-          <p className="mt-2 text-sm text-[var(--color-text-muted)]">{c.plan.yearly}</p>
+          <dl className="mt-4 flex flex-wrap gap-x-8 gap-y-2">
+            {c.plan.gross.map((g) => (
+              <div key={g.price} className="flex flex-wrap items-baseline gap-x-2">
+                <dt className="order-2 text-sm text-[var(--color-text-muted)]">{g.note}</dt>
+                <dd className="nd-mono text-2xl font-semibold leading-none">{g.price}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-4 text-sm text-[var(--color-text-muted)]">{c.plan.yearly}</p>
           <ul className="mt-7 grid gap-2.5 sm:grid-cols-2">
             {c.plan.includes.map((item) => (
               <li key={item} className="flex gap-2.5 text-[15px]">
@@ -45,8 +53,12 @@ function PricingB() {
 
         <div className="flex-[1_1_300px] rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-8">
           <div className="nd-mono text-xs tracking-[0.06em] text-[var(--color-faint)]">{c.addon.name}</div>
-          <div className="nd-mono mt-3 text-[28px] font-semibold" style={{ color: "var(--st-label)" }}>{c.addon.price}</div>
-          <p className="mt-1 text-sm text-[var(--color-text-muted)]">{c.addon.yearly}</p>
+          <div className="mt-3 flex flex-wrap items-baseline gap-x-2">
+            <span className="nd-mono text-[28px] font-semibold" style={{ color: "var(--st-label)" }}>{c.addon.price}</span>
+            <span className="text-sm text-[var(--color-text-muted)]">{c.addon.priceUnit}</span>
+          </div>
+          <p className="mt-1 text-sm">{c.addon.gross}</p>
+          <p className="mt-2 text-sm text-[var(--color-text-muted)]">{c.addon.yearly}</p>
           <p className="mt-5 text-[15px] leading-relaxed text-[var(--color-text-muted)]"><RichText text={c.addon.d} /></p>
         </div>
       </section>
