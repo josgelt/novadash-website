@@ -43,7 +43,7 @@ export const translations = {
         description: "Aufträge aus eBay und WooCommerce, Versandlabels in Serie über SendDrop und Sendcloud, Druck am Etikettendrucker, Rückmeldung der Sendungsnummern und Retouren."
       },
       pricing: {
-        title: "Preise: 39 € netto im Monat, keine Staffeln",
+        title: "Preise: fester Monatspreis, keine Staffeln",
         description: "39 € netto im Monat, inkl. USt. 46,80 € in Österreich und 46,41 € in Deutschland. Auch für Kleinunternehmer ohne UID. Keine Staffeln, 14 Tage kostenlos testen."
       },
       about: {
@@ -92,7 +92,7 @@ export const translations = {
       },
       returnsPortal: {
         title: "Retourenportal für Ihren eigenen Online-Shop",
-        description: "Mit dem Retourenportal von NovaDash melden Käufer Ihres Shops ihre Rücksendung selbst an und erhalten das Retourenlabel direkt. 7,99 € netto im Monat zusätzlich."
+        description: "Käufer Ihres Shops melden Rücksendungen selbst an und erhalten das Retourenlabel direkt. 7,99 € netto im Monat, inkl. USt. 9,59 € (Österreich), 9,51 € (Deutschland)."
       },
       notFound: {
         title: "Seite nicht gefunden",
@@ -335,7 +335,7 @@ export const translations = {
         description: "Orders from eBay and WooCommerce, shipping labels in batches through SendDrop and Sendcloud, printing on your label printer, tracking feedback and returns."
       },
       pricing: {
-        title: "Pricing: €39 net per month, no tiers",
+        title: "Pricing: one fixed monthly price, no tiers",
         description: "€39 net per month, incl. VAT €46.80 in Austria and €46.41 in Germany. No VAT ID needed, no tiers by order volume, 14-day free trial."
       },
       about: {
@@ -384,7 +384,7 @@ export const translations = {
       },
       returnsPortal: {
         title: "Returns portal for your own online shop",
-        description: "With the NovaDash returns portal the buyers of your shop register their return themselves and get the return label straight away. €7.99 net per month on top of NovaDash. (German)"
+        description: "Buyers of your shop register returns themselves and get the label straight away. €7.99 net per month, incl. VAT €9.59 (Austria), €9.51 (Germany). (German)"
       },
       notFound: {
         title: "Page Not Found",

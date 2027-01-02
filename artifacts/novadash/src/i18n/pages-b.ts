@@ -80,9 +80,9 @@ export const pagesB = {
       subtitle: "Keine Staffeln nach Bestellvolumen, keine Aufpreise pro Marktplatz.",
       plan: {
         name: "NOVADASH",
-        monthly: "39 €",
-        monthlyUnit: "netto pro Monat",
-        gross: [
+        // Net and gross in the same size: many customers pay the gross amount.
+        monthly: [
+          { price: "39 €", note: "netto pro Monat" },
           { price: "46,80 €", note: "inkl. 20 % USt. in Österreich" },
           { price: "46,41 €", note: "inkl. 19 % USt. in Deutschland" },
         ],
@@ -92,9 +92,11 @@ export const pagesB = {
       },
       addon: {
         name: "RETOURENPORTAL",
-        price: "+ 7,99 €",
-        priceUnit: "netto pro Monat",
-        gross: "inkl. USt. 9,59 € in Österreich, 9,51 € in Deutschland",
+        monthly: [
+          { price: "+ 7,99 €", note: "netto pro Monat" },
+          { price: "+ 9,59 €", note: "inkl. 20 % USt. in Österreich" },
+          { price: "+ 9,51 €", note: "inkl. 19 % USt. in Deutschland" },
+        ],
         yearly: "oder 79,90 € netto pro Jahr (inkl. USt. 95,88 € in Österreich, 95,08 € in Deutschland)",
         d: "Die Käufer Ihres eigenen Shops melden Rücksendungen selbst an und erhalten das Retourenlabel direkt – ohne E-Mail-Pingpong. [So funktioniert das Retourenportal](/retourenportal).",
       },
@@ -183,9 +185,8 @@ export const pagesB = {
       subtitle: "No tiers by order volume, no surcharge per marketplace.",
       plan: {
         name: "NOVADASH",
-        monthly: "€39",
-        monthlyUnit: "net per month",
-        gross: [
+        monthly: [
+          { price: "€39", note: "net per month" },
           { price: "€46.80", note: "incl. 20% VAT in Austria" },
           { price: "€46.41", note: "incl. 19% VAT in Germany" },
         ],
@@ -195,9 +196,11 @@ export const pagesB = {
       },
       addon: {
         name: "RETURNS PORTAL",
-        price: "+ €7.99",
-        priceUnit: "net per month",
-        gross: "incl. VAT €9.59 in Austria, €9.51 in Germany",
+        monthly: [
+          { price: "+ €7.99", note: "net per month" },
+          { price: "+ €9.59", note: "incl. 20% VAT in Austria" },
+          { price: "+ €9.51", note: "incl. 19% VAT in Germany" },
+        ],
         yearly: "or €79.90 net per year (incl. VAT €95.88 in Austria, €95.08 in Germany)",
         d: "The buyers of your own shop register returns themselves and get the return label straight away – no email ping-pong.",
       },
